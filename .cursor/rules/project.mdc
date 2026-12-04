@@ -1,0 +1,21 @@
+---
+description: Study Engine project rules
+alwaysApply: true
+---
+You are building Study Engine, a shareable exam prep web app. Read docs/SPEC.md before any change.
+
+Repo layout
+- apps/web: Vite + React + TypeScript + Tailwind static app
+- agent: Go Lab Agent (single binary)
+- packs/<id>: exam content in YAML; schema in packs/schema
+- tools/packc: pack compiler and linter (TypeScript, runs in CI)
+
+Rules
+- TypeScript strict mode. No any. Small components, one screen per folder under apps/web/src/screens.
+- All progress lives in IndexedDB via Dexie in apps/web/src/db. No backend, no accounts.
+- The app must work fully with no Lab Agent running; lab features show a Connect Agent card instead.
+- Never hardcode exam content in code. Everything comes from compiled packs.
+- The agent binds to 127.0.0.1 only, checks Origin, and only runs scripts from installed packs.
+- Write tests for scoring, SRS and mastery math. Run npm test and go test before saying a phase is done.
+- Keep the UI close to the reference: dark navy sidebar, blue header bar, mastery bars colored green 85+, blue 70 to 84, orange under 70.
+- When unsure, ask in a short question instead of guessing. List what you changed at the end.
