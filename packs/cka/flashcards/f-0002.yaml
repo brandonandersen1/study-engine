@@ -1,0 +1,5 @@
+id: cka-f-0002
+domain: troubleshooting
+competency: kubelet
+front: A node is NotReady after a kubelet config change. What do you check on that node?
+back: journalctl -u kubelet shows the kubelet error. kubectl describe node shows Ready conditions and recent events.

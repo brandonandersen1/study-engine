@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "flashcard.schema.json",
+  "title": "Flashcard",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "domain", "front", "back"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "domain": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "competency": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "front": {
+      "type": "string",
+      "minLength": 1
+    },
+    "back": {
+      "type": "string",
+      "minLength": 1
+    },
+    "docs": {
+      "type": "string",
+      "format": "uri"
+    }
+  }
+}

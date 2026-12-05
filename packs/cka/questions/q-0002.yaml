@@ -1,0 +1,13 @@
+id: cka-q-0002
+type: mcq
+domain: networking
+competency: service-types
+prompt: A Service should be reachable on a static port on every node. Which type do you set?
+choices:
+  - ClusterIP
+  - NodePort
+  - ExternalName
+  - LoadBalancer
+answer: 1
+explanation: NodePort opens a port on every node and forwards it to the Service. ClusterIP is only inside the cluster, ExternalName is a DNS alias, and LoadBalancer asks a cloud provider for an external load balancer.
+docs: https://kubernetes.io/docs/concepts/services-networking/service/#type-nodeport

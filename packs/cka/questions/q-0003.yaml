@@ -1,0 +1,15 @@
+id: cka-q-0003
+type: multi
+domain: workloads
+competency: probes
+prompt: Which of these cause the kubelet to restart the container when they fail?
+choices:
+  - A failing liveness probe
+  - A failing readiness probe
+  - A failing startup probe
+  - An unmet readiness gate
+answer:
+  - 0
+  - 2
+explanation: A failing liveness or startup probe makes the kubelet kill the container, and the restart policy starts it again. A failing readiness probe only removes the pod from Service endpoints. A readiness gate is a pod condition, not a probe.
+docs: https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/

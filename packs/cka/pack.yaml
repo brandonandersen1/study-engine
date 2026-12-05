@@ -1,0 +1,23 @@
+id: cka
+name: Certified Kubernetes Administrator
+version: 2026.12.0
+format: performance # mcq | performance | mixed
+k8sVersion: "1.35"
+durationMinutes: 120
+passingScore: 66
+domains:
+  - id: arch
+    name: Cluster Architecture, Installation and Configuration
+    weight: 25
+  - id: workloads
+    name: Workloads and Scheduling
+    weight: 15
+  - id: networking
+    name: Services and Networking
+    weight: 20
+  - id: storage
+    name: Storage
+    weight: 10
+  - id: troubleshooting
+    name: Troubleshooting
+    weight: 30

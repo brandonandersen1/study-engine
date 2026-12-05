@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "question.schema.json",
+  "title": "Question item",
+  "oneOf": [
+    { "$ref": "#/$defs/mcq" },
+    { "$ref": "#/$defs/multi" },
+    { "$ref": "#/$defs/recite" }
+  ],
+  "$defs": {
+    "mcq": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "domain", "competency", "prompt", "choices", "answer", "explanation"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "type": { "const": "mcq" },
+        "domain": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "competency": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "prompt": { "type": "string", "minLength": 1 },
+        "choices": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "answer": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Zero-based index into choices."
+        },
+        "explanation": { "type": "string", "minLength": 1 },
+        "docs": { "type": "string", "format": "uri" }
+      }
+    },
+    "multi": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "domain", "competency", "prompt", "choices", "answer", "explanation"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "type": { "const": "multi" },
+        "domain": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "competency": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "prompt": { "type": "string", "minLength": 1 },
+        "choices": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "answer": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "integer", "minimum": 0 },
+          "description": "Zero-based indexes of every correct choice."
+        },
+        "explanation": { "type": "string", "minLength": 1 },
+        "docs": { "type": "string", "format": "uri" }
+      }
+    },
+    "recite": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "domain", "prompt", "accept"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "type": { "const": "recite" },
+        "domain": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "competency": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "prompt": { "type": "string", "minLength": 1 },
+        "accept": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 },
+          "description": "Regular expressions. The learner's command matches if any pattern matches."
+        },
+        "explanation": { "type": "string", "minLength": 1 },
+        "docs": { "type": "string", "format": "uri" }
+      }
+    }
+  }
+}

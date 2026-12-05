@@ -1,0 +1,6 @@
+id: cka-f-0001
+domain: storage
+competency: pv-access-modes
+front: What does the ReadWriteOnce access mode guarantee?
+back: The volume can be mounted read-write by a single node. Pods on that node may share it. ReadWriteOncePod is stricter and limits the mount to one pod.
+docs: https://kubernetes.io/docs/concepts/storage/persistent-volumes/#access-modes

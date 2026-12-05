@@ -1,0 +1,9 @@
+id: cka-r-0007
+type: recite
+domain: workloads
+competency: deployments
+prompt: Generate YAML for a deployment named web with image nginx:1.27 and 3 replicas, without creating it.
+accept:
+  - "^kubectl create deploy(ment)? web(?=.*--image[= ]nginx:1\\.27)(?=.*--replicas[= ]3)(?=.*--dry-run=client)(?=.*-o ?yaml)"
+explanation: kubectl create deployment can print the object with --dry-run=client -o yaml. The short name deploy is accepted.
+docs: https://kubernetes.io/docs/concepts/workloads/controllers/deployment/
