@@ -1,0 +1,13 @@
+id: cka-q-0103
+type: mcq
+domain: storage
+competency: storage-classes
+prompt: "A PVC is Pending with the event \"waiting for first consumer to be created before binding\". What should you do?"
+choices:
+  - "Delete the PVC and create it again"
+  - "Change the access mode to ReadWriteMany"
+  - "Create the pod that uses the PVC"
+  - "Restart the kubelet"
+answer: 2
+explanation: "The StorageClass uses WaitForFirstConsumer. The PVC is not broken. It binds once a pod uses it."
+docs: https://kubernetes.io/docs/concepts/storage/storage-classes/

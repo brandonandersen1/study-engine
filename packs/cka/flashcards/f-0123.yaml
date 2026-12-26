@@ -1,0 +1,6 @@
+id: cka-f-0123
+domain: workloads
+competency: pods
+front: "One container in a multi-container pod exits. Does the whole pod restart?"
+back: "No. The kubelet restarts only that container if restartPolicy allows it. The others keep running and the pod keeps its IP."
+docs: https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/

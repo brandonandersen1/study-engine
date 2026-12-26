@@ -1,0 +1,6 @@
+id: cka-f-0105
+domain: arch
+competency: kubectl
+front: "In a Role, what goes in apiGroups for pods, and for deployments?"
+back: "Pods are in the core group, written as \"\". Deployments are apps/v1, so use \"apps\"."
+docs: https://kubernetes.io/docs/reference/access-authn-authz/rbac/

@@ -1,0 +1,6 @@
+id: cka-f-0141
+domain: networking
+competency: coredns
+front: "CoreDNS keeps crashing because of a DNS loop. How do you fix it?"
+back: "Point the kubelet resolvConf setting at the real file, usually /run/systemd/resolve/resolv.conf. A quick fix is to replace forward . /etc/resolv.conf in the Corefile with an upstream DNS server."
+docs: https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/

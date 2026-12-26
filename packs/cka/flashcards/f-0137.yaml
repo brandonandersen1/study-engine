@@ -1,0 +1,6 @@
+id: cka-f-0137
+domain: networking
+competency: services
+front: "kubectl expose or kubectl create service: which uses pod labels, and which can set a node port?"
+back: "expose uses the pod labels as selectors but cannot set a node port. create service nodeport can set --node-port but assumes the selector is app=<name>."
+docs: https://kubernetes.io/docs/concepts/services-networking/service/

@@ -1,0 +1,6 @@
+id: cka-f-0126
+domain: workloads
+competency: autoscaling
+front: "What two things does a CPU based HPA need to work?"
+back: "Metrics Server, and CPU requests on the pods."
+docs: https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/

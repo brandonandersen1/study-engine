@@ -1,0 +1,6 @@
+id: cka-f-0102
+domain: arch
+competency: cluster-architecture
+front: "The scheduler picks a node for a pod in two steps. What are they?"
+back: "Filter, then score. Filter removes nodes that do not fit (CPU, memory, taints). Score ranks the rest, with each plugin giving 0 to 100. The highest total wins."
+docs: https://kubernetes.io/docs/concepts/scheduling-eviction/kube-scheduler/

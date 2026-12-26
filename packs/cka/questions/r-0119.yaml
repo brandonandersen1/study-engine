@@ -1,0 +1,8 @@
+id: cka-r-0119
+type: recite
+domain: workloads
+competency: taints-tolerations
+prompt: "Remove the control plane NoSchedule taint from the node controlplane."
+accept:
+  - "^(kubectl|k) taint (nodes?|no) controlplane node-role\\.kubernetes\\.io/control-plane(:NoSchedule)?-$"
+explanation: "Accepted answer: kubectl taint nodes controlplane node-role.kubernetes.io/control-plane:NoSchedule-"

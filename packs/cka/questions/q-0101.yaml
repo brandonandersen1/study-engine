@@ -1,0 +1,13 @@
+id: cka-q-0101
+type: mcq
+domain: troubleshooting
+competency: service-endpoints
+prompt: "A Service returns no response and its endpoint list is empty. The pods are Running and Ready. What is the most likely cause?"
+choices:
+  - "The Service selector does not match the pod labels"
+  - "kube-proxy is in iptables mode"
+  - "The Service has no nodePort"
+  - "CoreDNS is out of memory"
+answer: 0
+explanation: "An empty list means the Service found no ready pods. When the pods are Ready, the selector and labels do not match."
+docs: https://kubernetes.io/docs/tasks/debug/debug-application/debug-service/

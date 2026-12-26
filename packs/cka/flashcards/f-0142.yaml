@@ -1,0 +1,5 @@
+id: cka-f-0142
+domain: networking
+competency: cidr-ranges
+front: "Where do you find the pod IP range and the Service IP range?"
+back: "Pods: --cluster-cidr in kube-controller-manager.yaml. Services: --service-cluster-ip-range in kube-apiserver.yaml."

@@ -1,0 +1,6 @@
+id: cka-f-0117
+domain: arch
+competency: cluster-upgrade
+front: "What are the rules before you start a kubeadm upgrade?"
+back: "Go one minor version at a time, take an etcd snapshot first, and point apt at the pkgs.k8s.io repo for the new minor version."
+docs: https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-upgrade/

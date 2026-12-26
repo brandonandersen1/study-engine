@@ -1,0 +1,6 @@
+id: cka-f-0145
+domain: troubleshooting
+competency: cluster-troubleshooting
+front: "What do you check first for Pending, ImagePullBackOff and CrashLoopBackOff?"
+back: "Pending: kubectl describe pod, then the scheduler, resources, taints and PVCs. ImagePullBackOff: image name, tag and registry login. CrashLoopBackOff: kubectl logs --previous."
+docs: https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/

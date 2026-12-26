@@ -1,0 +1,6 @@
+id: cka-f-0136
+domain: networking
+competency: services
+front: "What are port, targetPort and nodePort on a Service?"
+back: "port is on the Service itself. targetPort is where the app listens. nodePort is opened on the nodes, 30000 to 32767."
+docs: https://kubernetes.io/docs/concepts/services-networking/service/

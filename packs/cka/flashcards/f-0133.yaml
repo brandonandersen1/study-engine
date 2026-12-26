@@ -1,0 +1,6 @@
+id: cka-f-0133
+domain: storage
+competency: persistent-volumes
+front: "What must match for a PVC to bind to a PV?"
+back: "Access modes, storageClassName, and size: the PV must be at least as big as the request."
+docs: https://kubernetes.io/docs/concepts/storage/persistent-volumes/

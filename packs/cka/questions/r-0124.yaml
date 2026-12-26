@@ -1,0 +1,8 @@
+id: cka-r-0124
+type: recite
+domain: networking
+competency: services
+prompt: "Print YAML for a NodePort Service named nginx, port 80 to 80, on node port 30080, without creating it."
+accept:
+  - "^(kubectl|k) create (service|svc) nodeport nginx(?=.*\\s--tcp[ =]80:80(?=\\s|$))(?=.*\\s--node-port[ =]30080(?=\\s|$))(?=.*\\s--dry-run[ =]client(?=\\s|$))(?=.*(-o|--output)[ =]?yaml)"
+explanation: "Accepted answer: kubectl create service nodeport nginx --tcp=80:80 --node-port=30080 --dry-run=client -o yaml"

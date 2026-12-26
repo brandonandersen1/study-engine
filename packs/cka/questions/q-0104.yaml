@@ -1,0 +1,13 @@
+id: cka-q-0104
+type: mcq
+domain: storage
+competency: persistent-volumes
+prompt: "A PVC asks for 500Mi, ReadWriteOnce, class manual. Which PV can it bind to?"
+choices:
+  - "1Gi, ReadWriteOnce, class manual"
+  - "200Mi, ReadWriteOnce, class manual"
+  - "1Gi, ReadOnlyMany, class manual"
+  - "1Gi, ReadWriteOnce, class fast"
+answer: 0
+explanation: "The access mode and class must match, and the PV must be at least as big as the request. A larger PV is fine."
+docs: https://kubernetes.io/docs/concepts/storage/persistent-volumes/

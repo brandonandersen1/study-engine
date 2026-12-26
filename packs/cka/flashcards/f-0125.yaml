@@ -1,0 +1,6 @@
+id: cka-f-0125
+domain: workloads
+competency: replicasets
+front: "You change the image on a ReplicaSet and nothing happens. Why?"
+back: "A ReplicaSet does not replace pods that already exist. Delete them so new ones are created. A Deployment does this for you."
+docs: https://kubernetes.io/docs/concepts/workloads/controllers/replicaset/

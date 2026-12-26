@@ -1,0 +1,8 @@
+id: cka-r-0128
+type: recite
+domain: troubleshooting
+competency: control-plane
+prompt: "The API server is down. List all containers on the node, including stopped ones."
+accept:
+  - "^(sudo )?crictl ps (-a|--all)$"
+explanation: "Accepted answer: sudo crictl ps -a"

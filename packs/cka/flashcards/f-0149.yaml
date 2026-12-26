@@ -1,0 +1,6 @@
+id: cka-f-0149
+domain: troubleshooting
+competency: control-plane
+front: "How do you stop a control plane component on a kubeadm cluster?"
+back: "Move its manifest out of /etc/kubernetes/manifests/. Move it back to start it. Deleting the pod or using crictl stop does not work, because the kubelet restarts it."
+docs: https://kubernetes.io/docs/tasks/configure-pod-container/static-pod/

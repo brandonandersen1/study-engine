@@ -1,0 +1,6 @@
+id: cka-f-0134
+domain: storage
+competency: storage-classes
+front: "What do WaitForFirstConsumer and Immediate do?"
+back: "WaitForFirstConsumer holds the PVC at Pending until a pod uses it, so the volume lands where the pod runs. Immediate is the default and binds right away."
+docs: https://kubernetes.io/docs/concepts/storage/storage-classes/

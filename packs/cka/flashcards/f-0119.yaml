@@ -1,0 +1,6 @@
+id: cka-f-0119
+domain: arch
+competency: crds
+front: "What does a CRD do without a controller?"
+back: "It only stores data. The API accepts the objects and keeps them in etcd, but nothing acts on them until a controller or operator watches them."
+docs: https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources/

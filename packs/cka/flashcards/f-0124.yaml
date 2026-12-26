@@ -1,0 +1,6 @@
+id: cka-f-0124
+domain: workloads
+competency: rolling-updates
+front: "What do maxSurge, maxUnavailable and minReadySeconds control?"
+back: "maxSurge: extra pods allowed during an update. maxUnavailable: pods that can be down. minReadySeconds: how long a new pod must be ready before it counts as available."
+docs: https://kubernetes.io/docs/concepts/workloads/controllers/deployment/

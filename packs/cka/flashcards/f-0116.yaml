@@ -1,0 +1,6 @@
+id: cka-f-0116
+domain: arch
+competency: cluster-upgrade
+front: "In a kubeadm upgrade, which command runs on the first control plane node and which runs on workers?"
+back: "kubeadm upgrade apply v1.XX.Y on the first control plane node. kubeadm upgrade node on the workers."
+docs: https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-upgrade/

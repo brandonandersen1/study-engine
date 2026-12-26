@@ -1,0 +1,8 @@
+id: cka-r-0112
+type: recite
+domain: workloads
+competency: pods
+prompt: "Open an interactive bash shell in container app of pod web."
+accept:
+  - "^(kubectl|k) exec(?=.* -- (/bin/)?bash$)(?=.*\\s(-it|-ti|-i -t|-t -i)(?=\\s|$))(?=.*\\s(pod/)?web(?=\\s|$))(?=.*\\s(-c|--container)[ =]?app(?=\\s|$))"
+explanation: "Accepted answer: kubectl exec -it web -c app -- bash"

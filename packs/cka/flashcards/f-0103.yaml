@@ -1,0 +1,6 @@
+id: cka-f-0103
+domain: arch
+competency: cluster-architecture
+front: "A node stops reporting. How long until it is marked unhealthy, and how long until its pods are evicted?"
+back: "Unhealthy after 50 seconds by default since v1.32 (40 seconds before that). Pods are evicted about 5 minutes later, because they tolerate the not-ready and unreachable taints for 300 seconds."
+docs: https://kubernetes.io/docs/concepts/architecture/nodes/

@@ -1,0 +1,6 @@
+id: cka-f-0139
+domain: networking
+competency: cni
+front: "Which common CNI does not enforce NetworkPolicy?"
+back: "Flannel. Antrea, Calico and Cilium do."
+docs: https://kubernetes.io/docs/concepts/services-networking/network-policies/

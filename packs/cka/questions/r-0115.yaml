@@ -1,0 +1,8 @@
+id: cka-r-0115
+type: recite
+domain: workloads
+competency: rolling-updates
+prompt: "Restart the pods of deployment web without changing its spec."
+accept:
+  - "^(kubectl|k) rollout restart (deployments?|deploy)[ /]web$"
+explanation: "Accepted answer: kubectl rollout restart deployment web"

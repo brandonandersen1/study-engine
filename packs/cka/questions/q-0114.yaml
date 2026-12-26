@@ -1,0 +1,13 @@
+id: cka-q-0114
+type: mcq
+domain: networking
+competency: services
+prompt: "Your pod has the label tier=cache. You run kubectl create service clusterip redis --tcp=6379:6379. Why does the Service have no endpoints?"
+choices:
+  - "The port is wrong"
+  - "ClusterIP Services never have endpoints"
+  - "The command assumes the selector app=redis"
+  - "The pod needs a containerPort"
+answer: 2
+explanation: "kubectl create service does not read pod labels. It sets app=<name>. Use kubectl expose pod, or fix the selector in the YAML."
+docs: https://kubernetes.io/docs/concepts/services-networking/service/

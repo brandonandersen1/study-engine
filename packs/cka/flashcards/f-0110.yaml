@@ -1,0 +1,6 @@
+id: cka-f-0110
+domain: arch
+competency: csr
+front: "A pending CSR asks for the group system:masters. What do you do?"
+back: "Deny it. system:masters is cluster admin. Always inspect a CSR before approving it."
+docs: https://kubernetes.io/docs/reference/access-authn-authz/certificate-signing-requests/

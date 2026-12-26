@@ -1,0 +1,8 @@
+id: cka-r-0123
+type: recite
+domain: networking
+competency: services
+prompt: "Expose pod redis on port 6379 with a ClusterIP Service named redis-service."
+accept:
+  - "^(kubectl|k) expose (pods?|po)[ /]redis(?!.*--type[ =](NodePort|LoadBalancer|ExternalName))(?=.*\\s--port[ =]6379(?=\\s|$))(?=.*\\s--name[ =]redis-service(?=\\s|$))"
+explanation: "Accepted answer: kubectl expose pod redis --port=6379 --name redis-service"

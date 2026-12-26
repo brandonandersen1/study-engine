@@ -1,0 +1,8 @@
+id: cka-r-0113
+type: recite
+domain: workloads
+competency: deployments
+prompt: "Change the image of container nginx in deployment nginx-deployment to nginx:1.16.1."
+accept:
+  - "^(kubectl|k) set image (deployments?|deploy)[ /]nginx-deployment nginx=nginx:1\\.16\\.1$"
+explanation: "Accepted answer: kubectl set image deployment/nginx-deployment nginx=nginx:1.16.1"

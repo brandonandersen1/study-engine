@@ -1,0 +1,16 @@
+id: cka-q-0112
+type: multi
+domain: workloads
+competency: sidecar-containers
+prompt: "Which statements about a native sidecar are true?"
+choices:
+  - "It is listed under initContainers"
+  - "It sets restartPolicy: Always on the container"
+  - "It must finish before the main containers start"
+  - "It stops after the main containers finish"
+answer:
+  - 0
+  - 1
+  - 3
+explanation: "A native sidecar is an init container with restartPolicy: Always. It only has to start before the main containers, not finish."
+docs: https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/

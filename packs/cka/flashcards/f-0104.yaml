@@ -1,0 +1,6 @@
+id: cka-f-0104
+domain: arch
+competency: kubectl
+front: "What does the NAMESPACED column in kubectl api-resources tell you about RBAC?"
+back: "true means a Role can grant access. false means the resource is cluster scoped, so it needs a ClusterRole and ClusterRoleBinding."
+docs: https://kubernetes.io/docs/reference/kubectl/generated/kubectl_api-resources/

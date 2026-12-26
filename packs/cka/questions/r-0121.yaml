@@ -1,0 +1,8 @@
+id: cka-r-0121
+type: recite
+domain: workloads
+competency: configmaps-secrets
+prompt: "Create a ConfigMap named webapp-config-map with APP_COLOR set to darkblue."
+accept:
+  - "^(kubectl|k) create (configmap|cm) webapp-config-map --from-literal[ =][\"\\']?APP_COLOR=darkblue[\"\\']?$"
+explanation: "Accepted answer: kubectl create configmap webapp-config-map --from-literal=APP_COLOR=darkblue"

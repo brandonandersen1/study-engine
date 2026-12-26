@@ -1,6 +1,6 @@
 id: cka
 name: Certified Kubernetes Administrator
-version: 2026.12.0
+version: 2026.12.1
 format: performance # mcq | performance | mixed
 k8sVersion: "1.35"
 durationMinutes: 120

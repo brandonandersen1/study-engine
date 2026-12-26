@@ -1,0 +1,8 @@
+id: cka-r-0106
+type: recite
+domain: arch
+competency: csr
+prompt: "Approve the CSR named akshay."
+accept:
+  - "^(kubectl|k) certificate approve akshay$"
+explanation: "Accepted answer: kubectl certificate approve akshay"

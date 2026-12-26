@@ -1,0 +1,6 @@
+id: cka-f-0109
+domain: arch
+competency: csr
+front: "In a CSR, where do the user name and group come from?"
+back: "From the certificate subject: CN is the user name and O is the group. They do not come from spec.groups in the YAML, which the API server fills in from whoever submitted it."
+docs: https://kubernetes.io/docs/reference/access-authn-authz/certificate-signing-requests/

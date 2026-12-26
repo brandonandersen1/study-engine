@@ -1,0 +1,15 @@
+id: cka-q-0106
+type: multi
+domain: arch
+competency: security-context
+prompt: "Which of these can only be set on a container, not on the pod?"
+choices:
+  - "capabilities"
+  - "fsGroup"
+  - "runAsUser"
+  - "readOnlyRootFilesystem"
+answer:
+  - 0
+  - 3
+explanation: "capabilities and readOnlyRootFilesystem are container level only. runAsUser works at both levels. fsGroup is pod level only."
+docs: https://kubernetes.io/docs/tasks/configure-pod-container/security-context/

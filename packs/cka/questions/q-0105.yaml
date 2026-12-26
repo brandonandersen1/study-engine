@@ -1,0 +1,13 @@
+id: cka-q-0105
+type: mcq
+domain: arch
+competency: security-context
+prompt: "A pod sets runAsUser: 1010 at the pod level and runAsUser: 1002 on its container. Which user does the container run as?"
+choices:
+  - "0"
+  - "1010"
+  - "1002"
+  - "The pod is rejected"
+answer: 2
+explanation: "When both levels set the same field, the container level wins."
+docs: https://kubernetes.io/docs/tasks/configure-pod-container/security-context/

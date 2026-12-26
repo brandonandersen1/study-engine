@@ -1,0 +1,6 @@
+id: cka-f-0132
+domain: workloads
+competency: configmaps-secrets
+front: "Why use echo -n when you encode a Secret value by hand?"
+back: "Without -n, a newline is encoded into the value. Base64 is encoding, not encryption, so anyone who can read the Secret can decode it."
+docs: https://kubernetes.io/docs/concepts/configuration/secret/

@@ -1,0 +1,6 @@
+id: cka-f-0120
+domain: workloads
+competency: init-containers
+front: "An init container fails. What happens?"
+back: "The kubelet retries that one until it succeeds. With restartPolicy: Never, the pod fails instead. If the whole pod restarts, all init containers run again."
+docs: https://kubernetes.io/docs/concepts/workloads/pods/init-containers/

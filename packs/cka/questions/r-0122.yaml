@@ -1,0 +1,8 @@
+id: cka-r-0122
+type: recite
+domain: workloads
+competency: autoscaling
+prompt: "Autoscale deployment nginx-deployment to at most 3 pods at 80% CPU."
+accept:
+  - "^(kubectl|k) autoscale (deployments?|deploy)[ /]nginx-deployment(?=.*\\s--max[ =]3(?=\\s|$))(?=.*\\s(--cpu[ =]80%|--cpu-percent[ =]80)(?=\\s|$))"
+explanation: "kubectl autoscale deployment nginx-deployment --max=3 --cpu=80%. Older kubectl versions use --cpu-percent=80."

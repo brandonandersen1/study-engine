@@ -1,0 +1,6 @@
+id: cka-f-0121
+domain: workloads
+competency: sidecar-containers
+front: "How do you declare a native sidecar container?"
+back: "Put it under initContainers with restartPolicy: Always. It starts before the main containers, runs alongside them and stops after they finish."
+docs: https://kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/

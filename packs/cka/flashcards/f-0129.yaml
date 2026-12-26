@@ -1,0 +1,6 @@
+id: cka-f-0129
+domain: workloads
+competency: taints-tolerations
+front: "What does each taint effect do?"
+back: "NoSchedule blocks new pods. PreferNoSchedule tries to avoid the node. NoExecute blocks new pods and evicts running ones. All apply only to pods without a matching toleration."
+docs: https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/
