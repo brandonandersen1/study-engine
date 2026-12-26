@@ -1,0 +1,6 @@
+id: cka-f-0147
+domain: troubleshooting
+competency: control-plane
+front: "From a worker, curl -k https://<control-plane>:6443 returns 403 for system:anonymous. Good or bad?"
+back: "Good. The network and the API server both work. It only refused an anonymous user. A timeout or connection refused is the real problem."
+docs: https://kubernetes.io/docs/tasks/debug/debug-cluster/

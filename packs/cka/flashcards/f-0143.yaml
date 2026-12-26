@@ -1,0 +1,6 @@
+id: cka-f-0143
+domain: networking
+competency: ingress
+front: "What does the NGINX rewrite-target annotation do?"
+back: "It replaces the matched path before the request reaches the app. With path /pay and rewrite-target /, the app receives / instead of /pay, which avoids a 404."
+docs: https://kubernetes.io/docs/concepts/services-networking/ingress/

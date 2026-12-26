@@ -1,0 +1,6 @@
+id: cka-f-0131
+domain: workloads
+competency: configmaps-secrets
+front: "You change a ConfigMap that a pod loads with envFrom. When does the pod see it?"
+back: "Only after a restart. Environment variables are read when the container starts."
+docs: https://kubernetes.io/docs/concepts/configuration/configmap/

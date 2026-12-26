@@ -1,0 +1,6 @@
+id: cka-f-0114
+domain: arch
+competency: etcd-backup
+front: "Which etcd.yaml flags give you the values for etcdctl --endpoints, --cacert, --cert and --key?"
+back: "--listen-client-urls, --trusted-ca-file, --cert-file and --key-file, in that order."
+docs: https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/

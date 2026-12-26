@@ -1,0 +1,6 @@
+id: cka-f-0108
+domain: arch
+competency: certificates
+front: "What four things do you check on a suspect certificate?"
+back: "1. CN, SANs and O are correct. 2. It is not expired. 3. The right CA issued it. 4. The manifest flags point at the right file."
+docs: https://kubernetes.io/docs/setup/best-practices/certificates/

@@ -1,0 +1,6 @@
+id: cka-f-0101
+domain: arch
+competency: cluster-architecture
+front: "Which control plane component is the only one that talks to etcd?"
+back: "The API server. Every other component reads and changes cluster state through it."
+docs: https://kubernetes.io/docs/concepts/overview/components/

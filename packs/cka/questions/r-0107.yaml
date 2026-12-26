@@ -1,0 +1,8 @@
+id: cka-r-0107
+type: recite
+domain: arch
+competency: certificates
+prompt: "Check when every kubeadm certificate expires."
+accept:
+  - "^(sudo )?kubeadm certs check-expiration$"
+explanation: "Accepted answer: sudo kubeadm certs check-expiration"

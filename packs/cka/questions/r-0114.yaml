@@ -1,0 +1,8 @@
+id: cka-r-0114
+type: recite
+domain: workloads
+competency: rolling-updates
+prompt: "Roll deployment web back to revision 2."
+accept:
+  - "^(kubectl|k) rollout undo (deployments?|deploy)[ /]web --to-revision[ =]2$"
+explanation: "Accepted answer: kubectl rollout undo deployment web --to-revision=2"

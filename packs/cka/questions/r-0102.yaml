@@ -1,0 +1,8 @@
+id: cka-r-0102
+type: recite
+domain: arch
+competency: rbac
+prompt: "Create a Role named developer in namespace dev that can get, list and create pods."
+accept:
+  - "^(kubectl|k) create role developer(?=.*\\s--verb[ =](get,list,create|get,create,list|list,get,create|list,create,get|create,get,list|create,list,get)(?=\\s|$))(?=.*\\s--resource[ =](pods?|po)(?=\\s|$))(?=.*\\s(-n|--namespace)[ =]?dev(?=\\s|$))"
+explanation: "Accepted answer: kubectl create role developer --verb=get,list,create --resource=pods -n dev"

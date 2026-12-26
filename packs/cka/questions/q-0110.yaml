@@ -1,0 +1,13 @@
+id: cka-q-0110
+type: mcq
+domain: arch
+competency: etcd-backup
+prompt: "A cluster runs etcd 3.6. Which tool restores a snapshot?"
+choices:
+  - "etcdctl"
+  - "etcdutl"
+  - "kubeadm"
+  - "crictl"
+answer: 1
+explanation: "From etcd 3.6, only etcdutl can restore. etcdctl still takes the snapshot."
+docs: https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/

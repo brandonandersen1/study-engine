@@ -1,0 +1,8 @@
+id: cka-r-0101
+type: recite
+domain: arch
+competency: kubectl
+prompt: "Set the default namespace of the current context to dev."
+accept:
+  - "^(kubectl|k) config set-context --current (--namespace|-n)[ =]dev$"
+explanation: "Accepted answer: kubectl config set-context --current --namespace=dev"

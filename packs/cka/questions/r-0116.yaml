@@ -1,0 +1,8 @@
+id: cka-r-0116
+type: recite
+domain: workloads
+competency: deployments
+prompt: "Scale deployment nginx to 4 replicas."
+accept:
+  - "^(kubectl|k) scale(?=.*\\s(deployments?|deploy)[ /]nginx(?=\\s|$))(?=.*\\s--replicas[ =]4(?=\\s|$))"
+explanation: "Accepted answer: kubectl scale deployment nginx --replicas=4"

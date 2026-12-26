@@ -1,0 +1,6 @@
+id: cka-f-0107
+domain: arch
+competency: certificates
+front: "What is the difference between --client-ca-file, --etcd-cafile and --trusted-ca-file?"
+back: "--client-ca-file (API server) checks client certificates. --etcd-cafile (API server) is how it trusts etcd. --trusted-ca-file belongs to etcd, so look for it in etcd.yaml."
+docs: https://kubernetes.io/docs/setup/best-practices/certificates/

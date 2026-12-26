@@ -1,0 +1,6 @@
+id: cka-f-0118
+domain: arch
+competency: crds
+front: "A task gives you the CRD name internals.datasets.kodekloud.com. What are the plural and the group?"
+back: "Split at the first dot. plural is internals and group is datasets.kodekloud.com. metadata.name must equal plural.group."
+docs: https://kubernetes.io/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definitions/

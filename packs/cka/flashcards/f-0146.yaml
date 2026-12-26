@@ -1,0 +1,6 @@
+id: cka-f-0146
+domain: troubleshooting
+competency: control-plane
+front: "kubectl is refused on port 6443. How do you find out why?"
+back: "The API server is down, so use the node: sudo crictl ps -a, then sudo crictl logs <container-id>. Also check /var/log/pods/ and /etc/kubernetes/manifests/kube-apiserver.yaml."
+docs: https://kubernetes.io/docs/tasks/debug/debug-cluster/

@@ -1,0 +1,8 @@
+id: cka-r-0118
+type: recite
+domain: workloads
+competency: taints-tolerations
+prompt: "Taint node01 with key spray, value mortein and effect NoSchedule."
+accept:
+  - "^(kubectl|k) taint (nodes?|no) node01 spray=mortein:NoSchedule$"
+explanation: "Accepted answer: kubectl taint nodes node01 spray=mortein:NoSchedule"

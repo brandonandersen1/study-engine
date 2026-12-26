@@ -1,0 +1,6 @@
+id: cka-f-0138
+domain: networking
+competency: cni
+front: "Where are the CNI configuration and plugin binaries on a node?"
+back: "Configuration in /etc/cni/net.d/ (the first file in alphabetical order is used). Binaries in /opt/cni/bin/."
+docs: https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/

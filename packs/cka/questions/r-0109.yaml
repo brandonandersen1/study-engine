@@ -1,0 +1,8 @@
+id: cka-r-0109
+type: recite
+domain: arch
+competency: cluster-setup
+prompt: "Print a new join command for a worker node."
+accept:
+  - "^(sudo )?kubeadm token create --print-join-command$"
+explanation: "Accepted answer: kubeadm token create --print-join-command"

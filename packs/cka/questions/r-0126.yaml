@@ -1,0 +1,8 @@
+id: cka-r-0126
+type: recite
+domain: troubleshooting
+competency: logs
+prompt: "Show the logs of the last crashed container in pod web."
+accept:
+  - "^(kubectl|k) logs(?=.*\\s(pod/)?web(?=\\s|$))(?=.*\\s(--previous|-p)(?=\\s|$))"
+explanation: "Accepted answer: kubectl logs web --previous"

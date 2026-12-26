@@ -1,0 +1,6 @@
+id: cka-f-0113
+domain: arch
+competency: security-context
+front: "runAsUser is set at both the pod and container level. Which wins?"
+back: "The container level."
+docs: https://kubernetes.io/docs/tasks/configure-pod-container/security-context/

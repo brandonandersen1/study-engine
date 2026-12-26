@@ -1,0 +1,5 @@
+id: cka-f-0148
+domain: troubleshooting
+competency: kubelet
+front: "What is the difference between kubelet-client-current.pem and kubelet.crt?"
+back: "kubelet-client-current.pem is how the kubelet logs in to the API server. kubelet.crt is its own server certificate. Both are in /var/lib/kubelet/pki/."

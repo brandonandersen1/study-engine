@@ -1,0 +1,13 @@
+id: cka-q-0102
+type: mcq
+domain: troubleshooting
+competency: control-plane
+prompt: "New pods stay Pending with no events and no node assigned. What do you check first?"
+choices:
+  - "The kube-proxy ConfigMap"
+  - "The kube-scheduler pod in kube-system"
+  - "The CoreDNS Corefile"
+  - "The etcd snapshot"
+answer: 1
+explanation: "The scheduler assigns pods to nodes. If it is down, nothing is assigned and no scheduling events appear."
+docs: https://kubernetes.io/docs/tasks/debug/debug-cluster/

@@ -1,0 +1,6 @@
+id: cka-f-0130
+domain: workloads
+competency: taints-tolerations
+front: "A pod tolerates the taint on node01. Will it always run there?"
+back: "No. A toleration only allows it. To force it there, add a node selector or node affinity too."
+docs: https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/

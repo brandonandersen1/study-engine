@@ -1,0 +1,5 @@
+id: cka-f-0106
+domain: arch
+competency: kubectl
+front: "What does kubectl get all leave out?"
+back: "ConfigMaps, Secrets, Ingresses, PVCs, RBAC objects and custom resources, among others. It is not a full backup."

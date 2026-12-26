@@ -1,0 +1,13 @@
+id: cka-q-0108
+type: mcq
+domain: arch
+competency: cluster-upgrade
+prompt: "Which command do you run on a worker during a kubeadm upgrade, after upgrading the kubeadm package?"
+choices:
+  - "kubeadm upgrade apply"
+  - "kubeadm upgrade node"
+  - "kubeadm upgrade plan"
+  - "kubeadm join"
+answer: 1
+explanation: "Workers use kubeadm upgrade node. kubeadm upgrade apply runs only on the first control plane node."
+docs: https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/upgrading-linux-nodes/

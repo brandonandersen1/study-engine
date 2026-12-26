@@ -1,0 +1,13 @@
+id: cka-q-0107
+type: mcq
+domain: arch
+competency: rbac
+prompt: "User michelle needs to list nodes. What do you create?"
+choices:
+  - "A Role and RoleBinding in default"
+  - "A ClusterRole and RoleBinding in kube-system"
+  - "A ClusterRole and ClusterRoleBinding"
+  - "A Role and ClusterRoleBinding"
+answer: 2
+explanation: "Nodes are cluster scoped, so a Role cannot grant access to them, and a RoleBinding would limit the ClusterRole to one namespace."
+docs: https://kubernetes.io/docs/reference/access-authn-authz/rbac/

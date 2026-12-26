@@ -1,0 +1,13 @@
+id: cka-q-0111
+type: mcq
+domain: workloads
+competency: taints-tolerations
+prompt: "Which taint effect evicts pods that are already running?"
+choices:
+  - "NoSchedule"
+  - "PreferNoSchedule"
+  - "NoExecute"
+  - "Unschedulable"
+answer: 2
+explanation: "NoExecute blocks new pods and evicts running ones that do not tolerate the taint. Unschedulable is not a taint effect."
+docs: https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/

@@ -1,0 +1,8 @@
+id: cka-r-0125
+type: recite
+domain: networking
+competency: coredns
+prompt: "Check that the kube-dns Service has endpoints."
+accept:
+  - "^(kubectl|k) (?=.*\\sget\\s|^get\\s|get (ep|endpoints) )(?=.*(ep|endpoints)[ /]kube-dns(?=\\s|$))(?=.*(-n|--namespace)[ =]?kube-system(?=\\s|$)).+$"
+explanation: "Accepted answer: kubectl -n kube-system get ep kube-dns"

@@ -1,0 +1,6 @@
+id: cka-f-0122
+domain: workloads
+competency: static-pods
+front: "How do you recognize a static pod, and where is its path set?"
+back: "Its name ends with the node name, such as kube-apiserver-controlplane. The path is staticPodPath in /var/lib/kubelet/config.yaml, usually /etc/kubernetes/manifests/."
+docs: https://kubernetes.io/docs/tasks/configure-pod-container/static-pod/

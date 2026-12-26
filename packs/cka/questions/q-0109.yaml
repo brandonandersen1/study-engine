@@ -1,0 +1,13 @@
+id: cka-q-0109
+type: mcq
+domain: arch
+competency: crds
+prompt: "A CRD is rejected because metadata.name must be spec.names.plural+\".\"+spec.group. The plural is internals and the group is datasets.kodekloud.com. What is the right name?"
+choices:
+  - "internal.datasets.kodekloud.com"
+  - "datasets.kodekloud.com.internals"
+  - "Internal.datasets.kodekloud.com"
+  - "internals.datasets.kodekloud.com"
+answer: 3
+explanation: "The name is the lowercase plural, a dot, then the group."
+docs: https://kubernetes.io/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definitions/

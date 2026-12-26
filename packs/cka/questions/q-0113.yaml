@@ -1,0 +1,13 @@
+id: cka-q-0113
+type: mcq
+domain: networking
+competency: ingress
+prompt: "An app only serves /. An NGINX Ingress sends /pay to it without rewrite-target. What does the user see?"
+choices:
+  - "The app home page"
+  - "A 404 from the app"
+  - "A 503 from the controller"
+  - "A redirect to /"
+answer: 1
+explanation: "The app receives /pay, which it does not have. rewrite-target: / changes the path to / first."
+docs: https://kubernetes.io/docs/concepts/services-networking/ingress/

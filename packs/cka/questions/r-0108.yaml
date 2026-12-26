@@ -1,0 +1,8 @@
+id: cka-r-0108
+type: recite
+domain: arch
+competency: etcd-backup
+prompt: "Restore the snapshot /opt/snapshot-pre-boot.db to /var/lib/etcd-from-backup on etcd 3.6."
+accept:
+  - "^(sudo )?etcdutl(?=.*\\ssnapshot restore\\s)(?=.*\\s/opt/snapshot-pre-boot\\.db(?=\\s|$))(?=.*\\s--data-dir[ =]/var/lib/etcd-from-backup(?=\\s|$))"
+explanation: "Accepted answer: etcdutl snapshot restore /opt/snapshot-pre-boot.db --data-dir /var/lib/etcd-from-backup"

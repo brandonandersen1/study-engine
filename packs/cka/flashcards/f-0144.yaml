@@ -1,0 +1,6 @@
+id: cka-f-0144
+domain: networking
+competency: ingress
+front: "You create an Ingress and nothing happens. What is the likely reason?"
+back: "There is no Ingress controller for it. The Ingress only holds rules. Check kubectl get ingressclass and spec.ingressClassName."
+docs: https://kubernetes.io/docs/concepts/services-networking/ingress-controllers/

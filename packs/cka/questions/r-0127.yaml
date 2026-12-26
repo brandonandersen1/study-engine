@@ -1,0 +1,8 @@
+id: cka-r-0127
+type: recite
+domain: troubleshooting
+competency: kubelet
+prompt: "On a worker node, follow the kubelet logs."
+accept:
+  - "^(sudo )?journalctl(?=.*\\s-?-?(u|unit)[ =]?kubelet(\\.service)?(?=\\s|$)|\\s-fu kubelet)(?=.*\\s(-f|--follow|-fu)(?=\\s|$))"
+explanation: "Accepted answer: sudo journalctl -u kubelet -f"

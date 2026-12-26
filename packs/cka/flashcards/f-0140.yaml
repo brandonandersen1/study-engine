@@ -1,0 +1,6 @@
+id: cka-f-0140
+domain: networking
+competency: coredns
+front: "What is the full DNS name format for a Service?"
+back: "<service>.<namespace>.svc.cluster.local"
+docs: https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/

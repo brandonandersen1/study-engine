@@ -1,0 +1,6 @@
+id: cka-f-0112
+domain: arch
+competency: security-context
+front: "Which security context fields work only at the container level?"
+back: "capabilities, privileged, allowPrivilegeEscalation and readOnlyRootFilesystem. fsGroup is the reverse: pod level only."
+docs: https://kubernetes.io/docs/tasks/configure-pod-container/security-context/

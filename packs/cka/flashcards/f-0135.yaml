@@ -1,0 +1,6 @@
+id: cka-f-0135
+domain: storage
+competency: storage-classes
+front: "What does the provisioner kubernetes.io/no-provisioner mean?"
+back: "Nothing creates PVs for you. You create them by hand, which is typical for local volumes."
+docs: https://kubernetes.io/docs/concepts/storage/storage-classes/

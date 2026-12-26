@@ -1,0 +1,8 @@
+id: cka-r-0105
+type: recite
+domain: arch
+competency: service-accounts
+prompt: "Get a token for the ServiceAccount dashboard-sa in the current namespace."
+accept:
+  - "^(kubectl|k) create token dashboard-sa$"
+explanation: "Accepted answer: kubectl create token dashboard-sa"

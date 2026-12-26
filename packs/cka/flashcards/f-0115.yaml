@@ -1,0 +1,6 @@
+id: cka-f-0115
+domain: arch
+competency: etcd-backup
+front: "What are the steps to restore an etcd snapshot on a kubeadm cluster?"
+back: "1. etcdutl snapshot restore into a new data directory. 2. Change the etcd-data hostPath in /etc/kubernetes/manifests/etcd.yaml to that directory. 3. Wait for etcd and the API server to return, then check with kubectl get pods -A."
+docs: https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/

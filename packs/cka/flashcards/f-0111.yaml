@@ -1,0 +1,6 @@
+id: cka-f-0111
+domain: arch
+competency: rbac
+front: "A RoleBinding points at a ClusterRole. What access does it give?"
+back: "The permissions in the ClusterRole, but only inside the namespace of the RoleBinding."
+docs: https://kubernetes.io/docs/reference/access-authn-authz/rbac/

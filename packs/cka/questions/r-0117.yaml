@@ -1,0 +1,8 @@
+id: cka-r-0117
+type: recite
+domain: workloads
+competency: node-maintenance
+prompt: "Drain node01, which runs DaemonSet pods."
+accept:
+  - "^(kubectl|k) drain(?=.*\\s(node/)?node01(?=\\s|$))(?=.*\\s--ignore-daemonsets(=true)?(?=\\s|$))"
+explanation: "Accepted answer: kubectl drain node01 --ignore-daemonsets"

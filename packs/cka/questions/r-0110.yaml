@@ -1,0 +1,8 @@
+id: cka-r-0110
+type: recite
+domain: workloads
+competency: pods
+prompt: "Create a pod named messaging with image redis:alpine and the label tier=msg."
+accept:
+  - "^(kubectl|k) run messaging(?=.*\\s--image[ =]redis:alpine(?=\\s|$))(?=.*\\s(--labels|-l)[ =][\"']?tier=msg[\"']?(?=\\s|$))"
+explanation: "Accepted answer: kubectl run messaging --image=redis:alpine --labels='tier=msg'"
