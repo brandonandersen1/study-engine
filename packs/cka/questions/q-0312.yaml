@@ -4,10 +4,10 @@ domain: workloads
 competency: pod-admission-scheduling
 prompt: Namespace team-a has a ResourceQuota on limits.memory and no LimitRange. You create a pod without a memory limit. What happens?
 choices:
-- "It's rejected with a Forbidden error saying it must specify limits.memory"
-- "It's created with no limit"
-- "It's created with the quota's full amount"
-- It stays Pending
-answer: 0
+- "Created with the quota's full amount as its limit"
+- "Created without a memory limit, outside the quota"
+- Accepted but left Pending until a limit is set
+- "Rejected as Forbidden: it must specify limits.memory"
+answer: 3
 explanation: "When a quota covers a resource, every new pod must set it. A LimitRange with default limits fills them in automatically so pods aren't rejected."
 docs: "https://kubernetes.io/docs/concepts/policy/resource-quotas/"

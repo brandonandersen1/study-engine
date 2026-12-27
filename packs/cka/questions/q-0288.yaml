@@ -4,10 +4,10 @@ domain: storage
 competency: dynamic-provisioning
 prompt: How is a StorageClass marked as the cluster default?
 choices:
-- "The annotation storageclass.kubernetes.io/is-default-class: \"true\""
-- "spec.default: true"
-- Naming it default
-- The label kubernetes.io/default=true
+- "Annotation storageclass.kubernetes.io/is-default-class: \"true\""
+- Label storageclass.kubernetes.io/default=true on the class
+- "Naming it default and setting reclaimPolicy: Delete on it"
+- "Field spec.isDefault: true in the StorageClass spec section"
 answer: 0
 explanation: "PVCs with no storageClassName get the default class. If more than one class is marked default, the newest one is used, so remove the annotation from the old one."
 docs: "https://kubernetes.io/docs/tasks/administer-cluster/change-default-storage-class/"

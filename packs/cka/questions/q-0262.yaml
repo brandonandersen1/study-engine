@@ -4,10 +4,10 @@ domain: arch
 competency: kubeadm
 prompt: "kubeadm join ... --control-plane --certificate-key <key> fails because the uploaded certificates are gone. What do you do?"
 choices:
-- "On an existing control plane node, run kubeadm init phase upload-certs --upload-certs to get a new key"
-- Copy /etc/kubernetes/admin.conf to the new node
-- Run kubeadm token create
-- "Join it as a worker, then promote it"
-answer: 0
+- Run kubeadm token create to get a fresh certificate key
+- Copy /etc/kubernetes/admin.conf over to the new node
+- Run kubeadm init phase upload-certs --upload-certs again
+- "Join it as a worker first, then promote it with kubeadm upgrade"
+answer: 2
 explanation: "The control plane certificates uploaded to the kubeadm-certs Secret are deleted after two hours. Upload them again to get a fresh certificate key, then rerun the join."
 docs: "https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/high-availability/"

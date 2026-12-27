@@ -4,10 +4,10 @@ domain: troubleshooting
 competency: component-troubleshooting
 prompt: "The kubelet isn't starting any static pods on a node. Where do you find which directory it reads them from?"
 choices:
+- --pod-manifest-path in the kube-apiserver.yaml manifest
 - staticPodPath in /var/lib/kubelet/config.yaml
-- --pod-manifest-path in kube-apiserver.yaml
-- /etc/kubernetes/admin.conf
-- The kubeadm-config ConfigMap only
-answer: 0
+- The manifestDir field in the kubeadm-config ConfigMap
+- The clusters section of /etc/kubernetes/admin.conf
+answer: 1
 explanation: "staticPodPath in the kubelet config file sets the directory. On kubeadm clusters it is /etc/kubernetes/manifests. If it's wrong or missing, the control plane static pods won't start."
 docs: "https://kubernetes.io/docs/tasks/configure-pod-container/static-pod/"

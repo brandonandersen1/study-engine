@@ -4,10 +4,10 @@ domain: troubleshooting
 competency: node-troubleshooting
 prompt: "journalctl -u kubelet on node01 shows: unable to load client CA file /etc/kubernetes/pki/ca-old.crt: no such file or directory. Which file do you fix?"
 choices:
-- /etc/kubernetes/manifests/kube-apiserver.yaml
 - /var/lib/kubelet/config.yaml
 - /etc/cni/net.d/10-calico.conflist
+- /etc/kubernetes/manifests/kube-apiserver.yaml
 - $HOME/.kube/config
-answer: 1
+answer: 0
 explanation: "The kubelet's client CA path is authentication.x509.clientCAFile in /var/lib/kubelet/config.yaml. Point it at /etc/kubernetes/pki/ca.crt, then run systemctl restart kubelet."
 docs: "https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/"

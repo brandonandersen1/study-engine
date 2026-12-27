@@ -4,10 +4,10 @@ domain: arch
 competency: kustomize
 prompt: How do you see the YAML a kustomization produces without applying it?
 choices:
-- kubectl kustomize ./overlays/prod
-- kubectl apply -k ./overlays/prod --show
 - kubectl get kustomization
+- kubectl apply -k ./overlays/prod --show
 - helm template ./overlays/prod
-answer: 0
+- kubectl kustomize ./overlays/prod
+answer: 3
 explanation: "kubectl kustomize <dir> prints the rendered output. kubectl apply -k <dir> renders and applies it in one step."
 docs: "https://kubernetes.io/docs/tasks/manage-kubernetes-objects/kustomization/"

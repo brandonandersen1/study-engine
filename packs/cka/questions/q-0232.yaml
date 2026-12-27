@@ -4,10 +4,10 @@ domain: networking
 competency: network-policies
 prompt: Namespace app has a default deny egress policy. Which extra egress rule lets its pods resolve DNS names?
 choices:
-- Allow UDP and TCP port 53 to pods labeled k8s-app=kube-dns in the kube-system namespace
-- Allow TCP 443 to the API server
-- Allow ingress on port 53 to the app pods
-- Allow TCP 8080 to all namespaces
-answer: 0
+- Allow ingress on UDP 53 to the app pods from kube-system
+- Allow TCP 8080 egress to every namespace in the cluster
+- Allow TCP 443 to the API server Service in the default namespace
+- Allow UDP and TCP 53 to k8s-app=kube-dns pods in kube-system
+answer: 3
 explanation: "CoreDNS pods carry k8s-app=kube-dns. Select kube-system with namespaceSelector kubernetes.io/metadata.name: kube-system, in the same entry as the podSelector, and allow port 53 over both UDP and TCP."
 docs: "https://kubernetes.io/docs/concepts/services-networking/network-policies/"

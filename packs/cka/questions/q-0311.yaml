@@ -4,10 +4,10 @@ domain: workloads
 competency: pod-admission-scheduling
 prompt: Every container in a pod sets CPU and memory requests equal to its limits. Which QoS class does the pod get?
 choices:
-- Guaranteed
 - Burstable
-- BestEffort
+- Guaranteed
 - Critical
-answer: 0
+- BestEffort
+answer: 1
 explanation: "Guaranteed needs requests equal to limits for CPU and memory in every container. Some requests or limits set makes it Burstable. None set makes it BestEffort, which is evicted first under node pressure."
 docs: "https://kubernetes.io/docs/concepts/workloads/pods/pod-qos/"

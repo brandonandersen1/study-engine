@@ -4,10 +4,10 @@ domain: storage
 competency: reclaim-policies
 prompt: "A PV with reclaimPolicy Retain shows status Released after its PVC was deleted. A new PVC with matching size and class won't bind to it. Why, and what is the fix?"
 choices:
-- "The PV still has a claimRef to the old PVC; clean the data, then remove spec.claimRef (or recreate the PV)"
-- Retain PVs can only be used once; delete the disk
-- The new PVC needs the same name as the old one
-- Set reclaimPolicy to Recycle
-answer: 0
+- The new PVC must use the same name as the deleted PVC
+- "Change the PV's reclaimPolicy to Recycle so it frees itself"
+- The PV still has a claimRef; clean it up and remove claimRef
+- "Retain PVs bind only once, so delete and recreate the disk"
+answer: 2
 explanation: "Retain keeps the volume and its data for an admin to deal with. Once the claimRef is removed, the PV goes back to Available and can bind again."
 docs: "https://kubernetes.io/docs/concepts/storage/persistent-volumes/#retain"

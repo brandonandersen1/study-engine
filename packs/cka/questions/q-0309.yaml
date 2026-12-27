@@ -4,10 +4,10 @@ domain: workloads
 competency: self-healing
 prompt: "kubectl drain node01 keeps retrying with: Cannot evict pod as it would violate the pod's disruption budget. What does that mean?"
 choices:
-- A PodDisruptionBudget would drop below its minAvailable (or above maxUnavailable) if that pod were evicted
-- The pod has no controller
-- The node is cordoned already
-- The pod uses emptyDir
-answer: 0
+- The pod uses an emptyDir volume with data in it
+- "The pod has no controller, so it can't be evicted"
+- The node is already cordoned by another drain
+- Evicting it would break a PodDisruptionBudget
+answer: 3
 explanation: "Drain respects PDBs for voluntary evictions. Wait for replacement pods elsewhere, scale the app up, or adjust the PDB if allowed."
 docs: "https://kubernetes.io/docs/concepts/workloads/pods/disruptions/"

@@ -4,10 +4,10 @@ domain: storage
 competency: dynamic-provisioning
 prompt: "A PVC sets storageClassName: \"\" (an empty string). What happens?"
 choices:
-- No dynamic provisioning; it only binds to an existing PV that has no storage class
-- It uses the default StorageClass
-- It is rejected
-- It binds to any PV of the right size
+- No dynamic provisioning; it binds only to a PV with no class
+- It binds to any Available PV of the right size and mode
+- "It falls back to the cluster's default StorageClass"
+- The API server rejects it as an invalid class name
 answer: 0
 explanation: "An empty string means no class. Leaving storageClassName out entirely is different: then the default StorageClass is used, if one exists."
 docs: "https://kubernetes.io/docs/concepts/storage/persistent-volumes/#class-1"

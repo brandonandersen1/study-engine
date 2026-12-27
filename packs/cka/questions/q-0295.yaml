@@ -4,10 +4,10 @@ domain: storage
 competency: persistent-volumes
 prompt: You delete a PVC while a running pod still uses it. What happens?
 choices:
-- The PVC goes to Terminating and stays there until no pod uses it
+- It stays Terminating until no pod uses it
 - "It's deleted at once and the pod crashes"
-- The request is rejected
-- The PV is deleted but the PVC stays
+- "The PV is deleted, but the PVC remains"
+- The API server rejects the delete request
 answer: 0
 explanation: Storage object in use protection adds the kubernetes.io/pvc-protection finalizer. The PVC is removed only after the pods using it are gone. PVs bound to a PVC get similar protection.
 docs: "https://kubernetes.io/docs/concepts/storage/persistent-volumes/#storage-object-in-use-protection"

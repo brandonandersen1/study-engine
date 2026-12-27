@@ -4,10 +4,10 @@ domain: arch
 competency: kubeadm
 prompt: "How long are kubeadm's generated client and server certificates valid, and the CA?"
 choices:
-- Client and server certificates 1 year; the CA 10 years
-- Both 10 years
-- Both 1 year
-- 90 days and 1 year
-answer: 0
+- "Certificates 10 years, CA 10 years"
+- "Certificates 90 days, CA 1 year"
+- "Certificates 1 year, CA 1 year"
+- "Certificates 1 year, CA 10 years"
+answer: 3
 explanation: "kubeadm certs check-expiration shows the dates. kubeadm renews certificates during kubeadm upgrade, or you can run kubeadm certs renew all and then restart the control plane static pods."
 docs: "https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-certs/"

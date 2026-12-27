@@ -4,10 +4,10 @@ domain: troubleshooting
 competency: node-troubleshooting
 prompt: "On node01, systemctl status kubelet shows the service as inactive (dead) and disabled. Which command fixes it now and after a reboot?"
 choices:
-- systemctl start kubelet
 - systemctl enable --now kubelet
-- kubeadm reset
-- kubectl uncordon node01
-answer: 1
+- "systemctl start kubelet && systemctl status kubelet"
+- "kubeadm reset -f && kubeadm join"
+- "kubectl uncordon node01 && kubectl get nodes"
+answer: 0
 explanation: enable --now starts the service and also enables it at boot. start alone fixes it only until the next reboot. uncordon only changes schedulability.
 docs: "https://kubernetes.io/docs/tasks/debug/debug-cluster/"

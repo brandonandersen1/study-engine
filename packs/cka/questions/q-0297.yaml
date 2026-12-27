@@ -4,10 +4,10 @@ domain: workloads
 competency: rolling-updates
 prompt: "A Deployment has 4 replicas, maxSurge 25% and maxUnavailable 25%. During a rolling update, what is the most pods in total and the fewest available?"
 choices:
-- "5 in total, at least 3 available"
-- "8 in total, at least 2 available"
 - "4 in total, at least 4 available"
 - "5 in total, at least 4 available"
-answer: 0
+- "8 in total, at least 2 available"
+- "5 in total, at least 3 available"
+answer: 3
 explanation: "25% of 4 is 1. maxSurge rounds up and maxUnavailable rounds down, so the rollout can run one extra pod and have one pod unavailable at a time."
 docs: "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/#rolling-update-deployment"

@@ -4,10 +4,10 @@ domain: networking
 competency: gateway-api
 prompt: "An HTTPRoute in namespace web has a backendRef to a Service in namespace api, and the route reports RefNotPermitted. What allows it?"
 choices:
-- A ReferenceGrant in namespace api that allows HTTPRoutes from namespace web
-- A ReferenceGrant in namespace web
-- A ClusterRoleBinding
-- A NetworkPolicy in namespace api
+- A ReferenceGrant in namespace api allowing routes from web
+- A ReferenceGrant in namespace web allowing Services in api
+- A ClusterRoleBinding for the Gateway controller
+- A NetworkPolicy in namespace api allowing web
 answer: 0
 explanation: Cross namespace references need consent from the target namespace. The ReferenceGrant lives in the namespace that owns the Service.
 docs: "https://gateway-api.sigs.k8s.io/api-types/referencegrant/"

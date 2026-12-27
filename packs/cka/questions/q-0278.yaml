@@ -4,10 +4,10 @@ domain: arch
 competency: extension-interfaces
 prompt: What does CSI let storage vendors do?
 choices:
-- "Ship storage drivers outside the Kubernetes code, deployed as pods"
-- Change pod networking
-- Replace the container runtime
-- Store Secrets in an external vault without drivers
-answer: 0
+- Store Secrets in an external vault without RBAC
+- Change how pods get IP addresses on a node
+- Replace containerd with another container runtime
+- Ship storage drivers outside the Kubernetes code
+answer: 3
 explanation: "CSI drivers run as controller and node pods. A StorageClass names the CSI driver as its provisioner, and the driver creates and attaches the volumes."
 docs: "https://kubernetes.io/docs/concepts/storage/volumes/#csi"

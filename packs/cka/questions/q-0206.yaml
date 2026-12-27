@@ -4,13 +4,14 @@ domain: troubleshooting
 competency: node-troubleshooting
 prompt: "node01 is NotReady. The kubelet logs say it can't connect to the container runtime socket. Which steps help?"
 choices:
-- systemctl status containerd
-- "systemctl restart containerd, then systemctl restart kubelet"
+- kubeadm reset on node01 to clear its old state
 - crictl info to confirm the runtime answers
-- kubectl delete pods --all -A
+- kubectl delete pods --all -A to reset them
+- "systemctl restart containerd, then the kubelet"
+- systemctl status containerd
 answer:
-- 0
 - 1
-- 2
+- 3
+- 4
 explanation: "If containerd is down, the kubelet can't run or report pods. Check and restart the runtime first, confirm it answers with crictl, then restart the kubelet. Deleting pods doesn't touch the node problem."
 docs: "https://kubernetes.io/docs/setup/production-environment/container-runtimes/"

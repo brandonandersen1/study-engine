@@ -5,9 +5,9 @@ competency: self-healing
 prompt: "You need one log agent pod on every node, including nodes added later. Which workload fits?"
 choices:
 - DaemonSet
+- Job
 - Deployment with replicas set to the node count
 - StatefulSet
-- Job
 answer: 0
 explanation: A DaemonSet runs one pod per matching node and adds pods to new nodes automatically. Add tolerations if it must run on tainted nodes such as the control plane.
 docs: "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/"

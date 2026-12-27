@@ -4,10 +4,10 @@ domain: storage
 competency: persistent-volumes
 prompt: "A StatefulSet with volumeClaimTemplates is scaled from 3 replicas to 1. By default, what happens to the PVCs for pods 1 and 2?"
 choices:
-- "They are kept, so the data is still there if you scale back up"
-- They are deleted with the pods
-- They are bound to pod 0
-- They turn into emptyDir volumes
+- "They're kept, ready for when you scale up"
+- "They're rebound to pod 0 for reuse"
+- "They're deleted together with the pods"
+- "They're converted into emptyDir volumes"
 answer: 0
 explanation: persistentVolumeClaimRetentionPolicy defaults to Retain for both whenScaled and whenDeleted. Scaling back up reattaches the same claims by name.
 docs: "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/#persistentvolumeclaim-retention"

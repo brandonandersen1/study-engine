@@ -4,10 +4,10 @@ domain: arch
 competency: ha-control-plane
 prompt: What is the trade off of a stacked etcd topology compared with external etcd?
 choices:
-- "Stacked needs fewer machines, but losing a control plane node also loses an etcd member"
-- Stacked removes the need for a load balancer
-- External etcd runs on the workers
-- "Stacked etcd can't be backed up"
+- "Stacked uses fewer hosts, but a node loss also loses an etcd member"
+- "Stacked etcd can't be backed up with etcdctl snapshot save"
+- Stacked removes the need for a load balancer in front of the API
+- External etcd runs on the worker nodes instead of the control plane
 answer: 0
 explanation: "Stacked runs etcd on each control plane node, which kubeadm sets up by default. External etcd separates the two, which is more resilient but needs more hosts."
 docs: "https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/ha-topology/"

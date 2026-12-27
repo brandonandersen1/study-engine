@@ -4,10 +4,10 @@ domain: arch
 competency: kustomize
 prompt: A configMapGenerator creates a ConfigMap named app-config-7tg5k2. Why the suffix?
 choices:
-- "It's a hash of the content, so a change makes a new name and the Deployments using it roll out"
-- "It's a random ID to avoid name clashes"
-- "It's the namespace's UID"
-- It marks the ConfigMap as immutable
-answer: 0
+- A random ID that Kustomize adds to avoid clashes with old objects
+- "A content hash, so a change gives a new name and a rollout"
+- "The first characters of the namespace's UID"
+- A marker that tells Kubernetes it is immutable
+answer: 1
 explanation: "Kustomize updates every reference to the new name, so pods using it are replaced with the new config. Turn it off with generatorOptions disableNameSuffixHash: true."
 docs: "https://kubernetes.io/docs/tasks/manage-kubernetes-objects/kustomization/"

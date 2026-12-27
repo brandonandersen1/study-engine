@@ -5,9 +5,9 @@ competency: network-policies
 prompt: "Which label can a namespaceSelector use to match namespace prod by name, without you adding any labels?"
 choices:
 - "kubernetes.io/metadata.name: prod"
-- "name: prod"
-- "namespace: prod"
-- "k8s.io/namespace: prod"
+- "kubernetes.io/namespace-name: prod"
+- "topology.kubernetes.io/name: prod"
+- "metadata.namespace.k8s.io: prod"
 answer: 0
 explanation: "Kubernetes sets the kubernetes.io/metadata.name label on every namespace to its name, so you can target a namespace without labeling it."
 docs: "https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/#automatic-labelling"

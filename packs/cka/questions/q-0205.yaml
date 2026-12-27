@@ -4,10 +4,10 @@ domain: troubleshooting
 competency: node-troubleshooting
 prompt: "node02 has the taint node.kubernetes.io/disk-pressure:NoSchedule and nobody added it by hand. Where did it come from?"
 choices:
-- The node lifecycle controller added it because the kubelet reported the DiskPressure condition
-- The scheduler added it after a pod failed to fit
-- kube-proxy added it when iptables rules failed
-- It is left over from kubeadm join
+- "The node lifecycle controller, after the kubelet reported DiskPressure"
+- "The scheduler, after a pod failed to fit on node02 because of disk"
+- "kube-proxy, after it failed to write iptables rules to a full disk"
+- "kubeadm join, which adds it until the node passes its first check"
 answer: 0
 explanation: "The node lifecycle controller in kube-controller-manager taints nodes based on their conditions. The taint goes away when the kubelet reports the pressure is gone, for example after you free disk space."
 docs: "https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/#taint-nodes-by-condition"

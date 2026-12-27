@@ -4,10 +4,10 @@ domain: arch
 competency: kubeadm
 prompt: You plan to add more control plane nodes later. Which kubeadm init option must you set from the start?
 choices:
-- "--control-plane-endpoint, a shared DNS name or load balancer address"
 - --pod-network-cidr
+- --apiserver-advertise-address
 - --upload-certs
-- --ignore-preflight-errors=all
-answer: 0
+- --control-plane-endpoint
+answer: 3
 explanation: "Every node and kubeconfig uses this endpoint to reach the API server. Changing it later is hard, so set it at init even if you start with a single control plane."
 docs: "https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/high-availability/"

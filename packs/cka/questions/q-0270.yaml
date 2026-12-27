@@ -4,10 +4,10 @@ domain: arch
 competency: helm
 prompt: Where does Helm 3 store information about installed releases?
 choices:
-- "In Secrets in the release's namespace"
 - In a Tiller pod in kube-system
+- "In etcd, under a key prefix that only Helm reads"
 - In ~/.helm on your laptop
-- In etcd under its own key prefix
-answer: 0
+- "In Secrets in the release's namespace"
+answer: 3
 explanation: "Each release revision is a Secret of type helm.sh/release.v1 in the release's namespace. That's how helm history and helm rollback know earlier revisions."
 docs: "https://helm.sh/docs/topics/advanced/#storage-backends"

@@ -4,10 +4,10 @@ domain: workloads
 competency: autoscaling
 prompt: "By default, how long does the HPA wait before scaling down after load drops?"
 choices:
-- A 300 second stabilization window
-- No delay
 - 30 seconds
-- 1 hour
-answer: 0
+- 3600 seconds
+- No delay
+- 300 seconds
+answer: 3
 explanation: "The HPA uses the highest recommendation from the last 5 minutes when scaling down, to avoid flapping. Change it with behavior.scaleDown.stabilizationWindowSeconds."
 docs: "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/#stabilization-window"

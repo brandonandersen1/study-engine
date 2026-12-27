@@ -4,10 +4,10 @@ domain: workloads
 competency: rolling-updates
 prompt: You run kubectl scale deployment web --replicas=6. Does that add a revision to kubectl rollout history?
 choices:
-- No; only changes to the pod template create a revision
-- "Yes, every change creates one"
-- "Yes, but only with --record"
-- Only if the image changes too
+- No; only pod template changes add one
+- Yes; every change to a Deployment adds one
+- Only if the image changes at the same time
+- "Yes, but only when you pass --record"
 answer: 0
 explanation: "A rollout and a new ReplicaSet happen only when spec.template changes (image, env, labels and so on). Scaling just changes the replica count of the current ReplicaSet."
 docs: "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/#updating-a-deployment"

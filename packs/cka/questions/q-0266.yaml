@@ -4,13 +4,13 @@ domain: arch
 competency: cluster-upgrade
 prompt: Which rules hold during a kubeadm cluster upgrade?
 choices:
-- Upgrade the control plane before the workers
-- Use kubeadm upgrade apply on the first control plane node and kubeadm upgrade node on the others
 - Point apt at the pkgs.k8s.io repository for the new minor version
+- Use kubeadm upgrade apply on the first control plane node and kubeadm upgrade node on the others
 - Upgrade all nodes at the same moment without draining
+- Upgrade the control plane before the workers
 answer:
 - 0
 - 1
-- 2
+- 3
 explanation: "The kubelet may not be newer than the API server, so the control plane goes first. Each minor version has its own pkgs.k8s.io repository, so you change the repo line before installing. Drain each node before upgrading its kubelet."
 docs: "https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-upgrade/"

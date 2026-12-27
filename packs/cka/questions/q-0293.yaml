@@ -4,10 +4,10 @@ domain: storage
 competency: volume-types
 prompt: "Which volume type mounts a file or directory from the node's own filesystem into the pod?"
 choices:
-- hostPath
-- emptyDir
 - projected
+- emptyDir
+- hostPath
 - downwardAPI
-answer: 0
+answer: 2
 explanation: "hostPath ties the pod to what's on that node and can expose the host. It's mostly for system agents and single-node test clusters, not for app data."
 docs: "https://kubernetes.io/docs/concepts/storage/volumes/#hostpath"

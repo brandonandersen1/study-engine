@@ -4,10 +4,10 @@ domain: troubleshooting
 competency: resource-monitoring
 prompt: "A container keeps restarting. kubectl describe pod shows Last State: Terminated, Reason: OOMKilled, Exit Code: 137. What is the fix?"
 choices:
-- "Raise the container's memory limit, or lower the app's memory use"
-- Raise the CPU limit
-- Add a readiness probe
-- Set restartPolicy to Never
-answer: 0
+- Add a readiness probe so the pod stops getting traffic when busy
+- "Raise the container's CPU limit so the app gets more headroom"
+- "Raise the container's memory limit or cut the app's memory use"
+- Set restartPolicy to Never so the kubelet stops the restarts
+answer: 2
 explanation: "OOMKilled means the container went over its memory limit and the kernel killed it (137 = 128 + SIGKILL). Going over a CPU limit only throttles the container; it doesn't kill it."
 docs: "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"

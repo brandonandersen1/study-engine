@@ -7,7 +7,7 @@ choices:
   - Only one node can mount the volume
   - Only one pod in the cluster can mount the volume
   - The volume is read only for every pod but one
-  - Pods on the same node share the volume
+  - Pods on the same node share it, but only one can write
 answer: 1
 explanation: RWOP limits access to a single pod, stricter than RWO which limits to a single node.
 docs: https://kubernetes.io/docs/concepts/storage/persistent-volumes/#access-modes

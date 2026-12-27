@@ -5,13 +5,13 @@ competency: network-policies
 prompt: Which statements about NetworkPolicy are true?
 choices:
 - NetworkPolicies are namespaced objects
-- They only allow traffic; the result is the union of every policy that selects a pod
-- A pod that no policy selects accepts all traffic
 - "Policies are applied to Service ClusterIPs, not pods"
 - "If ingress is denied on pod A, replies to connections that pod A opens are also blocked"
+- They only allow traffic; the result is the union of every policy that selects a pod
+- A pod that no policy selects accepts all traffic
 answer:
 - 0
-- 1
-- 2
+- 3
+- 4
 explanation: "Policies select pods by label and are additive allow lists; there are no deny rules. Pods are isolated only once some policy selects them. Policies are stateful, so reply traffic for an allowed connection is allowed."
 docs: "https://kubernetes.io/docs/concepts/services-networking/network-policies/"

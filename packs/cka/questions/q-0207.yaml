@@ -4,10 +4,10 @@ domain: troubleshooting
 competency: node-troubleshooting
 prompt: "Pods on node02 show status Evicted. kubectl describe on one says: The node was low on resource: ephemeral-storage. What happened?"
 choices:
-- The kubelet evicted pods because the node ran low on disk (node-pressure eviction)
-- The scheduler preempted them for a higher priority pod
-- The kernel OOM killer stopped them
-- Someone ran kubectl drain node02
-answer: 0
+- "An admin ran kubectl drain node02, which marks pods Evicted"
+- The kernel OOM killer stopped them when node memory ran out
+- The kubelet evicted them because node02 ran low on disk space
+- The scheduler preempted them to make room for higher priority pods
+answer: 2
 explanation: "Node-pressure eviction is done by the kubelet when memory, disk or PIDs run low. Free disk space on the node (images, logs, emptyDir data) and set ephemeral-storage requests and limits."
 docs: "https://kubernetes.io/docs/concepts/scheduling-eviction/node-pressure-eviction/"

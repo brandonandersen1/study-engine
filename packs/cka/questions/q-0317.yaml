@@ -4,10 +4,10 @@ domain: workloads
 competency: pod-admission-scheduling
 prompt: "A pod spec sets spec.nodeName: node02. What does that do?"
 choices:
-- Skips the scheduler and assigns the pod straight to node02
-- Adds a preference for node02
-- "Adds a toleration for node02's taints"
-- Labels node02
-answer: 0
+- Adds the label nodeName=node02 to node02
+- Skips the scheduler and binds the pod to node02
+- "Adds tolerations for all of node02's taints"
+- Adds a soft scheduling preference for node02
+answer: 1
 explanation: "With nodeName set, the scheduler isn't involved, so resource checks and NoSchedule taints aren't evaluated by it. The kubelet on node02 can still reject the pod, for example for lack of resources."
 docs: "https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/#nodename"

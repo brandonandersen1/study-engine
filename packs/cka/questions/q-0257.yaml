@@ -4,10 +4,10 @@ domain: arch
 competency: cluster-infra-prep
 prompt: kubeadm defaults the kubelet to the systemd cgroup driver. What do you set in /etc/containerd/config.toml so containerd matches?
 choices:
+- "cgroup_driver = \"cgroupfs\" in the plugins section"
+- systemd_cgroup = false under the cri section
+- "Nothing, since containerd detects the driver itself"
 - SystemdCgroup = true in the runc options
-- cgroup_driver = cgroupfs
-- Nothing; containerd detects it on its own
-- disable_cgroup = true
-answer: 0
+answer: 3
 explanation: The kubelet and the runtime must use the same cgroup driver. A mismatch leads to unstable nodes and pods that keep restarting. Restart containerd after the change.
 docs: "https://kubernetes.io/docs/setup/production-environment/container-runtimes/"

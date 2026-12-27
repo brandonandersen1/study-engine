@@ -5,7 +5,7 @@ competency: service-endpoints
 prompt: "A Service returns no response and its endpoint list is empty. The pods are Running and Ready. What is the most likely cause?"
 choices:
   - "The Service selector does not match the pod labels"
-  - "kube-proxy is in iptables mode"
+  - "kube-proxy is in iptables mode instead of nftables mode"
   - "The Service has no nodePort"
   - "CoreDNS is out of memory"
 answer: 0

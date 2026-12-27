@@ -4,10 +4,10 @@ domain: troubleshooting
 competency: container-logs
 prompt: Where does the kubelet keep container log files on a node?
 choices:
-- "/var/log/pods, with symlinks in /var/log/containers"
-- /var/lib/etcd
-- /etc/kubernetes/logs
-- /var/log/kube-apiserver.log only
-answer: 0
+- "/etc/kubernetes/logs, one file per static pod"
+- "/var/log/pods, linked from /var/log/containers"
+- "/var/log/kube-apiserver.log, for every pod on the node"
+- "/var/lib/etcd, alongside the cluster state data"
+answer: 1
 explanation: "Containers write to stdout and stderr, and the runtime saves that under /var/log/pods/<namespace>_<pod>_<uid>/<container>/. These files are what kubectl logs reads, and they're useful when the API server is down."
 docs: "https://kubernetes.io/docs/concepts/cluster-administration/logging/"

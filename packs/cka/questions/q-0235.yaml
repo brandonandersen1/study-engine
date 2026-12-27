@@ -4,10 +4,10 @@ domain: networking
 competency: gateway-api
 prompt: "In Gateway API, which resource does an application developer usually create to route /api to their Service?"
 choices:
-- HTTPRoute
 - GatewayClass
 - Gateway
 - IngressClass
-answer: 0
+- HTTPRoute
+answer: 3
 explanation: "The roles are split: the infrastructure provider supplies the GatewayClass, the cluster operator creates the Gateway (listeners, ports, TLS), and app teams attach HTTPRoutes to it with parentRefs."
 docs: "https://kubernetes.io/docs/concepts/services-networking/gateway/"

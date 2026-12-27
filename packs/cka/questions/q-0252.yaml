@@ -4,10 +4,10 @@ domain: networking
 competency: coredns
 prompt: A pod in namespace dev runs nslookup db. Service db exists only in namespace prod. What happens?
 choices:
-- The lookup fails; use db.prod or db.prod.svc.cluster.local
 - "It resolves, because names are cluster wide"
+- "CoreDNS forwards it to the node's upstream DNS, which finds it"
 - It resolves to the first namespace alphabetically
-- "CoreDNS forwards it to the node's DNS and finds it"
-answer: 0
+- The lookup fails; use db.prod or db.prod.svc.cluster.local
+answer: 3
 explanation: "The pod's search list starts with its own namespace, so db is tried as db.dev.svc.cluster.local. Add the namespace to reach a Service in another namespace."
 docs: "https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/"

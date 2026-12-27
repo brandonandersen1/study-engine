@@ -5,13 +5,13 @@ competency: node-troubleshooting
 prompt: Which of these are node conditions that the kubelet reports?
 choices:
 - Ready
-- DiskPressure
 - PIDPressure
 - ImagePullBackOff
 - CrashLoopBackOff
+- DiskPressure
 answer:
 - 0
 - 1
-- 2
+- 4
 explanation: "Node conditions include Ready, DiskPressure, MemoryPressure, PIDPressure and NetworkUnavailable. ImagePullBackOff and CrashLoopBackOff are container states in a pod, not node conditions."
 docs: "https://kubernetes.io/docs/concepts/architecture/nodes/"

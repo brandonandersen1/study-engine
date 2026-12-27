@@ -4,10 +4,10 @@ domain: troubleshooting
 competency: network-troubleshooting
 prompt: The kube-proxy pods are in CrashLoopBackOff on every node. What stops working first?
 choices:
-- Reaching Services through their ClusterIP and NodePort
-- Pod to pod traffic by pod IP
-- Scheduling new pods
-- kubectl access to the API server
+- Traffic to Services through ClusterIPs and NodePorts
+- Pod to pod traffic between nodes using pod IPs
+- kubectl access to the API server on port 6443 from every node
+- Scheduling of new pods onto the worker nodes
 answer: 0
 explanation: "kube-proxy programs the rules that turn Service IPs and node ports into pod IPs. Pod IP traffic is handled by the CNI plugin, so it keeps working. Existing rules may linger, but they won't update."
 docs: "https://kubernetes.io/docs/reference/command-line-tools-reference/kube-proxy/"

@@ -4,10 +4,10 @@ domain: workloads
 competency: autoscaling
 prompt: Which statements about an HPA using autoscaling/v2 are true?
 choices:
-- It can scale on CPU and memory utilization
-- It can use custom or external metrics if an adapter provides them
+- It can use custom metrics through an adapter
 - It needs minReplicas no larger than maxReplicas
-- "It changes the pods' CPU requests"
+- It can scale on CPU and memory utilization
+- "It raises or lowers the pods' CPU requests"
 answer:
 - 0
 - 1

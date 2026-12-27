@@ -6,11 +6,11 @@ prompt: Which are requirements of the Kubernetes network model?
 choices:
 - Every pod gets its own IP address
 - Pods can reach all other pods without NAT
-- "Agents on a node, such as the kubelet, can reach all pods on that node"
 - "Pods share the node's IP and must use different ports"
+- "Agents on a node, such as the kubelet, can reach all pods on that node"
 answer:
 - 0
 - 1
-- 2
+- 3
 explanation: "Kubernetes gives each pod its own IP and expects a flat network between pods. The CNI plugin implements it. Containers inside one pod share the pod's IP and talk over localhost."
 docs: "https://kubernetes.io/docs/concepts/services-networking/"

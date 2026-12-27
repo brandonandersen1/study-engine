@@ -4,10 +4,10 @@ domain: arch
 competency: ha-control-plane
 prompt: An etcd cluster has 3 members. How many can fail while it keeps quorum?
 choices:
-- '1'
-- '2'
 - '0'
 - '3'
-answer: 0
+- '1'
+- '2'
+answer: 2
 explanation: "Quorum is a majority: (n / 2) + 1. Three members need 2, so one can fail. Five members need 3, so two can fail. That's why etcd clusters use odd sizes."
 docs: "https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/"

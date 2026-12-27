@@ -4,10 +4,10 @@ domain: networking
 competency: ingress
 prompt: "For TLS on an Ingress, where must the certificate Secret be and what type is it?"
 choices:
-- "In the same namespace as the Ingress, type kubernetes.io/tls with tls.crt and tls.key"
-- "In kube-system, type Opaque"
-- "In any namespace, type Opaque"
-- In a ConfigMap named after the host
-answer: 0
+- "A ConfigMap named after the host, in the Ingress namespace"
+- "Same namespace as the Ingress, type kubernetes.io/tls"
+- "Any namespace, as long as the Secret type is Opaque"
+- "The kube-system namespace, type Opaque with the cert"
+answer: 1
 explanation: "The Ingress spec.tls entry names a Secret in its own namespace. Create it with kubectl create secret tls <name> --cert=<file> --key=<file>."
 docs: "https://kubernetes.io/docs/concepts/services-networking/ingress/"

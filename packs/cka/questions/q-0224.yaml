@@ -4,10 +4,10 @@ domain: troubleshooting
 competency: network-troubleshooting
 prompt: "From a test pod, curl web.prod.svc.cluster.local fails with could not resolve host, but curl to the Service's ClusterIP works. Where do you look first?"
 choices:
-- "CoreDNS: its pods in kube-system, the kube-dns Service endpoints and the coredns ConfigMap"
-- kube-proxy on the node
-- "The Service's selector"
-- "The pod's resource limits"
-answer: 0
+- "The Service: its selector, ports and EndpointSlices"
+- "kube-proxy: its pods and the iptables rules on each node"
+- "CoreDNS: its pods, the kube-dns endpoints and its ConfigMap"
+- "The client pod: its resource limits, probes and security context"
+answer: 2
 explanation: "The IP works, so the Service and kube-proxy are fine and only name resolution fails. Check CoreDNS, and check for an egress NetworkPolicy blocking port 53."
 docs: "https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/"

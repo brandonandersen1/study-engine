@@ -4,10 +4,10 @@ domain: workloads
 competency: self-healing
 prompt: Which workload gives each pod a stable name like db-0 and its own PVC?
 choices:
-- StatefulSet with a headless Service
-- Deployment
-- DaemonSet
+- Deployment with a headless Service
+- StatefulSet
 - ReplicaSet
-answer: 0
+- DaemonSet
+answer: 1
 explanation: "StatefulSet pods keep their ordinal names, DNS names through the headless Service, and per-pod PVCs from volumeClaimTemplates across rescheduling."
 docs: "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/"

@@ -4,10 +4,10 @@ domain: troubleshooting
 competency: pod-troubleshooting
 prompt: "A pod stays Pending with this event: 0/3 nodes are available: 1 node(s) had untolerated taint {node-role.kubernetes.io/control-plane: }, 2 Insufficient memory. You must keep workloads off the control plane. What do you do?"
 choices:
-- "Lower the pod's memory request or add memory to the workers"
-- Add a toleration for the control-plane taint
-- Remove the taint from the control plane node
-- Set spec.nodeName to the control plane node
-answer: 0
+- Remove the control-plane taint from the control plane node
+- Add a toleration for the control-plane taint to the pod
+- Lower the memory request or add memory to the workers
+- Set spec.nodeName so the pod skips the scheduler
+answer: 2
 explanation: "The workers fail on memory, not taints. The scheduler places pods by requests, so lowering the request (if the app allows) or adding capacity fixes it without using the control plane."
 docs: "https://kubernetes.io/docs/concepts/scheduling-eviction/kube-scheduler/"

@@ -4,12 +4,12 @@ domain: storage
 competency: volume-types
 prompt: Which statements about PV and PVC scope are true?
 choices:
-- PersistentVolumes are cluster scoped
-- PersistentVolumeClaims are namespaced
 - A pod can use a PVC from another namespace
+- PersistentVolumes are cluster scoped
 - StorageClasses are namespaced
+- PersistentVolumeClaims are namespaced
 answer:
-- 0
 - 1
+- 3
 explanation: A pod can only mount PVCs in its own namespace. PVs and StorageClasses are cluster scoped.
 docs: "https://kubernetes.io/docs/concepts/storage/persistent-volumes/"

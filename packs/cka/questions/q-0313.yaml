@@ -4,10 +4,10 @@ domain: workloads
 competency: pod-admission-scheduling
 prompt: What does a LimitRange do in a namespace?
 choices:
-- "Sets default requests and limits, and min and max values, for containers created there"
-- Caps the total resources the namespace can use
-- Limits the number of pods per node
-- Rate limits API calls
-answer: 0
+- "Caps the total CPU, memory and storage the namespace can use"
+- Limits how many pods can run on each node
+- Sets default and min/max requests and limits per container
+- Rate limits API requests from the namespace
+answer: 2
 explanation: "LimitRange works per container or pod. ResourceQuota caps totals for the whole namespace. They're often used together."
 docs: "https://kubernetes.io/docs/concepts/policy/limit-range/"

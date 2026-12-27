@@ -4,10 +4,10 @@ domain: arch
 competency: cluster-infra-prep
 prompt: Which inbound ports must be open on a kubeadm control plane node?
 choices:
-- 6443 for the API server
-- 2379 to 2380 for etcd
 - 10250 for the kubelet API
-- '3306'
+- 2379 to 2380 for etcd
+- 6443 for the API server
+- 3306 for the cluster database
 - 53 on the host for CoreDNS
 answer:
 - 0
