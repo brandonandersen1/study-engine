@@ -1,0 +1,13 @@
+id: cka-q-0209
+type: mcq
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: The kube-apiserver static pod keeps restarting after someone edited its configuration. Where do you fix it?
+choices:
+- /etc/kubernetes/manifests/kube-apiserver.yaml on the control plane node
+- kubectl edit pod kube-apiserver-controlplane -n kube-system
+- /etc/systemd/system/kube-apiserver.service
+- A ConfigMap named kube-apiserver in kube-system
+answer: 0
+explanation: "The kubelet runs static pods from the manifest directory and recreates them when the file changes. The object you see through kubectl is a read-only mirror pod, so editing it does nothing."
+docs: "https://kubernetes.io/docs/tasks/configure-pod-container/static-pod/"

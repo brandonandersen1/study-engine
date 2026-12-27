@@ -1,0 +1,13 @@
+id: cka-q-0265
+type: mcq
+domain: arch
+competency: cluster-upgrade
+prompt: On the first control plane node you have run kubeadm upgrade apply. What comes next on that node?
+choices:
+- "Drain it, upgrade the kubelet and kubectl packages, restart the kubelet, then uncordon it"
+- Run kubeadm upgrade node
+- Reboot all workers
+- Run kubeadm reset
+answer: 0
+explanation: "upgrade apply only upgrades the control plane static pods. The kubelet is a package, so you drain, install the new kubelet and kubectl, run systemctl daemon-reload and systemctl restart kubelet, then uncordon."
+docs: "https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-upgrade/"

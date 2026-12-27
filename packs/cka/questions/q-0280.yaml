@@ -1,0 +1,13 @@
+id: cka-q-0280
+type: mcq
+domain: arch
+competency: operators
+prompt: What happens to existing custom resources when you delete their CRD?
+choices:
+- They are all deleted too
+- They stay and can still be read
+- They move to the default namespace
+- The deletion is blocked
+answer: 0
+explanation: Deleting a CRD removes the type and every object of that type. Back up the objects first if you need them.
+docs: "https://kubernetes.io/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definitions/#delete-a-customresourcedefinition"

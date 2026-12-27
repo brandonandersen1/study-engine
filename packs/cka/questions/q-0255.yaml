@@ -1,0 +1,13 @@
+id: cka-q-0255
+type: mcq
+domain: networking
+competency: coredns
+prompt: "A pod's /etc/resolv.conf lists nameserver 10.96.0.10. What is that address?"
+choices:
+- "The ClusterIP of the kube-dns Service, which fronts the CoreDNS pods"
+- "The control plane node's IP"
+- "The node's upstream DNS server"
+- "The API server's Service IP"
+answer: 0
+explanation: The kubelet writes the cluster DNS Service IP (clusterDNS in the kubelet config) into pods with the default dnsPolicy ClusterFirst. The Service is still named kube-dns even though CoreDNS runs behind it.
+docs: "https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/"

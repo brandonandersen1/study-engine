@@ -1,0 +1,9 @@
+id: cka-r-0204
+type: recite
+domain: troubleshooting
+competency: container-logs
+prompt: Show the last 50 lines from every container in all pods with the label app=web.
+accept:
+- "^(kubectl|k) logs(?=.*\\s(?:(-l|--selector)[= ]app=web)(?:\\s|$))(?=.*\\s(?:--all-containers(=true)?)(?:\\s|$))(?=.*\\s(?:--tail[= ]50)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl logs -l app=web --all-containers --tail=50"
+docs: "https://kubernetes.io/docs/concepts/cluster-administration/logging/"

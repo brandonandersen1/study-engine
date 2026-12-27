@@ -1,0 +1,17 @@
+id: cka-q-0241
+type: multi
+domain: networking
+competency: gateway-api
+prompt: Which of these can you use in an HTTPRoute rule?
+choices:
+- "matches on path, headers or query parameters"
+- backendRefs to Services
+- "filters such as RequestRedirect, URLRewrite and RequestHeaderModifier"
+- nodeSelector
+- ingressClassName
+answer:
+- 0
+- 1
+- 2
+explanation: "A rule matches requests, optionally filters them, then sends them to backends. ingressClassName belongs to Ingress, and nodeSelector to pods."
+docs: "https://gateway-api.sigs.k8s.io/api-types/httproute/"

@@ -1,0 +1,13 @@
+id: cka-q-0277
+type: mcq
+domain: arch
+competency: extension-interfaces
+prompt: "A new node stays NotReady. The kubelet logs say: network plugin not ready: cni config uninitialized. What is missing?"
+choices:
+- A CNI plugin; its config goes in /etc/cni/net.d and its binaries in /opt/cni/bin
+- The kube-proxy ConfigMap
+- A CSI driver
+- A StorageClass
+answer: 0
+explanation: "Until a network plugin is installed, usually as a DaemonSet that writes the config onto each node, the kubelet reports the network as not ready and pods can't get IPs."
+docs: "https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/"

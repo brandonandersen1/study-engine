@@ -1,0 +1,13 @@
+id: cka-q-0221
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: A container exits with code 127 right after it starts. What is the most likely cause?
+choices:
+- "The command or binary in command or args doesn't exist in the image"
+- It went over its memory limit
+- Its liveness probe failed
+- A rollout sent it SIGTERM
+answer: 0
+explanation: "127 is the shell's command not found. 137 is SIGKILL (often OOMKilled), 143 is SIGTERM (a normal stop), and 1 is usually an error inside the app. Check command and args with kubectl describe."
+docs: "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"

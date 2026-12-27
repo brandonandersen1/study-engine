@@ -1,0 +1,13 @@
+id: cka-q-0254
+type: mcq
+domain: networking
+competency: coredns
+prompt: "What is the DNS name of a pod with IP 10.244.1.5 in namespace web, in a cluster with domain cluster.local?"
+choices:
+- 10-244-1-5.web.pod.cluster.local
+- 10.244.1.5.web.svc.cluster.local
+- pod-10-244-1-5.cluster.local
+- web.10-244-1-5.pod
+answer: 0
+explanation: "Pod A records use the IP with dashes, then the namespace, then pod.<cluster domain>. Services use <service>.<namespace>.svc.<cluster domain>."
+docs: "https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/"

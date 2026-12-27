@@ -1,0 +1,17 @@
+id: cka-q-0204
+type: multi
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: Which of these are node conditions that the kubelet reports?
+choices:
+- Ready
+- DiskPressure
+- PIDPressure
+- ImagePullBackOff
+- CrashLoopBackOff
+answer:
+- 0
+- 1
+- 2
+explanation: "Node conditions include Ready, DiskPressure, MemoryPressure, PIDPressure and NetworkUnavailable. ImagePullBackOff and CrashLoopBackOff are container states in a pod, not node conditions."
+docs: "https://kubernetes.io/docs/concepts/architecture/nodes/"

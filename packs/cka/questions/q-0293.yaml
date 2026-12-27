@@ -1,0 +1,13 @@
+id: cka-q-0293
+type: mcq
+domain: storage
+competency: volume-types
+prompt: "Which volume type mounts a file or directory from the node's own filesystem into the pod?"
+choices:
+- hostPath
+- emptyDir
+- projected
+- downwardAPI
+answer: 0
+explanation: "hostPath ties the pod to what's on that node and can expose the host. It's mostly for system agents and single-node test clusters, not for app data."
+docs: "https://kubernetes.io/docs/concepts/storage/volumes/#hostpath"

@@ -1,0 +1,9 @@
+id: cka-r-0226
+type: recite
+domain: storage
+competency: reclaim-policies
+prompt: Change PV data-pv to use the Retain reclaim policy.
+accept:
+- "^(kubectl|k) patch (pv|persistentvolumes?)[ /]data-pv(?=.*\\s(?:(-p|--patch)[= ]'?\\{\\\"spec\\\":\\{\\\"persistentVolumeReclaimPolicy\\\":\\\"Retain\\\"\\}\\}'?)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl patch pv data-pv -p '{\"spec\":{\"persistentVolumeReclaimPolicy\":\"Retain\"}}'"
+docs: "https://kubernetes.io/docs/tasks/administer-cluster/change-pv-reclaim-policy/"

@@ -1,0 +1,13 @@
+id: cka-q-0226
+type: mcq
+domain: troubleshooting
+competency: network-troubleshooting
+prompt: "In namespace app, someone applied a NetworkPolicy with podSelector: {}, policyTypes: [Egress] and no egress rules. Now no pod there can resolve names. Why?"
+choices:
+- "The policy blocks all egress, including DNS traffic to CoreDNS on port 53"
+- CoreDNS crashed
+- The policy deleted the kube-dns Service
+- ndots changed in the pods
+answer: 0
+explanation: An empty egress list denies all outbound traffic for the selected pods. Add an egress rule allowing UDP and TCP 53 to the CoreDNS pods in kube-system.
+docs: "https://kubernetes.io/docs/concepts/services-networking/network-policies/"

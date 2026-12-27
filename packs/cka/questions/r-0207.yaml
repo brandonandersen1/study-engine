@@ -1,0 +1,10 @@
+id: cka-r-0207
+type: recite
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: List only Warning events in namespace prod.
+accept:
+- "^(kubectl|k) events(?=.*\\s(?:(-n|--namespace)[= ]prod)(?:\\s|$))(?=.*\\s(?:--types[= ]Warning)(?:\\s|$)).*$"
+- "^(kubectl|k) get (events|ev)(?=.*\\s(?:(-n|--namespace)[= ]prod)(?:\\s|$))(?=.*\\s(?:--field-selector[= ]type=Warning)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl events -n prod --types=Warning"
+docs: "https://kubernetes.io/docs/reference/kubectl/quick-reference/"

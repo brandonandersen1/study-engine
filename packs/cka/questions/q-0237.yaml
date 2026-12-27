@@ -1,0 +1,13 @@
+id: cka-q-0237
+type: mcq
+domain: networking
+competency: gateway-api
+prompt: "kubectl get gatewayclass returns: the server doesn't have a resource type gatewayclass. Why?"
+choices:
+- "The Gateway API CRDs aren't installed"
+- Gateway API was removed in v1.35
+- You need cluster-admin to see it
+- "GatewayClass is namespaced, so you need -n"
+answer: 0
+explanation: "Gateway API isn't built into the API server. Its resources are CRDs you install, plus a controller that implements them."
+docs: "https://kubernetes.io/docs/concepts/services-networking/gateway/"

@@ -1,0 +1,6 @@
+id: cka-f-0214
+domain: arch
+competency: cluster-upgrade
+front: What is the full kubeadm upgrade sequence for one control plane node?
+back: "1. Switch the repo to the new minor version, apt-mark unhold, install the new kubeadm. 2. kubeadm upgrade plan, then kubeadm upgrade apply v1.x.y (other control planes: kubeadm upgrade node). 3. kubectl drain the node. 4. Install the new kubelet and kubectl, daemon-reload, restart kubelet. 5. kubectl uncordon. 6. apt-mark hold."
+docs: "https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-upgrade/"

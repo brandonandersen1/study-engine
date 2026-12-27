@@ -1,0 +1,6 @@
+id: cka-f-0216
+domain: arch
+competency: helm
+front: Which Helm commands should you know for the exam?
+back: "helm repo add / repo update / search repo, helm show values, helm install <release> <chart> --version -n --create-namespace --set or -f values.yaml, helm upgrade (--install), helm list -A, helm history, helm rollback, helm uninstall, helm template to render without installing."
+docs: "https://helm.sh/docs/helm/helm/"

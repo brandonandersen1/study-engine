@@ -1,0 +1,9 @@
+id: cka-r-0209
+type: recite
+domain: networking
+competency: network-policies
+prompt: List the NetworkPolicies in namespace app.
+accept:
+- "^(kubectl|k) get (networkpolic(y|ies)|netpol)(?=.*\\s(?:(-n|--namespace)[= ]app)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl get networkpolicies -n app"
+docs: "https://kubernetes.io/docs/concepts/services-networking/network-policies/"

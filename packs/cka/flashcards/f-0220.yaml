@@ -1,0 +1,6 @@
+id: cka-f-0220
+domain: storage
+competency: dynamic-provisioning
+front: What do you need to grow a PVC?
+back: "A StorageClass with allowVolumeExpansion: true and a driver that supports it. Edit the PVC's spec.resources.requests.storage to the larger size. You can't shrink a PVC."
+docs: "https://kubernetes.io/docs/concepts/storage/persistent-volumes/#expanding-persistent-volumes-claims"

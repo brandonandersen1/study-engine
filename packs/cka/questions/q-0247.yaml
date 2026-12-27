@@ -1,0 +1,13 @@
+id: cka-q-0247
+type: mcq
+domain: networking
+competency: service-types
+prompt: "Service db has clusterIP: None and selects 3 ready pods. What does nslookup db return from a pod in the same namespace?"
+choices:
+- The IPs of the 3 pods
+- One virtual IP
+- NXDOMAIN
+- The node IPs
+answer: 0
+explanation: A headless Service gets no virtual IP. DNS returns an A record for each ready pod. StatefulSets use this to give each pod a stable name like db-0.db.
+docs: "https://kubernetes.io/docs/concepts/services-networking/service/#headless-services"

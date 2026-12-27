@@ -1,0 +1,6 @@
+id: cka-f-0218
+domain: arch
+competency: extension-interfaces
+front: "What does each extension interface plug in, and where do you look on a node?"
+back: "CRI: container runtime (containerd); check with crictl and the runtime socket. CNI: pod networking; config in /etc/cni/net.d, binaries in /opt/cni/bin. CSI: storage drivers running as pods; see kubectl get csidrivers."
+docs: "https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/"

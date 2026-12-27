@@ -1,0 +1,13 @@
+id: cka-q-0305
+type: mcq
+domain: workloads
+competency: autoscaling
+prompt: Which of these is built into Kubernetes rather than installed as an add-on?
+choices:
+- The Horizontal Pod Autoscaler
+- The Vertical Pod Autoscaler
+- The Cluster Autoscaler
+- KEDA
+answer: 0
+explanation: "The HPA controller runs in kube-controller-manager (it still needs metrics-server for resource metrics). VPA, Cluster Autoscaler and KEDA are separate projects you install."
+docs: "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/"

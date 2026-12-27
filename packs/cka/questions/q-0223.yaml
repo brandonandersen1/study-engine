@@ -1,0 +1,16 @@
+id: cka-q-0223
+type: multi
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: The image for pod web has no shell. Which commands still let you troubleshoot it?
+choices:
+- kubectl debug -it web --image=busybox --target=web
+- "kubectl run tmp --rm -it --image=busybox -- sh, to test from a separate pod"
+- kubectl exec -it web -- sh
+- kubectl debug node/node01 -it --image=busybox
+answer:
+- 0
+- 1
+- 3
+explanation: "kubectl debug adds an ephemeral container (with --target it shares the app's process namespace) or opens a pod on the node. A throwaway pod is good for DNS and network tests. exec needs a shell inside the image."
+docs: "https://kubernetes.io/docs/tasks/debug/debug-application/debug-running-pod/"

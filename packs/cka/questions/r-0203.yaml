@@ -1,0 +1,9 @@
+id: cka-r-0203
+type: recite
+domain: troubleshooting
+competency: resource-monitoring
+prompt: Show the resource use of each container in pod web.
+accept:
+- "^(kubectl|k) top (pods?|po) web(?=.*\\s(?:--containers)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl top pod web --containers"
+docs: "https://kubernetes.io/docs/tasks/debug/debug-cluster/resource-metrics-pipeline/"

@@ -1,0 +1,16 @@
+id: cka-q-0306
+type: multi
+domain: workloads
+competency: autoscaling
+prompt: Which statements about an HPA using autoscaling/v2 are true?
+choices:
+- It can scale on CPU and memory utilization
+- It can use custom or external metrics if an adapter provides them
+- It needs minReplicas no larger than maxReplicas
+- "It changes the pods' CPU requests"
+answer:
+- 0
+- 1
+- 2
+explanation: "The HPA changes the replica count, not the requests. Changing requests is the Vertical Pod Autoscaler's job."
+docs: "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/"

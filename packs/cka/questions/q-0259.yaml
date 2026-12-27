@@ -1,0 +1,13 @@
+id: cka-q-0259
+type: mcq
+domain: arch
+competency: cluster-infra-prep
+prompt: Why do the install docs tell you to run apt-mark hold kubelet kubeadm kubectl?
+choices:
+- "So routine package upgrades don't change their versions by accident"
+- To start the services at boot
+- To lock them against being removed by kubeadm reset
+- To allow kubeadm to upgrade them automatically
+answer: 0
+explanation: "Cluster upgrades must follow the kubeadm process, one minor version at a time. You run apt-mark unhold before an upgrade and hold again after."
+docs: "https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/"

@@ -1,0 +1,6 @@
+id: cka-f-0206
+domain: troubleshooting
+competency: network-troubleshooting
+front: "A Service doesn't answer. What is the order you check things?"
+back: "1. Does it have endpoints (EndpointSlices)? If not, compare the selector with the pod labels and check the pods are Ready. 2. Does targetPort match the container port? 3. Does the ClusterIP work but the name doesn't? Check CoreDNS. 4. Is a NetworkPolicy blocking it? 5. Is kube-proxy running?"
+docs: "https://kubernetes.io/docs/tasks/debug/debug-application/debug-service/"

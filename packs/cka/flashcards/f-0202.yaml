@@ -1,0 +1,6 @@
+id: cka-f-0202
+domain: troubleshooting
+competency: component-troubleshooting
+front: Which symptom points to which control plane component being down?
+back: "API server: kubectl is refused on 6443. Scheduler: new pods stay Pending with no node and no events. Controller manager: Deployments and ReplicaSets don't create or remove pods, scaling does nothing. etcd: the API server logs etcd connection errors and keeps restarting."
+docs: "https://kubernetes.io/docs/tasks/debug/debug-cluster/"

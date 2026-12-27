@@ -1,0 +1,13 @@
+id: cka-q-0276
+type: mcq
+domain: arch
+competency: extension-interfaces
+prompt: "Which interface lets the kubelet work with containerd or CRI-O, and is what crictl talks to?"
+choices:
+- "CRI, the Container Runtime Interface"
+- CNI
+- CSI
+- OCI image spec
+answer: 0
+explanation: "The kubelet speaks CRI over a socket such as unix:///run/containerd/containerd.sock. crictl uses the same API, so it works even when the API server is down."
+docs: "https://kubernetes.io/docs/setup/production-environment/container-runtimes/"

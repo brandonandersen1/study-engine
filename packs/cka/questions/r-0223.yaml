@@ -1,0 +1,9 @@
+id: cka-r-0223
+type: recite
+domain: arch
+competency: operators
+prompt: Show the documented fields under spec for the custom resource kind Database.
+accept:
+- "^(kubectl|k) explain (databases?|Database)\\.spec( --recursive)?$"
+explanation: "Accepted answer: kubectl explain database.spec"
+docs: "https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources/"

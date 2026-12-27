@@ -1,0 +1,13 @@
+id: cka-q-0230
+type: mcq
+domain: networking
+competency: network-policies
+prompt: "A policy on pods app=db has two separate from entries: one with namespaceSelector team=ops, and one with podSelector app=api. Which traffic is allowed in?"
+choices:
+- "Any pod in namespaces labeled team=ops, or pods labeled app=api in the policy's own namespace"
+- Only app=api pods inside team=ops namespaces
+- "Only pods in the policy's own namespace"
+- "No traffic, because the entries conflict"
+answer: 0
+explanation: Separate entries in from are ORed. A podSelector on its own only matches pods in the same namespace as the policy.
+docs: "https://kubernetes.io/docs/concepts/services-networking/network-policies/"

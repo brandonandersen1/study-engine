@@ -1,0 +1,13 @@
+id: cka-q-0213
+type: mcq
+domain: troubleshooting
+competency: resource-monitoring
+prompt: "kubectl top pods returns: error: Metrics API not available. What is missing?"
+choices:
+- metrics-server
+- kube-state-metrics
+- Prometheus
+- The kube-proxy metrics port
+answer: 0
+explanation: "kubectl top and the HPA read the Metrics API, which metrics-server provides. It isn't installed by kubeadm. kube-state-metrics and Prometheus are separate tools."
+docs: "https://kubernetes.io/docs/tasks/debug/debug-cluster/resource-metrics-pipeline/"

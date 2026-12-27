@@ -1,0 +1,13 @@
+id: cka-q-0264
+type: mcq
+domain: arch
+competency: cluster-upgrade
+prompt: Your cluster runs v1.33. Can you upgrade it straight to v1.35 with kubeadm?
+choices:
+- "No; upgrade one minor version at a time, 1.33 to 1.34, then 1.34 to 1.35"
+- "Yes, with kubeadm upgrade apply v1.35.0"
+- "Yes, if you upgrade the workers first"
+- Only with --force
+answer: 0
+explanation: "kubeadm doesn't support skipping minor versions. Within a minor version you can jump straight to the latest patch."
+docs: "https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-upgrade/"

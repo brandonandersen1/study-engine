@@ -1,0 +1,13 @@
+id: cka-q-0282
+type: mcq
+domain: arch
+competency: rbac
+prompt: You need to change the roleRef of an existing RoleBinding. What do you do?
+choices:
+- "Delete the RoleBinding and create a new one; roleRef can't be changed"
+- kubectl edit the RoleBinding
+- kubectl patch the roleRef field
+- Add a second roleRef
+answer: 0
+explanation: "roleRef is immutable. You can change subjects in place, but pointing a binding at a different Role or ClusterRole means recreating it."
+docs: "https://kubernetes.io/docs/reference/access-authn-authz/rbac/"

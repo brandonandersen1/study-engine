@@ -1,0 +1,13 @@
+id: cka-q-0290
+type: mcq
+domain: storage
+competency: dynamic-provisioning
+prompt: Who creates the PV when a PVC references a StorageClass?
+choices:
+- "The provisioner named in the StorageClass, usually a CSI driver"
+- The scheduler
+- kube-proxy
+- The kubelet on the control plane
+answer: 0
+explanation: "The StorageClass's provisioner field (for example ebs.csi.aws.com or rancher.io/local-path) names who creates volumes. kubernetes.io/no-provisioner means you create PVs by hand."
+docs: "https://kubernetes.io/docs/concepts/storage/storage-classes/"

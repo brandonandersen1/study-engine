@@ -1,0 +1,13 @@
+id: cka-q-0271
+type: mcq
+domain: arch
+competency: helm
+prompt: You upgraded release web and the new version is broken. Which command goes back to the previous revision?
+choices:
+- helm rollback web
+- helm undo web
+- kubectl rollout undo release web
+- helm uninstall web --keep-history
+answer: 0
+explanation: helm rollback web goes to the previous revision; add a number to pick one. helm history web lists the revisions.
+docs: "https://helm.sh/docs/helm/helm_rollback/"

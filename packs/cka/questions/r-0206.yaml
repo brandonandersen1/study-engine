@@ -1,0 +1,9 @@
+id: cka-r-0206
+type: recite
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: "Add an interactive debug container with image busybox to pod web, sharing processes with container web."
+accept:
+- "^(kubectl|k) debug(?=.*\\s(?:(pods?/)?web)(?:\\s|$))(?=.*\\s(?:-it|-ti|--stdin --tty)(?:\\s|$))(?=.*\\s(?:--image[= ]busybox(:\\S+)?)(?:\\s|$))(?=.*\\s(?:--target[= ]web)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl debug -it web --image=busybox --target=web"
+docs: "https://kubernetes.io/docs/tasks/debug/debug-application/debug-running-pod/"

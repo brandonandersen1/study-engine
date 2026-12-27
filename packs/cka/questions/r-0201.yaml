@@ -1,0 +1,9 @@
+id: cka-r-0201
+type: recite
+domain: troubleshooting
+competency: resource-monitoring
+prompt: Show CPU and memory use for every node.
+accept:
+- "^(kubectl|k) top (nodes?|no)$"
+explanation: "Accepted answer: kubectl top nodes"
+docs: "https://kubernetes.io/docs/tasks/debug/debug-cluster/resource-metrics-pipeline/"

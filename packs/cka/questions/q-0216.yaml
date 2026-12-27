@@ -1,0 +1,13 @@
+id: cka-q-0216
+type: mcq
+domain: troubleshooting
+competency: container-logs
+prompt: "Pod app has two containers, app and sidecar. kubectl logs app shows the app container's output. Which command shows the sidecar's output?"
+choices:
+- kubectl logs app -c sidecar
+- kubectl logs sidecar
+- kubectl logs app/sidecar
+- kubectl exec app -- logs sidecar
+answer: 0
+explanation: "-c picks the container. Without it, kubectl uses the default container (the first one, or the one named in the kubectl.kubernetes.io/default-container annotation). --all-containers shows every container."
+docs: "https://kubernetes.io/docs/reference/kubectl/quick-reference/"

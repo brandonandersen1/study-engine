@@ -1,0 +1,13 @@
+id: cka-q-0225
+type: mcq
+domain: troubleshooting
+competency: network-troubleshooting
+prompt: "curl to Service web's ClusterIP fails. kubectl get endpointslices -l kubernetes.io/service-name=web lists the pod IPs, and curl to a pod IP on the container's port 8080 works. What is the likely cause?"
+choices:
+- "The Service's targetPort doesn't match the container port"
+- "The Service's selector is wrong"
+- CoreDNS is down
+- "The pods aren't Ready"
+answer: 0
+explanation: "Endpoints exist, so the selector matches and the pods are Ready. DNS isn't involved when you use the IP. Compare targetPort with the port the container listens on. If those match, check kube-proxy."
+docs: "https://kubernetes.io/docs/tasks/debug/debug-application/debug-service/"

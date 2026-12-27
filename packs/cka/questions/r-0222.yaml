@@ -1,0 +1,9 @@
+id: cka-r-0222
+type: recite
+domain: arch
+competency: kustomize
+prompt: Apply the kustomization in the directory overlays/prod.
+accept:
+- "^(kubectl|k) apply (-k|--kustomize)[= ](\\./)?overlays/prod/?$"
+explanation: "Accepted answer: kubectl apply -k overlays/prod"
+docs: "https://kubernetes.io/docs/tasks/manage-kubernetes-objects/kustomization/"

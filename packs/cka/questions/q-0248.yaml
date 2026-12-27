@@ -1,0 +1,13 @@
+id: cka-q-0248
+type: mcq
+domain: networking
+competency: service-types
+prompt: "A NodePort Service has externalTrafficPolicy: Local. What changes?"
+choices:
+- "The client source IP is kept, and only nodes running a ready pod for the Service accept the traffic"
+- Traffic is load balanced across every node
+- Only pods in the same namespace can use it
+- The ClusterIP is removed
+answer: 0
+explanation: "With Cluster (the default), any node forwards to any pod, but the source IP is replaced. Local keeps the client IP, but nodes without a local endpoint drop the traffic."
+docs: "https://kubernetes.io/docs/concepts/services-networking/service/#traffic-policies"

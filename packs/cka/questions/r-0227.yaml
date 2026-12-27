@@ -1,0 +1,9 @@
+id: cka-r-0227
+type: recite
+domain: storage
+competency: dynamic-provisioning
+prompt: Make StorageClass fast the cluster default.
+accept:
+- "^(kubectl|k) patch (storageclass(es)?|sc)[ /]fast(?=.*\\s(?:(-p|--patch)[= ].*storageclass\\.kubernetes\\.io/is-default-class\\\\?\\\"?:\\\\?\\\"?true.*)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl patch storageclass fast -p '{\"metadata\":{\"annotations\":{\"storageclass.kubernetes.io/is-default-class\":\"true\"}}}'"
+docs: "https://kubernetes.io/docs/tasks/administer-cluster/change-default-storage-class/"

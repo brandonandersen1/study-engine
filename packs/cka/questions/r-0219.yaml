@@ -1,0 +1,9 @@
+id: cka-r-0219
+type: recite
+domain: arch
+competency: helm
+prompt: "Install chart bitnami/nginx version 18.1.0 as release web in namespace web, creating the namespace."
+accept:
+- "^helm install web bitnami/nginx(?=.*\\s(?:--version[= ]18\\.1\\.0)(?:\\s|$))(?=.*\\s(?:(-n|--namespace)[= ]web)(?:\\s|$))(?=.*\\s(?:--create-namespace)(?:\\s|$)).*$"
+explanation: "Accepted answer: helm install web bitnami/nginx --version 18.1.0 -n web --create-namespace"
+docs: "https://helm.sh/docs/helm/helm_install/"

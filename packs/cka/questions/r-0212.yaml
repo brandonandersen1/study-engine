@@ -1,0 +1,9 @@
+id: cka-r-0212
+type: recite
+domain: networking
+competency: endpoints
+prompt: List the EndpointSlices that belong to Service web.
+accept:
+- "^(kubectl|k) get (endpointslices?)(?=.*\\s(?:(-l|--selector)[= ]kubernetes\\.io/service-name=web)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl get endpointslices -l kubernetes.io/service-name=web"
+docs: "https://kubernetes.io/docs/concepts/services-networking/endpoint-slices/"

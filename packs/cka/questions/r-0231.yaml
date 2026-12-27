@@ -1,0 +1,9 @@
+id: cka-r-0231
+type: recite
+domain: workloads
+competency: configmaps-secrets
+prompt: Create a generic Secret named db-creds with username=admin and password=s3cret.
+accept:
+- "^(kubectl|k) create secret generic db-creds(?=.*\\s(?:--from-literal[= ]username=admin)(?:\\s|$))(?=.*\\s(?:--from-literal[= ]password=s3cret)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl create secret generic db-creds --from-literal=username=admin --from-literal=password=s3cret"
+docs: "https://kubernetes.io/docs/concepts/configuration/secret/"

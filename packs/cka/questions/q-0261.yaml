@@ -1,0 +1,13 @@
+id: cka-q-0261
+type: mcq
+domain: arch
+competency: kubeadm
+prompt: "How long is a kubeadm bootstrap token valid by default, and what do you do when it has expired?"
+choices:
+- 24 hours; run kubeadm token create --print-join-command
+- 7 days; run kubeadm reset
+- It never expires; check the network
+- 1 hour; restart the API server
+answer: 0
+explanation: "Default bootstrap tokens expire after 24 hours. Creating a new one with --print-join-command also prints the CA cert hash, so you get the whole join command."
+docs: "https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/create-cluster-kubeadm/"

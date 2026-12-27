@@ -1,0 +1,13 @@
+id: cka-q-0219
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: "A pod is in ImagePullBackOff. Its events show: Failed to pull image \"nginx:1.277\": not found. What is the fix?"
+choices:
+- Correct the image tag
+- Add imagePullSecrets
+- Free disk on the node
+- Fix the Service selector
+answer: 0
+explanation: not found means the registry has no such image or tag. An authorization error would point to imagePullSecrets instead. Fix it with kubectl set image or by editing the owning Deployment.
+docs: "https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/"

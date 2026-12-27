@@ -1,0 +1,13 @@
+id: cka-q-0302
+type: mcq
+domain: workloads
+competency: configmaps-secrets
+prompt: "A ConfigMap is mounted as a volume in a pod, one file mounted with subPath and the rest as a directory. You update the ConfigMap. What does the pod see?"
+choices:
+- The directory files update after a short delay; the subPath file never updates
+- Both update at once
+- Neither updates until the pod restarts
+- The pod restarts automatically
+answer: 0
+explanation: Volume mounts are refreshed by the kubelet periodically. subPath mounts and environment variables are fixed when the container starts.
+docs: "https://kubernetes.io/docs/concepts/configuration/configmap/#mounted-configmaps-are-updated-automatically"

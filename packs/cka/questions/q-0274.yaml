@@ -1,0 +1,13 @@
+id: cka-q-0274
+type: mcq
+domain: arch
+competency: kustomize
+prompt: A configMapGenerator creates a ConfigMap named app-config-7tg5k2. Why the suffix?
+choices:
+- "It's a hash of the content, so a change makes a new name and the Deployments using it roll out"
+- "It's a random ID to avoid name clashes"
+- "It's the namespace's UID"
+- It marks the ConfigMap as immutable
+answer: 0
+explanation: "Kustomize updates every reference to the new name, so pods using it are replaced with the new config. Turn it off with generatorOptions disableNameSuffixHash: true."
+docs: "https://kubernetes.io/docs/tasks/manage-kubernetes-objects/kustomization/"

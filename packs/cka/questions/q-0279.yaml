@@ -1,0 +1,13 @@
+id: cka-q-0279
+type: mcq
+domain: arch
+competency: operators
+prompt: "You apply a custom resource of kind Database. The CRD exists, the object is saved, but no database appears. Why?"
+choices:
+- No operator (controller) is running to act on Database objects
+- Custom resources need a restart of the API server
+- The CRD must be in the same namespace
+- Custom resources only work in kube-system
+answer: 0
+explanation: "A CRD only teaches the API server to store the new type. An operator is a controller that watches those objects and does the work. Check that the operator's pods are running and read their logs."
+docs: "https://kubernetes.io/docs/concepts/extend-kubernetes/operator/"

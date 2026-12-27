@@ -1,0 +1,6 @@
+id: cka-f-0204
+domain: troubleshooting
+competency: container-logs
+front: Which kubectl logs flags should you know for the exam?
+back: "-c <container>, --all-containers, -p or --previous for the last crashed instance, -f to follow, --tail=N, --since=1h, -l <selector> for many pods, and deploy/<name> to read one pod of a Deployment."
+docs: "https://kubernetes.io/docs/reference/kubectl/quick-reference/"

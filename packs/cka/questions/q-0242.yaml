@@ -1,0 +1,13 @@
+id: cka-q-0242
+type: mcq
+domain: networking
+competency: ingress
+prompt: Two IngressClasses exist and neither is marked default. Your Ingress has no ingressClassName and never gets an address. What is the fix?
+choices:
+- Set spec.ingressClassName to the class you want
+- Change the Service to type LoadBalancer
+- Use apiVersion extensions/v1beta1
+- Restart CoreDNS
+answer: 0
+explanation: "With no class and no default class, no controller claims the Ingress. Set ingressClassName, or mark one class default with the annotation ingressclass.kubernetes.io/is-default-class: \"true\"."
+docs: "https://kubernetes.io/docs/concepts/services-networking/ingress/"

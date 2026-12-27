@@ -1,0 +1,13 @@
+id: cka-q-0256
+type: mcq
+domain: arch
+competency: cluster-infra-prep
+prompt: Which kernel setting do the Kubernetes container runtime docs tell you to enable on every node before installing?
+choices:
+- net.ipv4.ip_forward = 1
+- vm.swappiness = 100
+- net.ipv4.icmp_echo_ignore_all = 1
+- kernel.panic = 0
+answer: 0
+explanation: Pods need the node to forward IPv4 packets. Set net.ipv4.ip_forward = 1 in a file under /etc/sysctl.d/ and apply it with sysctl --system.
+docs: "https://kubernetes.io/docs/setup/production-environment/container-runtimes/"

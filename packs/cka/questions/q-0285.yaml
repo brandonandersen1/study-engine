@@ -1,0 +1,13 @@
+id: cka-q-0285
+type: mcq
+domain: storage
+competency: reclaim-policies
+prompt: Which reclaim policy does a dynamically provisioned PV get if nobody sets one?
+choices:
+- "Delete, the StorageClass reclaimPolicy default"
+- Retain
+- Recycle
+- None
+answer: 0
+explanation: "Dynamic PVs inherit the StorageClass's reclaimPolicy, which defaults to Delete: removing the PVC deletes the PV and the backing storage. Set Retain on the class, or patch the PV, to keep data."
+docs: "https://kubernetes.io/docs/concepts/storage/storage-classes/#reclaim-policy"

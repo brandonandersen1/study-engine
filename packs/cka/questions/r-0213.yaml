@@ -1,0 +1,9 @@
+id: cka-r-0213
+type: recite
+domain: networking
+competency: service-types
+prompt: "Expose deployment api as a NodePort Service on port 8080, targeting container port 80."
+accept:
+- "^(kubectl|k) expose (deployments?|deploy)[ /]api(?=.*\\s(?:--type[= ]NodePort)(?:\\s|$))(?=.*\\s(?:--port[= ]8080)(?:\\s|$))(?=.*\\s(?:--target-port[= ]80)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl expose deployment api --type=NodePort --port=8080 --target-port=80"
+docs: "https://kubernetes.io/docs/concepts/services-networking/service/"

@@ -1,0 +1,6 @@
+id: cka-f-0224
+domain: workloads
+competency: pod-admission-scheduling
+front: "What is the difference between nodeSelector, node affinity and pod anti-affinity?"
+back: "nodeSelector: exact label match on nodes. Node affinity: richer node label rules (In, NotIn, Exists, Gt, Lt), required or preferred. Pod affinity and anti-affinity: place pods near or away from other pods, using a topologyKey such as kubernetes.io/hostname."
+docs: "https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/"

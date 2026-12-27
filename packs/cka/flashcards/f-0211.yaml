@@ -1,0 +1,6 @@
+id: cka-f-0211
+domain: networking
+competency: service-types
+front: "How do ClusterIP, NodePort, LoadBalancer, ExternalName and headless Services differ?"
+back: "ClusterIP: internal virtual IP. NodePort: ClusterIP plus a port on every node (30000 to 32767). LoadBalancer: NodePort plus an external IP from a cloud or add-on. ExternalName: a DNS CNAME, no proxying. Headless (clusterIP: None): no virtual IP, DNS returns pod IPs."
+docs: "https://kubernetes.io/docs/concepts/services-networking/service/"

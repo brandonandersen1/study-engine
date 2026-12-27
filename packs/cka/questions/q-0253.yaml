@@ -1,0 +1,13 @@
+id: cka-q-0253
+type: mcq
+domain: networking
+competency: coredns
+prompt: "Where do you change CoreDNS settings, such as which upstream servers it forwards to?"
+choices:
+- The coredns ConfigMap in kube-system (the Corefile)
+- /var/lib/kubelet/config.yaml on each node
+- /etc/resolv.conf inside each pod
+- The kube-dns Service
+answer: 0
+explanation: "The Corefile lives in the coredns ConfigMap. The forward plugin sets the upstreams. CoreDNS reloads changes after a short delay, or you can run kubectl rollout restart deployment coredns -n kube-system."
+docs: "https://kubernetes.io/docs/tasks/administer-cluster/dns-custom-nameservers/"

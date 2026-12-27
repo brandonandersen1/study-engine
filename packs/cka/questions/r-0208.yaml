@@ -1,0 +1,9 @@
+id: cka-r-0208
+type: recite
+domain: troubleshooting
+competency: network-troubleshooting
+prompt: Run a temporary busybox pod that runs nslookup web.prod and is deleted when it exits.
+accept:
+- "^(kubectl|k) run \\S+(?=.*\\s(?:--rm(=true)?)(?:\\s|$))(?=.*\\s(?:--image[= ]busybox(:\\S+)?)(?:\\s|$))(?=.*\\s(?:-it|-ti|--stdin --tty|-i -t)(?:\\s|$)).* -- nslookup web\\.prod(\\.svc(\\.cluster\\.local)?)?$"
+explanation: "Accepted answer: kubectl run tmp --rm -it --image=busybox -- nslookup web.prod"
+docs: "https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/"

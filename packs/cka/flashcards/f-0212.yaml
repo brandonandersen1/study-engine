@@ -1,0 +1,6 @@
+id: cka-f-0212
+domain: networking
+competency: coredns
+front: "What does a pod's resolv.conf look like under the default dnsPolicy, and why does ndots matter?"
+back: "nameserver is the kube-dns ClusterIP. search lists <ns>.svc.cluster.local, svc.cluster.local and cluster.local. options ndots:5 means names with fewer than 5 dots try the search domains first, so short names like db resolve within the namespace."
+docs: "https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/"

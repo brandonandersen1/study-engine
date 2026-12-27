@@ -1,0 +1,9 @@
+id: cka-r-0224
+type: recite
+domain: arch
+competency: rbac
+prompt: Check whether ServiceAccount ci in namespace build can create deployments in namespace build.
+accept:
+- "^(kubectl|k) auth can-i create (deployments?|deploy)(\\.apps)?(?=.*\\s(?:--as[= ]system:serviceaccount:build:ci)(?:\\s|$))(?=.*\\s(?:(-n|--namespace)[= ]build)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl auth can-i create deployments --as=system:serviceaccount:build:ci -n build"
+docs: "https://kubernetes.io/docs/reference/access-authn-authz/rbac/"

@@ -1,0 +1,13 @@
+id: cka-q-0269
+type: mcq
+domain: arch
+competency: ha-control-plane
+prompt: A cluster has 3 control plane nodes. How many kube-scheduler instances actively schedule pods at one time?
+choices:
+- "One, chosen by leader election"
+- "Three, splitting the work"
+- Two
+- None; the API server schedules
+answer: 0
+explanation: The scheduler and controller manager run on every control plane node but use a Lease in kube-system for leader election. Only the leader works; the others take over if it fails. API servers are all active behind the load balancer.
+docs: "https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/high-availability/"

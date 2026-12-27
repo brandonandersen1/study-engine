@@ -1,0 +1,6 @@
+id: cka-f-0203
+domain: troubleshooting
+competency: resource-monitoring
+front: "What happens when a container goes over its CPU limit, and over its memory limit?"
+back: "CPU: it is throttled and keeps running. Memory: it is OOMKilled (exit code 137) and restarted according to the restart policy."
+docs: "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"

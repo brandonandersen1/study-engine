@@ -1,0 +1,13 @@
+id: cka-q-0234
+type: mcq
+domain: networking
+competency: network-policies
+prompt: "Your cluster runs Flannel as its only CNI. You create a NetworkPolicy that should block traffic, but nothing is blocked. Why?"
+choices:
+- "Flannel doesn't enforce NetworkPolicy; you need a CNI that does, such as Calico, Cilium or Antrea"
+- NetworkPolicies need a cluster restart
+- The policy must be in kube-system
+- kube-proxy must be in IPVS mode
+answer: 0
+explanation: "The API server accepts NetworkPolicy objects, but only the network plugin enforces them. Without an enforcing plugin, policies have no effect and no error is shown."
+docs: "https://kubernetes.io/docs/concepts/services-networking/network-policies/"

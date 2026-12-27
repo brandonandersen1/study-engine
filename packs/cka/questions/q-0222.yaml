@@ -1,0 +1,13 @@
+id: cka-q-0222
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: Which command shows only Warning events in namespace prod?
+choices:
+- kubectl events -n prod --types=Warning
+- kubectl get events -n prod --warnings
+- kubectl describe events -n prod
+- kubectl logs events -n prod
+answer: 0
+explanation: "kubectl events supports --types=Warning and --for kind/name. With get, use --field-selector type=Warning. Add --sort-by=.metadata.creationTimestamp to get events in time order."
+docs: "https://kubernetes.io/docs/reference/kubectl/quick-reference/"

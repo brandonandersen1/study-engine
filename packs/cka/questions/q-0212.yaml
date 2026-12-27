@@ -1,0 +1,16 @@
+id: cka-q-0212
+type: multi
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: "The kube-controller-manager pod is in CrashLoopBackOff, but kubectl still works. Which are good next steps?"
+choices:
+- kubectl logs -n kube-system kube-controller-manager-controlplane
+- Check /etc/kubernetes/manifests/kube-controller-manager.yaml for a bad flag or wrong file path
+- crictl ps -a and crictl logs on the control plane node
+- Delete the kube-system namespace and recreate it
+answer:
+- 0
+- 1
+- 2
+explanation: "The API server is up, so kubectl logs works. The usual cause is a typo in the manifest: a bad flag, a wrong certificate or kubeconfig path, or a broken volume mount. Deleting kube-system would break the cluster."
+docs: "https://kubernetes.io/docs/tasks/debug/debug-cluster/"

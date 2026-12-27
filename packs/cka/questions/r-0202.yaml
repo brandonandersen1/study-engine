@@ -1,0 +1,9 @@
+id: cka-r-0202
+type: recite
+domain: troubleshooting
+competency: resource-monitoring
+prompt: List pods in all namespaces sorted by CPU use.
+accept:
+- "^(kubectl|k) top (pods?|po)(?=.*\\s(?:-A|--all-namespaces)(?:\\s|$))(?=.*\\s(?:--sort-by[= ]cpu)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl top pods -A --sort-by=cpu"
+docs: "https://kubernetes.io/docs/tasks/debug/debug-cluster/resource-metrics-pipeline/"

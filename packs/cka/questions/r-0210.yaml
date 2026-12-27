@@ -1,0 +1,9 @@
+id: cka-r-0210
+type: recite
+domain: networking
+competency: gateway-api
+prompt: List every API resource in the API group gateway.networking.k8s.io.
+accept:
+- "^(kubectl|k) api-resources(?=.*\\s(?:--api-group[= ]gateway\\.networking\\.k8s\\.io)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl api-resources --api-group=gateway.networking.k8s.io"
+docs: "https://kubernetes.io/docs/concepts/services-networking/gateway/"

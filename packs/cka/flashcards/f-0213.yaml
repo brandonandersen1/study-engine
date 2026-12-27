@@ -1,0 +1,6 @@
+id: cka-f-0213
+domain: arch
+competency: cluster-infra-prep
+front: What do you prepare on every node before kubeadm init or join?
+back: "A container runtime (containerd) with the systemd cgroup driver, net.ipv4.ip_forward=1, required ports open, a unique hostname, MAC and product_uuid, and kubeadm, kubelet and kubectl from pkgs.k8s.io held with apt-mark hold. Swap must be off unless the kubelet is set up to allow it."
+docs: "https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/"

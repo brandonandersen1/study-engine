@@ -1,0 +1,13 @@
+id: cka-q-0249
+type: mcq
+domain: networking
+competency: endpoints
+prompt: "Which API object lists a Service's backend pod addresses and is the current one to use?"
+choices:
+- EndpointSlice (discovery.k8s.io/v1)
+- "Endpoints (v1), which is the only one kube-proxy reads"
+- ServiceEntry
+- PodAddress
+answer: 0
+explanation: "EndpointSlices replaced the v1 Endpoints API, which is deprecated. They carry the label kubernetes.io/service-name=<service>, so filter on it to find a Service's slices."
+docs: "https://kubernetes.io/docs/concepts/services-networking/endpoint-slices/"

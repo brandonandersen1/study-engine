@@ -1,0 +1,6 @@
+id: cka-f-0205
+domain: troubleshooting
+competency: pod-troubleshooting
+front: "What do exit codes 1, 126, 127, 137 and 143 usually mean?"
+back: "1: error inside the app. 126: command found but not executable. 127: command not found. 137: SIGKILL, often OOMKilled. 143: SIGTERM, a normal shutdown such as during a rollout."
+docs: "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"

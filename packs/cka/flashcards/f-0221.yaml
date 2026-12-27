@@ -1,0 +1,6 @@
+id: cka-f-0221
+domain: storage
+competency: volume-types
+front: "When would you use emptyDir, hostPath, a ConfigMap volume and a PVC?"
+back: "emptyDir: scratch space shared by a pod's containers, gone with the pod. hostPath: node files for system agents. ConfigMap or Secret volume: config files. PVC: data that must outlive the pod."
+docs: "https://kubernetes.io/docs/concepts/storage/volumes/"

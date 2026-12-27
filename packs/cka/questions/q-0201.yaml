@@ -1,0 +1,13 @@
+id: cka-q-0201
+type: mcq
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: kubectl get nodes shows node01 as NotReady. You SSH to node01. What do you check first?
+choices:
+- systemctl status kubelet and journalctl -u kubelet
+- kubectl delete node node01 and rejoin it
+- Restart kube-apiserver on the control plane
+- kubectl drain node01
+answer: 0
+explanation: "NotReady means the kubelet on that node stopped reporting a healthy status. Start with the kubelet service and its logs on the node, then the container runtime."
+docs: "https://kubernetes.io/docs/tasks/debug/debug-cluster/"

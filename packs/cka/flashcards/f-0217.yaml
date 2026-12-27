@@ -1,0 +1,6 @@
+id: cka-f-0217
+domain: arch
+competency: kustomize
+front: Which kustomization.yaml fields come up most?
+back: "resources (files and bases), namePrefix and nameSuffix, namespace, labels, images (newName, newTag), replicas, patches, and configMapGenerator and secretGenerator (with a hash suffix)."
+docs: "https://kubernetes.io/docs/tasks/manage-kubernetes-objects/kustomization/"

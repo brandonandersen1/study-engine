@@ -1,0 +1,13 @@
+id: cka-q-0208
+type: mcq
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: "kubectl get pods returns: The connection to the server 10.0.0.10:6443 was refused. On the control plane node, how do you check the API server?"
+choices:
+- "crictl ps -a | grep kube-apiserver, then crictl logs <container id>"
+- kubectl logs -n kube-system kube-apiserver-controlplane
+- systemctl status kube-apiserver
+- kubectl describe pod kube-apiserver-controlplane -n kube-system
+answer: 0
+explanation: "On a kubeadm cluster the API server is a static pod, so there is no systemd unit for it. kubectl needs the API server, so use crictl on the node, or read /var/log/pods/kube-system_kube-apiserver-*."
+docs: "https://kubernetes.io/docs/tasks/debug/debug-cluster/"

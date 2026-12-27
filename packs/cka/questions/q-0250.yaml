@@ -1,0 +1,13 @@
+id: cka-q-0250
+type: mcq
+domain: networking
+competency: pod-connectivity
+prompt: "Pod A on node01 can't reach pod B on node02 by pod IP, but pods on the same node reach each other fine. What do you suspect?"
+choices:
+- "The CNI plugin: its agent pods on the nodes or the overlay between nodes"
+- kube-proxy
+- CoreDNS
+- kube-scheduler
+answer: 0
+explanation: "Pod IP routing between nodes is the CNI plugin's job. Check its DaemonSet pods in kube-system and firewall rules for its overlay traffic between nodes. kube-proxy only handles Service IPs."
+docs: "https://kubernetes.io/docs/concepts/cluster-administration/networking/"

@@ -1,0 +1,13 @@
+id: cka-q-0299
+type: mcq
+domain: workloads
+competency: rolling-updates
+prompt: What does a Deployment with strategy type Recreate do on an update?
+choices:
+- "Stops all old pods before starting new ones, so there is downtime"
+- Runs old and new pods side by side
+- Updates one pod at a time
+- Creates a second Deployment
+answer: 0
+explanation: "Recreate is for apps that can't run two versions at once. RollingUpdate, the default, replaces pods gradually."
+docs: "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/#recreate-deployment"

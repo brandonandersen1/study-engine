@@ -1,0 +1,6 @@
+id: cka-f-0223
+domain: workloads
+competency: pod-admission-scheduling
+front: What are the three QoS classes and who gets evicted first?
+back: "Guaranteed: requests equal limits for CPU and memory in every container. Burstable: some requests or limits set. BestEffort: none set. Under node pressure, BestEffort goes first, then Burstable pods using more than their requests."
+docs: "https://kubernetes.io/docs/concepts/workloads/pods/pod-qos/"

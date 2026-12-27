@@ -1,0 +1,13 @@
+id: cka-q-0214
+type: mcq
+domain: troubleshooting
+competency: resource-monitoring
+prompt: kubectl top pod shows a container using 250m CPU. What does 250m mean?
+choices:
+- A quarter of one CPU core
+- 250 megabytes
+- 250 milliseconds per minute
+- 25 percent of the node
+answer: 0
+explanation: "m means millicores. 1000m is one CPU (one core or vCPU), so 250m is 0.25 CPU."
+docs: "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"

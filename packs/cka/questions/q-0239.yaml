@@ -1,0 +1,13 @@
+id: cka-q-0239
+type: mcq
+domain: networking
+competency: gateway-api
+prompt: How do you send 90 percent of traffic to Service web-v1 and 10 percent to web-v2 with Gateway API?
+choices:
+- "One HTTPRoute rule with two backendRefs, weight 90 and weight 10"
+- Two HTTPRoutes with the same path
+- An Ingress annotation
+- One Service whose selector matches both versions
+answer: 0
+explanation: "backendRefs take a weight, and traffic is split in proportion to the weights. That's how canary rollouts are done with Gateway API."
+docs: "https://gateway-api.sigs.k8s.io/guides/traffic-splitting/"

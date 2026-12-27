@@ -1,0 +1,6 @@
+id: cka-f-0222
+domain: workloads
+competency: self-healing
+front: Which controller do you use for which kind of app?
+back: "Deployment: stateless apps with rolling updates. StatefulSet: stable names and per-pod storage. DaemonSet: one pod per node. Job: run to completion. CronJob: Jobs on a schedule. A PodDisruptionBudget keeps enough replicas up during drains."
+docs: "https://kubernetes.io/docs/concepts/workloads/controllers/"

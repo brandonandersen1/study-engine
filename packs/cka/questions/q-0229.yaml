@@ -1,0 +1,13 @@
+id: cka-q-0229
+type: mcq
+domain: networking
+competency: network-policies
+prompt: A policy on pods app=db has one from entry that contains both a namespaceSelector (team=ops) and a podSelector (app=api). Which traffic is allowed in?
+choices:
+- Only from pods labeled app=api in namespaces labeled team=ops
+- "From any pod in team=ops namespaces, plus any app=api pod in the db namespace"
+- From every namespace
+- "Only from app=api pods in the db's own namespace"
+answer: 0
+explanation: "Selectors inside the same from entry are ANDed. If they were two separate entries (two dashes), they would be ORed: any pod in team=ops namespaces, or app=api pods in the policy's own namespace."
+docs: "https://kubernetes.io/docs/concepts/services-networking/network-policies/"

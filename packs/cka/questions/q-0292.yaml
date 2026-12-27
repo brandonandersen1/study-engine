@@ -1,0 +1,13 @@
+id: cka-q-0292
+type: mcq
+domain: storage
+competency: volume-types
+prompt: "An emptyDir sets medium: Memory. What does that mean?"
+choices:
+- "It's a RAM-backed tmpfs, and what you write counts against the container's memory limit"
+- Its data is copied to memory on restart
+- It persists after the pod is deleted
+- "It's stored in etcd"
+answer: 0
+explanation: "tmpfs is fast but uses node memory. Set sizeLimit, and remember the files count toward memory use."
+docs: "https://kubernetes.io/docs/concepts/storage/volumes/#emptydir"

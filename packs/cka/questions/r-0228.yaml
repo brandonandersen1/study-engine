@@ -1,0 +1,9 @@
+id: cka-r-0228
+type: recite
+domain: storage
+competency: persistent-volumes
+prompt: List all PVs sorted by capacity.
+accept:
+- "^(kubectl|k) get (pv|persistentvolumes?)(?=\\s)(?=.*\\s(?:--sort-by[= ]\\.?spec\\.capacity\\.storage)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl get pv --sort-by=.spec.capacity.storage"
+docs: "https://kubernetes.io/docs/concepts/storage/persistent-volumes/"

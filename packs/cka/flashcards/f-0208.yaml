@@ -1,0 +1,6 @@
+id: cka-f-0208
+domain: networking
+competency: network-policies
+front: What does a default deny all policy for a namespace look like?
+back: "podSelector: {} and policyTypes: [Ingress, Egress], with no ingress or egress rules. Remember to then allow DNS egress (port 53 UDP and TCP to kube-dns) or name lookups will fail."
+docs: "https://kubernetes.io/docs/concepts/services-networking/network-policies/"

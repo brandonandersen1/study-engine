@@ -1,0 +1,6 @@
+id: cka-f-0201
+domain: troubleshooting
+competency: node-troubleshooting
+front: A node is NotReady. What is the order you check things on that node?
+back: "1. systemctl status kubelet and journalctl -u kubelet. 2. systemctl status containerd and crictl info. 3. Config the kubelet points at: /var/lib/kubelet/config.yaml and /etc/kubernetes/kubelet.conf. 4. Disk, memory and CNI config in /etc/cni/net.d. Restart the kubelet after any fix."
+docs: "https://kubernetes.io/docs/tasks/debug/debug-cluster/"

@@ -1,0 +1,13 @@
+id: cka-q-0316
+type: mcq
+domain: workloads
+competency: pod-admission-scheduling
+prompt: A high priority pod is Pending because no node has room. What can the scheduler do?
+choices:
+- Preempt (evict) lower priority pods on a node to make room
+- Nothing; priority only affects ordering in kubectl
+- "Raise the node's capacity"
+- "Ignore the pod's requests"
+answer: 0
+explanation: Pods with a PriorityClass of higher value can preempt lower priority pods. PodDisruptionBudgets are respected on a best effort basis.
+docs: "https://kubernetes.io/docs/concepts/scheduling-eviction/pod-priority-preemption/"

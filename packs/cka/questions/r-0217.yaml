@@ -1,0 +1,9 @@
+id: cka-r-0217
+type: recite
+domain: arch
+competency: cluster-upgrade
+prompt: "On the first control plane node, check which versions you can upgrade the cluster to."
+accept:
+- ^(sudo )?kubeadm upgrade plan( v?\S+)?$
+explanation: "Accepted answer: kubeadm upgrade plan"
+docs: "https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-upgrade/"

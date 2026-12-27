@@ -1,0 +1,13 @@
+id: cka-q-0245
+type: mcq
+domain: networking
+competency: service-types
+prompt: You create a Service of type LoadBalancer on a kubeadm cluster with no cloud provider and no load balancer add-on such as MetalLB. What happens?
+choices:
+- "EXTERNAL-IP stays pending, but the ClusterIP and the allocated NodePort still work"
+- The Service is rejected
+- "It gets the control plane node's IP"
+- It turns into a NodePort Service
+answer: 0
+explanation: "A LoadBalancer Service is built on a NodePort Service, which is built on a ClusterIP. Something outside Kubernetes has to provide the external IP; until then it shows pending."
+docs: "https://kubernetes.io/docs/concepts/services-networking/service/"

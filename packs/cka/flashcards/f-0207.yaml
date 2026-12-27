@@ -1,0 +1,6 @@
+id: cka-f-0207
+domain: networking
+competency: network-policies
+front: "In a NetworkPolicy from or to list, when are selectors ANDed and when ORed?"
+back: "Selectors in the same entry (one dash, namespaceSelector and podSelector together) are ANDed. Separate entries (separate dashes) are ORed. Watch the dashes in the YAML."
+docs: "https://kubernetes.io/docs/concepts/services-networking/network-policies/"

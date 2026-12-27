@@ -1,0 +1,13 @@
+id: cka-q-0236
+type: mcq
+domain: networking
+competency: gateway-api
+prompt: Which Gateway API resource is cluster scoped and names the controller that implements gateways?
+choices:
+- GatewayClass
+- Gateway
+- HTTPRoute
+- ReferenceGrant
+answer: 0
+explanation: "GatewayClass is cluster scoped, like IngressClass. Its spec.controllerName tells which implementation handles Gateways that reference it."
+docs: "https://kubernetes.io/docs/concepts/services-networking/gateway/"

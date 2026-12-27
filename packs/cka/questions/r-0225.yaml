@@ -1,0 +1,9 @@
+id: cka-r-0225
+type: recite
+domain: arch
+competency: rbac
+prompt: "Create a ClusterRole named pod-reader that can get, list and watch pods."
+accept:
+- "^(kubectl|k) create clusterrole pod-reader(?=.*\\s(?:--verb[= ](get,list,watch|get,watch,list|list,get,watch|list,watch,get|watch,get,list|watch,list,get))(?:\\s|$))(?=.*\\s(?:--resource[= ](pods|pod|po))(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl create clusterrole pod-reader --verb=get,list,watch --resource=pods"
+docs: "https://kubernetes.io/docs/reference/access-authn-authz/rbac/"

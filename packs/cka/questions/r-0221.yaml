@@ -1,0 +1,9 @@
+id: cka-r-0221
+type: recite
+domain: arch
+competency: helm
+prompt: "Upgrade release web to set replicaCount to 3, keeping the chart bitnami/nginx."
+accept:
+- "^helm upgrade web bitnami/nginx(?=.*\\s(?:--set[= ]replicaCount=3)(?:\\s|$)).*$"
+explanation: "Accepted answer: helm upgrade web bitnami/nginx --set replicaCount=3"
+docs: "https://helm.sh/docs/helm/helm_upgrade/"

@@ -1,0 +1,13 @@
+id: cka-q-0291
+type: mcq
+domain: storage
+competency: volume-types
+prompt: Two containers in one pod need to share scratch files that can be lost when the pod is deleted. Which volume type fits?
+choices:
+- emptyDir
+- hostPath
+- A PersistentVolumeClaim
+- A ConfigMap
+answer: 0
+explanation: "emptyDir is created when the pod lands on a node and deleted with the pod. It survives container restarts, which makes it good for caches and sharing files between containers."
+docs: "https://kubernetes.io/docs/concepts/storage/volumes/#emptydir"

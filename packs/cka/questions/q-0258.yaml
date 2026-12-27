@@ -1,0 +1,17 @@
+id: cka-q-0258
+type: multi
+domain: arch
+competency: cluster-infra-prep
+prompt: Which inbound ports must be open on a kubeadm control plane node?
+choices:
+- 6443 for the API server
+- 2379 to 2380 for etcd
+- 10250 for the kubelet API
+- '3306'
+- 53 on the host for CoreDNS
+answer:
+- 0
+- 1
+- 2
+explanation: "Control plane nodes also use 10259 (scheduler) and 10257 (controller manager), usually from localhost. Workers need 10250, and 30000 to 32767 for NodePort Services. CoreDNS runs as pods, not on the host."
+docs: "https://kubernetes.io/docs/reference/networking/ports-and-protocols/"

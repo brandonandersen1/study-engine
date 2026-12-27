@@ -1,0 +1,13 @@
+id: cka-q-0272
+type: mcq
+domain: arch
+competency: helm
+prompt: "Before installing a chart, how do you see which values you can set?"
+choices:
+- "helm show values <repo>/<chart>"
+- "helm get values <repo>/<chart>"
+- helm list --values
+- kubectl explain chart
+answer: 0
+explanation: "helm show values prints a chart's default values.yaml. helm get values shows the values of an installed release."
+docs: "https://helm.sh/docs/helm/helm_show_values/"

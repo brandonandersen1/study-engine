@@ -1,0 +1,13 @@
+id: cka-q-0283
+type: mcq
+domain: arch
+competency: rbac
+prompt: Which RBAC objects let a ServiceAccount read pods in every namespace?
+choices:
+- "A ClusterRole with get, list and watch on pods, and a ClusterRoleBinding to the ServiceAccount"
+- A Role in every namespace with one RoleBinding in default
+- A RoleBinding to the ClusterRole in kube-system
+- A ClusterRoleBinding to a Role
+answer: 0
+explanation: "A ClusterRoleBinding grants a ClusterRole across all namespaces. A RoleBinding to a ClusterRole only grants it inside that RoleBinding's namespace. A ClusterRoleBinding can't reference a Role."
+docs: "https://kubernetes.io/docs/reference/access-authn-authz/rbac/"

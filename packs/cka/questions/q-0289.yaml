@@ -1,0 +1,13 @@
+id: cka-q-0289
+type: mcq
+domain: storage
+competency: dynamic-provisioning
+prompt: "A PVC is Pending with the event: no persistent volumes available for this claim and no storage class is set. What fixes it?"
+choices:
+- "Set storageClassName to an existing class, mark a class as default, or create a matching PV"
+- Restart the kubelet
+- Add a toleration to the PVC
+- Change accessModes to ReadWriteMany
+answer: 0
+explanation: "With no class, only static PVs can satisfy the claim. Check kubectl get sc for a provisioner, or create a PV with matching size, access mode and class."
+docs: "https://kubernetes.io/docs/concepts/storage/dynamic-provisioning/"

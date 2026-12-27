@@ -1,0 +1,9 @@
+id: cka-r-0232
+type: recite
+domain: workloads
+competency: pod-admission-scheduling
+prompt: Set CPU request 100m and memory limit 256Mi on every container in deployment web.
+accept:
+- "^(kubectl|k) set resources (deployments?|deploy)[ /]web(?=.*\\s(?:--requests[= ]cpu=100m)(?:\\s|$))(?=.*\\s(?:--limits[= ]memory=256Mi)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl set resources deployment web --requests=cpu=100m --limits=memory=256Mi"
+docs: "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"

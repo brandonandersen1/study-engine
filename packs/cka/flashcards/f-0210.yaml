@@ -1,0 +1,6 @@
+id: cka-f-0210
+domain: networking
+competency: gateway-api
+front: How does Gateway API differ from Ingress?
+back: "Ingress is one resource with controller specific annotations. Gateway API splits roles across GatewayClass, Gateway and Routes, and has built in header matching, traffic weights, redirects, rewrites and cross namespace rules. It is installed as CRDs."
+docs: "https://kubernetes.io/docs/concepts/services-networking/gateway/"

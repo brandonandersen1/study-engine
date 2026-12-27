@@ -1,0 +1,6 @@
+id: cka-f-0209
+domain: networking
+competency: gateway-api
+front: Who owns which Gateway API resource?
+back: "Infrastructure provider: GatewayClass (cluster scoped, names the controller). Cluster operator: Gateway (listeners, ports, hostnames, TLS, which namespaces may attach). App developer: HTTPRoute (matches, filters, backendRefs) attached with parentRefs."
+docs: "https://kubernetes.io/docs/concepts/services-networking/gateway/"

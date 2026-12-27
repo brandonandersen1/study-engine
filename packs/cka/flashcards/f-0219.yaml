@@ -1,0 +1,6 @@
+id: cka-f-0219
+domain: storage
+competency: reclaim-policies
+front: "What do the reclaim policies Retain and Delete do, and what happened to Recycle?"
+back: "Retain: when the PVC is deleted, the PV becomes Released and keeps its data until an admin cleans it up and frees it. Delete: the PV and the backing storage are deleted. Recycle is deprecated; use dynamic provisioning."
+docs: "https://kubernetes.io/docs/concepts/storage/persistent-volumes/#reclaiming"

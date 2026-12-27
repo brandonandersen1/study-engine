@@ -1,0 +1,9 @@
+id: cka-r-0211
+type: recite
+domain: networking
+competency: ingress
+prompt: "Create an Ingress named shop that sends host shop.example.com, path /, to Service web on port 80."
+accept:
+- "^(kubectl|k) create ingress shop(?=.*\\s(?:--rule[= ]\\\"?shop\\.example\\.com/\\*?=web:80\\\"?)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl create ingress shop --rule=\"shop.example.com/=web:80\""
+docs: "https://kubernetes.io/docs/concepts/services-networking/ingress/"

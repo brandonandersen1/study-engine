@@ -1,0 +1,9 @@
+id: cka-r-0214
+type: recite
+domain: networking
+competency: coredns
+prompt: Print the CoreDNS configuration (the coredns ConfigMap) as YAML.
+accept:
+- "^(kubectl|k) get (configmaps?|cm)[ /]coredns(?=.*\\s(?:(-n|--namespace)[= ]kube-system)(?:\\s|$))(?=.*\\s(?:-o[= ]?yaml|--output[= ]yaml)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl get configmap coredns -n kube-system -o yaml"
+docs: "https://kubernetes.io/docs/tasks/administer-cluster/dns-custom-nameservers/"

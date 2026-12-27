@@ -1,0 +1,16 @@
+id: cka-q-0281
+type: multi
+domain: arch
+competency: operators
+prompt: Which commands help you find out what a CRD adds to the cluster?
+choices:
+- kubectl get crd
+- kubectl api-resources
+- "kubectl explain <kind>.spec"
+- "kubectl get operators, on any cluster"
+answer:
+- 0
+- 1
+- 2
+explanation: These work on any cluster. kubectl get operators only works if something like Operator Lifecycle Manager is installed.
+docs: "https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources/"

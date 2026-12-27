@@ -1,0 +1,6 @@
+id: cka-f-0215
+domain: arch
+competency: ha-control-plane
+front: What makes a kubeadm control plane highly available?
+back: "At least 3 control plane nodes, a load balancer or DNS name in front of the API servers set as --control-plane-endpoint, and etcd either stacked on those nodes or external. Scheduler and controller manager use leader election; API servers are all active."
+docs: "https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/high-availability/"

@@ -1,0 +1,9 @@
+id: cka-r-0220
+type: recite
+domain: arch
+competency: helm
+prompt: List Helm releases in every namespace.
+accept:
+- "^helm (list|ls)(?=.*\\s(?:-A|--all-namespaces)(?:\\s|$)).*$"
+explanation: "Accepted answer: helm list -A"
+docs: "https://helm.sh/docs/helm/helm_list/"

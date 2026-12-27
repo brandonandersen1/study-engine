@@ -1,0 +1,13 @@
+id: cka-q-0210
+type: mcq
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: "You scale deployment web from 2 to 5 replicas. The Deployment shows 5 desired, but its ReplicaSet still wants 2 and no new pods appear. Other pods schedule fine. Which component is most likely down?"
+choices:
+- kube-scheduler
+- kube-controller-manager
+- kube-proxy
+- CoreDNS
+answer: 1
+explanation: "The Deployment and ReplicaSet controllers run in kube-controller-manager. If it's down, nothing reconciles desired state. A down scheduler would leave pods Pending with no node instead."
+docs: "https://kubernetes.io/docs/concepts/architecture/controller/"

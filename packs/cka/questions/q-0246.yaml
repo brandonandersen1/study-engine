@@ -1,0 +1,13 @@
+id: cka-q-0246
+type: mcq
+domain: networking
+competency: service-types
+prompt: What is the default port range for NodePort Services?
+choices:
+- 30000 to 32767
+- 1024 to 65535
+- 8000 to 9000
+- 20000 to 25000
+answer: 0
+explanation: "The API server's --service-node-port-range flag sets the range, and the default is 30000 to 32767."
+docs: "https://kubernetes.io/docs/concepts/services-networking/service/"

@@ -1,0 +1,13 @@
+id: cka-q-0301
+type: mcq
+domain: workloads
+competency: configmaps-secrets
+prompt: "How do you stop anyone from changing a ConfigMap after it's created?"
+choices:
+- "Set immutable: true"
+- Make it read-only with RBAC only
+- Store it in kube-system
+- "Add the annotation readonly: true"
+answer: 0
+explanation: "Once immutable is true, the data can't be changed; you delete and recreate it. It also lowers load on the API server for large clusters."
+docs: "https://kubernetes.io/docs/concepts/configuration/configmap/#configmap-immutable"

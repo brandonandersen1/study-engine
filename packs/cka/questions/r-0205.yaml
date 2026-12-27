@@ -1,0 +1,9 @@
+id: cka-r-0205
+type: recite
+domain: troubleshooting
+competency: container-logs
+prompt: "Show the logs from the last hour for container api in pod shop, and keep streaming new lines."
+accept:
+- "^(kubectl|k) logs shop(?=.*\\s(?:-c[= ]api|--container[= ]api)(?:\\s|$))(?=.*\\s(?:--since[= ](1h|60m))(?:\\s|$))(?=.*\\s(?:-f|--follow)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl logs shop -c api --since=1h -f"
+docs: "https://kubernetes.io/docs/reference/kubectl/quick-reference/"

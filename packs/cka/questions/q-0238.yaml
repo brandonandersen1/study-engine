@@ -1,0 +1,13 @@
+id: cka-q-0238
+type: mcq
+domain: networking
+competency: gateway-api
+prompt: "An HTTPRoute in namespace shop references a Gateway in namespace infra. Its status shows Accepted: False with reason NotAllowedByListeners. What do you check?"
+choices:
+- "allowedRoutes.namespaces on the Gateway's listener, which defaults to Same"
+- A ReferenceGrant in namespace shop
+- "The Service's targetPort"
+- The GatewayClass controllerName
+answer: 0
+explanation: "By default a listener only accepts routes from its own namespace. Set allowedRoutes.namespaces.from to All, or to Selector with a label that matches namespace shop."
+docs: "https://gateway-api.sigs.k8s.io/api-types/gateway/"

@@ -1,0 +1,9 @@
+id: cka-r-0216
+type: recite
+domain: arch
+competency: kubeadm
+prompt: Renew every kubeadm-managed certificate.
+accept:
+- ^(sudo )?kubeadm certs renew all$
+explanation: "Accepted answer: kubeadm certs renew all"
+docs: "https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-certs/"

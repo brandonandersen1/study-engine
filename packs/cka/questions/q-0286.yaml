@@ -1,0 +1,13 @@
+id: cka-q-0286
+type: mcq
+domain: storage
+competency: dynamic-provisioning
+prompt: "You need PVC data to grow from 5Gi to 10Gi. What has to be true, and what do you change?"
+choices:
+- "The StorageClass has allowVolumeExpansion: true; then edit the PVC's spec.resources.requests.storage to 10Gi"
+- "Edit the PV's capacity directly"
+- "Delete and recreate the PVC with 10Gi, keeping the data"
+- "Volumes can't be resized"
+answer: 0
+explanation: "Expansion is requested on the PVC and done by the driver. Shrinking a PVC isn't supported."
+docs: "https://kubernetes.io/docs/concepts/storage/persistent-volumes/#expanding-persistent-volumes-claims"

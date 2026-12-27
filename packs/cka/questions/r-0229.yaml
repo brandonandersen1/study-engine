@@ -1,0 +1,9 @@
+id: cka-r-0229
+type: recite
+domain: workloads
+competency: rolling-updates
+prompt: Show the details of revision 3 of deployment web.
+accept:
+- "^(kubectl|k) rollout history (deployments?|deploy)[ /]web(?=.*\\s(?:--revision[= ]3)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubectl rollout history deployment web --revision=3"
+docs: "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/#checking-rollout-history-of-a-deployment"

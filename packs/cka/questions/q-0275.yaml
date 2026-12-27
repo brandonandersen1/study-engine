@@ -1,0 +1,13 @@
+id: cka-q-0275
+type: mcq
+domain: arch
+competency: kustomize
+prompt: "In overlays/prod/kustomization.yaml, how do you build on top of the shared base in ./base?"
+choices:
+- "resources: - ../../base"
+- "bases: ../base only works with Helm"
+- "include: base"
+- "from: ../../base/kustomization.yaml"
+answer: 0
+explanation: "An overlay lists the base directory under resources, then adds patches, images, replicas, a namePrefix or labels on top."
+docs: "https://kubernetes.io/docs/tasks/manage-kubernetes-objects/kustomization/"

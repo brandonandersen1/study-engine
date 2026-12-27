@@ -1,0 +1,13 @@
+id: cka-q-0314
+type: mcq
+domain: workloads
+competency: pod-admission-scheduling
+prompt: "A pod was scheduled with requiredDuringSchedulingIgnoredDuringExecution node affinity on disktype In [ssd]. Later, someone removes the disktype label from the node. What happens to the pod?"
+choices:
+- It keeps running; the rule only applies at scheduling time
+- It is evicted at once
+- It restarts on another node
+- It becomes Unknown
+answer: 0
+explanation: "IgnoredDuringExecution means label changes after scheduling don't affect running pods. Use preferredDuringScheduling for soft rules."
+docs: "https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/#node-affinity"

@@ -1,0 +1,13 @@
+id: cka-q-0315
+type: mcq
+domain: workloads
+competency: pod-admission-scheduling
+prompt: How do you keep two replicas of a Deployment from running on the same node?
+choices:
+- "Pod anti-affinity on the app's labels with topologyKey kubernetes.io/hostname"
+- A nodeSelector
+- A taint on every node
+- Setting replicas to the node count
+answer: 0
+explanation: requiredDuringScheduling anti-affinity makes it a hard rule. topologySpreadConstraints with maxSkew 1 is another way to spread pods across nodes or zones.
+docs: "https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/#inter-pod-affinity-and-anti-affinity"

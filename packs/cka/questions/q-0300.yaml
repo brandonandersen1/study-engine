@@ -1,0 +1,13 @@
+id: cka-q-0300
+type: mcq
+domain: workloads
+competency: configmaps-secrets
+prompt: "Values in a Secret's data field are stored as what?"
+choices:
+- "base64 encoded text, which isn't encryption"
+- AES encrypted text
+- SHA-256 hashes
+- Plain text in a separate store
+answer: 0
+explanation: Anyone who can read the Secret can decode it. Protect Secrets with RBAC and enable encryption at rest on the API server.
+docs: "https://kubernetes.io/docs/concepts/configuration/secret/"

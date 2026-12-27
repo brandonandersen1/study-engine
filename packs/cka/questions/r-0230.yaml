@@ -1,0 +1,9 @@
+id: cka-r-0230
+type: recite
+domain: workloads
+competency: rolling-updates
+prompt: Watch the progress of the rollout of deployment web until it finishes.
+accept:
+- "^(kubectl|k) rollout status (deployments?|deploy)[ /]web( -w| --watch(=true)?)?$"
+explanation: "Accepted answer: kubectl rollout status deployment web"
+docs: "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"

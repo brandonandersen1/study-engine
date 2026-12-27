@@ -1,0 +1,9 @@
+id: cka-r-0218
+type: recite
+domain: arch
+competency: helm
+prompt: "Add the Helm repository bitnami at https://charts.bitnami.com/bitnami."
+accept:
+- "^helm repo add bitnami https://charts\\.bitnami\\.com/bitnami/?$"
+explanation: "Accepted answer: helm repo add bitnami https://charts.bitnami.com/bitnami"
+docs: "https://helm.sh/docs/helm/helm_repo_add/"

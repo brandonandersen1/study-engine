@@ -1,0 +1,13 @@
+id: cka-q-0303
+type: mcq
+domain: workloads
+competency: autoscaling
+prompt: "An HPA shows TARGETS <unknown>/50%. metrics-server works and kubectl top pods shows numbers. What is the most likely cause?"
+choices:
+- "The pods have no CPU requests, so utilization can't be calculated"
+- The HPA needs a restart
+- minReplicas is too low
+- The Deployment uses Recreate
+answer: 0
+explanation: "Utilization is a percentage of the request. Set resources.requests.cpu on the containers, then the HPA can compute it."
+docs: "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/"

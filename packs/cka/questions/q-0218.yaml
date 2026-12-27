@@ -1,0 +1,13 @@
+id: cka-q-0218
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: A pod shows status CreateContainerConfigError. What is the most likely cause?
+choices:
+- "It references a ConfigMap, Secret or key that doesn't exist"
+- "The image tag doesn't exist"
+- The node is out of CPU
+- Its liveness probe is failing
+answer: 0
+explanation: "CreateContainerConfigError happens before the container starts, usually because an env var or envFrom points at a missing ConfigMap, Secret or key. kubectl describe pod names the missing object."
+docs: "https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/"

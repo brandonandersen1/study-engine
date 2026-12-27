@@ -1,0 +1,13 @@
+id: cka-q-0244
+type: mcq
+domain: networking
+competency: ingress
+prompt: An Ingress rule has path /app with pathType Prefix. Which requests match it?
+choices:
+- "/app/login matches, /application does not"
+- Both /app/login and /application match
+- Only /app exactly
+- Neither matches
+answer: 0
+explanation: "Prefix matches whole path elements split by /, so /app matches /app and /app/anything but not /application. Exact matches only that exact path."
+docs: "https://kubernetes.io/docs/concepts/services-networking/ingress/"

@@ -1,0 +1,9 @@
+id: cka-r-0215
+type: recite
+domain: arch
+competency: kubeadm
+prompt: Initialize a control plane with the pod network CIDR 10.244.0.0/16.
+accept:
+- "^(sudo )?kubeadm init(?=.*\\s(?:--pod-network-cidr[= ]10\\.244\\.0\\.0/16)(?:\\s|$)).*$"
+explanation: "Accepted answer: kubeadm init --pod-network-cidr=10.244.0.0/16"
+docs: "https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/create-cluster-kubeadm/"

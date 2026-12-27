@@ -1,0 +1,13 @@
+id: cka-q-0310
+type: mcq
+domain: workloads
+competency: self-healing
+prompt: "A Job's pod keeps failing. How many retries does the Job make by default before it is marked failed?"
+choices:
+- 6 (backoffLimit)
+- '3'
+- Unlimited
+- '0'
+answer: 0
+explanation: "backoffLimit defaults to 6, with exponential back off between retries. activeDeadlineSeconds limits total runtime."
+docs: "https://kubernetes.io/docs/concepts/workloads/controllers/job/#pod-backoff-failure-policy"
