@@ -57,6 +57,23 @@ export interface ReciteQuestion {
 export type QuizQuestion = McqQuestion | MultiQuestion;
 export type PackQuestion = QuizQuestion | ReciteQuestion;
 
+export interface Flashcard {
+  id: string;
+  domain: string;
+  competency?: string;
+  front: string;
+  back: string;
+  docs?: string;
+}
+
+export interface Lesson {
+  id: string;
+  title?: string;
+  domain?: string;
+  competency?: string;
+  body: string;
+}
+
 export interface PackDetail {
   id: string;
   name: string;
@@ -67,6 +84,8 @@ export interface PackDetail {
   passingScore: number;
   domains: DomainDetail[];
   questions: PackQuestion[];
+  flashcards: Flashcard[];
+  lessons: Lesson[];
   questionCount: number;
   flashcardCount: number;
   labCount: number;
@@ -112,6 +131,8 @@ export function parsePackDetail(value: unknown): PackDetail {
   const record = object(value, 'Pack file');
   const k8sVersion = optionalString(record, 'k8sVersion', 'Pack file');
   const questions = array(record, 'questions', 'Pack file').map((question) => parseQuestion(question));
+  const flashcards = array(record, 'flashcards', 'Pack file').map((card) => parseFlashcard(card));
+  const lessons = array(record, 'lessons', 'Pack file').map((lesson) => parseLesson(lesson));
   return {
     id: requiredString(record, 'id', 'Pack file'),
     name: requiredString(record, 'name', 'Pack file'),
@@ -122,10 +143,12 @@ export function parsePackDetail(value: unknown): PackDetail {
     passingScore: requiredNumber(record, 'passingScore', 'Pack file'),
     domains: array(record, 'domains', 'Pack file').map((domain) => parseDomain(domain)),
     questions,
+    flashcards,
+    lessons,
     questionCount: questions.length,
-    flashcardCount: array(record, 'flashcards', 'Pack file').length,
+    flashcardCount: flashcards.length,
     labCount: array(record, 'labs', 'Pack file').length,
-    lessonCount: array(record, 'lessons', 'Pack file').length,
+    lessonCount: lessons.length,
   };
 }
 
@@ -163,6 +186,38 @@ function parseQuestion(value: unknown): PackQuestion {
     };
   }
   throw new Error(`Question type "${type}" is not supported`);
+}
+
+function parseFlashcard(value: unknown): Flashcard {
+  const record = object(value, 'Flashcard');
+  const competency = optionalString(record, 'competency', 'Flashcard');
+  const docs = optionalString(record, 'docs', 'Flashcard');
+  return {
+    id: requiredString(record, 'id', 'Flashcard'),
+    domain: requiredString(record, 'domain', 'Flashcard'),
+    front: requiredString(record, 'front', 'Flashcard'),
+    back: requiredString(record, 'back', 'Flashcard'),
+    ...(competency !== undefined ? { competency } : {}),
+    ...(docs !== undefined ? { docs } : {}),
+  };
+}
+
+function parseLesson(value: unknown): Lesson {
+  const record = object(value, 'Lesson');
+  const title = optionalString(record, 'title', 'Lesson');
+  const domain = optionalString(record, 'domain', 'Lesson');
+  const competency = optionalString(record, 'competency', 'Lesson');
+  const body = record.body;
+  if (typeof body !== 'string') {
+    throw new Error('Lesson body must be a string');
+  }
+  return {
+    id: requiredString(record, 'id', 'Lesson'),
+    body,
+    ...(title !== undefined ? { title } : {}),
+    ...(domain !== undefined ? { domain } : {}),
+    ...(competency !== undefined ? { competency } : {}),
+  };
 }
 
 function parseSummary(value: unknown): PackSummary {

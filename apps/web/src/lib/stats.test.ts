@@ -43,6 +43,8 @@ const pack: PackDetail = {
       explanation: 'a',
     },
   ],
+  flashcards: [],
+  lessons: [],
   questionCount: 3,
   flashcardCount: 0,
   labCount: 0,

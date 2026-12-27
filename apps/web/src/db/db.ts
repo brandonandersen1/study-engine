@@ -16,6 +16,7 @@ export interface SrsRecord {
   itemId: string;
   ease: number;
   interval: number;
+  repetitions: number;
   due: number;
 }
 
@@ -53,6 +54,7 @@ export interface SettingsRecord {
   activePack: string | null;
   theme: 'dark' | 'light';
   agentUrl: string;
+  unlockAll: boolean;
 }
 
 export const DEFAULT_SETTINGS: SettingsRecord = {
@@ -61,6 +63,7 @@ export const DEFAULT_SETTINGS: SettingsRecord = {
   activePack: null,
   theme: 'light',
   agentUrl: 'http://127.0.0.1:7420',
+  unlockAll: false,
 };
 
 export interface ProgressExport {
@@ -102,6 +105,22 @@ export class StudyDatabase extends Dexie {
       flags: '[packId+itemId], packId, itemId',
       notes: '[packId+itemId], packId, itemId',
     });
+    this.version(4)
+      .stores({
+        srs: '[packId+itemId], packId, due',
+        flags: '[packId+itemId], packId, itemId',
+        notes: '[packId+itemId], packId, itemId',
+      })
+      .upgrade(async (tx) => {
+        await tx
+          .table('srs')
+          .toCollection()
+          .modify((record: { repetitions?: number }) => {
+            if (typeof record.repetitions !== 'number') {
+              record.repetitions = 0;
+            }
+          });
+      });
   }
 }
 
@@ -109,7 +128,14 @@ export const db = new StudyDatabase();
 
 export async function readSettings(): Promise<SettingsRecord> {
   const stored = await db.settings.get('settings');
-  return stored ?? DEFAULT_SETTINGS;
+  if (stored === undefined) {
+    return DEFAULT_SETTINGS;
+  }
+  return {
+    ...DEFAULT_SETTINGS,
+    ...stored,
+    unlockAll: stored.unlockAll === true,
+  };
 }
 
 export async function writeSettings(settings: SettingsRecord): Promise<void> {
@@ -118,6 +144,22 @@ export async function writeSettings(settings: SettingsRecord): Promise<void> {
 
 export async function recordAttempt(attempt: Attempt): Promise<void> {
   await db.attempts.add(attempt);
+}
+
+export async function readSrs(packId: string, itemId: string): Promise<SrsRecord | undefined> {
+  return db.srs.get([packId, itemId]);
+}
+
+export async function writeSrs(record: SrsRecord): Promise<void> {
+  await db.srs.put(record);
+}
+
+export async function listSrs(packId: string): Promise<SrsRecord[]> {
+  return db.srs.where('packId').equals(packId).toArray();
+}
+
+export async function listFlags(packId: string): Promise<FlagRecord[]> {
+  return db.flags.where('packId').equals(packId).toArray();
 }
 
 export async function setFlag(packId: string, itemId: string, flagged: boolean): Promise<void> {
@@ -238,6 +280,7 @@ function parseSrs(value: unknown): SrsRecord {
     itemId: requiredString(record, 'itemId'),
     ease: requiredNumber(record, 'ease'),
     interval: requiredNumber(record, 'interval'),
+    repetitions: typeof record.repetitions === 'number' ? record.repetitions : 0,
     due: requiredNumber(record, 'due'),
   };
 }
@@ -292,6 +335,7 @@ function parseSettings(value: unknown): SettingsRecord {
     activePack: record.activePack === null ? null : requiredString(record, 'activePack'),
     theme,
     agentUrl: requiredString(record, 'agentUrl'),
+    unlockAll: record.unlockAll === true,
   };
 }
 

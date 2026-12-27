@@ -23,7 +23,7 @@ export function OverviewPanel({ pack, attempts }: { pack: PackDetail; attempts: 
     <div className="space-y-5">
       <section className="rounded border border-sky-100 bg-[#e7f3fb] px-6 py-5 text-center">
         <h2 className="text-xl font-semibold">Full Exam Mastery</h2>
-        <div className="mt-4 grid grid-cols-5 gap-3 text-sm">
+        <div className="mt-4 grid grid-cols-2 gap-3 text-sm sm:grid-cols-5">
           <Stat label="Questions" value={String(exam.questions)} />
           <Stat label="Attempted" value={String(exam.attempted)} />
           <Stat label="Correct" value={String(exam.correct)} />
@@ -42,8 +42,8 @@ export function OverviewPanel({ pack, attempts }: { pack: PackDetail; attempts: 
         <h2 className="text-center text-xl font-semibold">Category Mastery Chart</h2>
         <ul className="mt-4 space-y-2">
           {domains.map((domain) => (
-            <li key={domain.domainId} className="grid grid-cols-[minmax(0,16rem)_1fr_7.5rem] items-center gap-3 text-sm">
-              <span className="truncate text-right text-slate-600">{domain.name}</span>
+            <li key={domain.domainId} className="grid grid-cols-1 items-center gap-2 text-sm sm:grid-cols-[minmax(0,16rem)_1fr_7.5rem] sm:gap-3">
+              <span className="truncate text-slate-600 sm:text-right">{domain.name}</span>
               <div className="h-3 overflow-hidden rounded bg-slate-200">
                 <div
                   className={`h-full ${BAR_CLASS[barTone(domain.mastery)]}`}
@@ -77,7 +77,8 @@ export function OverviewPanel({ pack, attempts }: { pack: PackDetail; attempts: 
             </select>
           </label>
         </div>
-        <table className="w-full border-collapse bg-white text-sm">
+        <div className="overflow-x-auto">
+        <table className="w-full min-w-[36rem] border-collapse bg-white text-sm">
           <thead>
             <tr className="bg-slate-100 text-left">
               <th className="px-3 py-2">Category</th>
@@ -112,6 +113,7 @@ export function OverviewPanel({ pack, attempts }: { pack: PackDetail; attempts: 
             ))}
           </tbody>
         </table>
+        </div>
       </section>
     </div>
   );

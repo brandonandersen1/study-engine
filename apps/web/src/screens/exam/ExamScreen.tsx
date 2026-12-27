@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { db, isFlagged, recordAttempt, setFlag } from '../../db/db';
+import { db, isFlagged, setFlag } from '../../db/db';
+import { recordStudyResult } from '../../lib/study';
 import type { QuizQuestion } from '../../lib/packs';
 import {
   buildFullExam,
@@ -245,14 +246,13 @@ export function ExamScreen({
             onClick={() => {
               const correct = gradeQuestion(question, selected);
               const answered: AnsweredItem = { question, selected: [...selected], correct };
-              void recordAttempt({
+              void recordStudyResult({
                 itemId: question.id,
                 packId: snapshot.pack.id,
                 mode: activeMode,
                 correct,
                 score: correct ? 1 : 0,
                 timeTakenMs: Date.now() - questionStartedAt,
-                timestamp: Date.now(),
               })
                 .then(() => {
                   setAnswers((current) => [...current, answered]);

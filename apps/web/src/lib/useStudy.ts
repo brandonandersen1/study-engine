@@ -1,16 +1,18 @@
 import { useEffect, useState } from 'react';
-import { db, readSettings, writeSettings, type Attempt, type SettingsRecord } from '../db/db';
+import { db, listFlags, listSrs, readSettings, writeSettings, type Attempt, type FlagRecord, type SettingsRecord, type SrsRecord } from '../db/db';
 import { useAppStore } from '../store';
 import { loadPack, loadPackIndex, type PackDetail, type PackIndex } from './packs';
 import { attemptsOnDay, missedItemIds, streakDays } from './progress';
+import { dueReviewItems, packReviewItems } from './review';
 import { latestCorrectByItem } from './stats';
-import { quizItems } from './quiz';
 
 export interface StudySnapshot {
   index: PackIndex;
   pack: PackDetail;
   settings: SettingsRecord;
   attempts: Attempt[];
+  flags: FlagRecord[];
+  srs: SrsRecord[];
   missedPool: number;
   streak: number;
   attemptsToday: number;
@@ -43,10 +45,11 @@ export function useStudy(): {
         const pack = await loadPack(packId);
         const attempts = await db.attempts.where('packId').equals(packId).toArray();
         const now = Date.now();
-        const srsRows = await db.srs.where('packId').equals(packId).toArray();
+        const srsRows = await listSrs(packId);
+        const flags = await listFlags(packId);
         const latest = latestCorrectByItem(attempts, packId);
         const missedPool = missedItemIds(
-          quizItems(pack.questions).map((item) => item.id),
+          packReviewItems(pack).map((entry) => entry.item.id),
           latest,
         ).length;
         if (cancelled) {
@@ -58,6 +61,8 @@ export function useStudy(): {
           pack,
           settings: { ...settings, activePack: packId },
           attempts,
+          flags,
+          srs: srsRows,
           missedPool,
           streak: streakDays(
             attempts.map((attempt) => attempt.timestamp),
@@ -67,7 +72,7 @@ export function useStudy(): {
             attempts.map((attempt) => attempt.timestamp),
             now,
           ),
-          srsDue: srsRows.filter((row) => row.due <= now).length,
+          srsDue: dueReviewItems(pack, srsRows, now).length,
         });
       } catch (caught: unknown) {
         if (!cancelled) {
