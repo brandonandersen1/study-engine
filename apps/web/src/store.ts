@@ -1,13 +1,13 @@
 import { create } from 'zustand';
 
 interface AppState {
-  activePackId: string | null;
-  setActivePackId: (packId: string) => void;
+  statsVersion: number;
+  bumpStats: () => void;
 }
 
 export const useAppStore = create<AppState>((set) => ({
-  activePackId: null,
-  setActivePackId: (packId) => {
-    set({ activePackId: packId });
+  statsVersion: 0,
+  bumpStats: () => {
+    set((state) => ({ statsVersion: state.statsVersion + 1 }));
   },
 }));

@@ -19,6 +19,44 @@ export interface DomainDetail {
   weight: number;
 }
 
+export interface McqQuestion {
+  id: string;
+  type: 'mcq';
+  domain: string;
+  competency: string;
+  prompt: string;
+  choices: string[];
+  answer: number;
+  explanation: string;
+  docs?: string;
+}
+
+export interface MultiQuestion {
+  id: string;
+  type: 'multi';
+  domain: string;
+  competency: string;
+  prompt: string;
+  choices: string[];
+  answer: number[];
+  explanation: string;
+  docs?: string;
+}
+
+export interface ReciteQuestion {
+  id: string;
+  type: 'recite';
+  domain: string;
+  competency?: string;
+  prompt: string;
+  accept: string[];
+  explanation?: string;
+  docs?: string;
+}
+
+export type QuizQuestion = McqQuestion | MultiQuestion;
+export type PackQuestion = QuizQuestion | ReciteQuestion;
+
 export interface PackDetail {
   id: string;
   name: string;
@@ -28,6 +66,7 @@ export interface PackDetail {
   durationMinutes: number;
   passingScore: number;
   domains: DomainDetail[];
+  questions: PackQuestion[];
   questionCount: number;
   flashcardCount: number;
   labCount: number;
@@ -46,6 +85,22 @@ export async function readJsonResponse(response: Response, failureMessage: strin
   }
 }
 
+export async function loadPackIndex(): Promise<PackIndex> {
+  const response = await fetch('/packs/index.json');
+  const body = await readJsonResponse(response, 'Compiled packs are missing. Run npm run compile.');
+  return parsePackIndex(body);
+}
+
+export async function loadPack(packId: string): Promise<PackDetail> {
+  const response = await fetch(`/packs/${packId}.json`);
+  const body = await readJsonResponse(response, `Pack ${packId} was not found.`);
+  const pack = parsePackDetail(body);
+  if (pack.id !== packId) {
+    throw new Error(`Pack file id ${pack.id} does not match ${packId}.`);
+  }
+  return pack;
+}
+
 export function parsePackIndex(value: unknown): PackIndex {
   const record = object(value, 'Pack index');
   return {
@@ -56,6 +111,7 @@ export function parsePackIndex(value: unknown): PackIndex {
 export function parsePackDetail(value: unknown): PackDetail {
   const record = object(value, 'Pack file');
   const k8sVersion = optionalString(record, 'k8sVersion', 'Pack file');
+  const questions = array(record, 'questions', 'Pack file').map((question) => parseQuestion(question));
   return {
     id: requiredString(record, 'id', 'Pack file'),
     name: requiredString(record, 'name', 'Pack file'),
@@ -65,11 +121,48 @@ export function parsePackDetail(value: unknown): PackDetail {
     durationMinutes: requiredNumber(record, 'durationMinutes', 'Pack file'),
     passingScore: requiredNumber(record, 'passingScore', 'Pack file'),
     domains: array(record, 'domains', 'Pack file').map((domain) => parseDomain(domain)),
-    questionCount: array(record, 'questions', 'Pack file').length,
+    questions,
+    questionCount: questions.length,
     flashcardCount: array(record, 'flashcards', 'Pack file').length,
     labCount: array(record, 'labs', 'Pack file').length,
     lessonCount: array(record, 'lessons', 'Pack file').length,
   };
+}
+
+function parseQuestion(value: unknown): PackQuestion {
+  const record = object(value, 'Question');
+  const type = requiredString(record, 'type', 'Question');
+  const docs = optionalString(record, 'docs', 'Question');
+  const competency = optionalString(record, 'competency', 'Question');
+  const explanation = optionalString(record, 'explanation', 'Question');
+  if (type === 'mcq' || type === 'multi') {
+    const base = {
+      id: requiredString(record, 'id', 'Question'),
+      domain: requiredString(record, 'domain', 'Question'),
+      competency: requiredString(record, 'competency', 'Question'),
+      prompt: requiredString(record, 'prompt', 'Question'),
+      choices: stringArray(record, 'choices', 'Question'),
+      explanation: requiredString(record, 'explanation', 'Question'),
+      ...(docs !== undefined ? { docs } : {}),
+    };
+    if (type === 'mcq') {
+      return { ...base, type: 'mcq', answer: requiredNumber(record, 'answer', 'Question') };
+    }
+    return { ...base, type: 'multi', answer: numberArray(record, 'answer', 'Question') };
+  }
+  if (type === 'recite') {
+    return {
+      id: requiredString(record, 'id', 'Question'),
+      type: 'recite',
+      domain: requiredString(record, 'domain', 'Question'),
+      prompt: requiredString(record, 'prompt', 'Question'),
+      accept: stringArray(record, 'accept', 'Question'),
+      ...(competency !== undefined ? { competency } : {}),
+      ...(explanation !== undefined ? { explanation } : {}),
+      ...(docs !== undefined ? { docs } : {}),
+    };
+  }
+  throw new Error(`Question type "${type}" is not supported`);
 }
 
 function parseSummary(value: unknown): PackSummary {
@@ -139,4 +232,22 @@ function array(record: Record<string, unknown>, key: string, label: string): unk
     throw new Error(`${label} ${key} must be an array`);
   }
   return value;
+}
+
+function stringArray(record: Record<string, unknown>, key: string, label: string): string[] {
+  return array(record, key, label).map((item, index) => {
+    if (typeof item !== 'string' || item.length === 0) {
+      throw new Error(`${label} ${key}[${index}] must be a string`);
+    }
+    return item;
+  });
+}
+
+function numberArray(record: Record<string, unknown>, key: string, label: string): number[] {
+  return array(record, key, label).map((item, index) => {
+    if (typeof item !== 'number' || Number.isNaN(item)) {
+      throw new Error(`${label} ${key}[${index}] must be a number`);
+    }
+    return item;
+  });
 }
