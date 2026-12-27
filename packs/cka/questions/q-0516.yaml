@@ -1,0 +1,13 @@
+id: cka-q-0516
+type: mcq
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: You restored an etcd snapshot to /var/lib/etcd-from-backup, but the cluster still shows the old state. What did you probably miss?
+choices:
+- Pointing the etcd-data hostPath in etcd.yaml at the new directory
+- Running kubeadm upgrade apply to re-register the restored data
+- Deleting the kube-apiserver pod so its cache picks up the restore
+- Restarting the kube-proxy DaemonSet so it reloads the cluster state
+answer: 0
+explanation: The restore writes a new data directory, but etcd keeps reading the old one until its manifest points at the new path. Update the volume's hostPath (and --data-dir if you changed it) in /etc/kubernetes/manifests/etcd.yaml.
+docs: https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/

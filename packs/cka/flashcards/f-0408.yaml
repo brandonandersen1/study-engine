@@ -1,0 +1,6 @@
+id: cka-f-0408
+domain: networking
+competency: coredns
+front: What do the main lines of the default Corefile do?
+back: '.:53 { } listens on port 53 for all names. kubernetes cluster.local ...: answers Service and pod names. forward . /etc/resolv.conf: sends everything else upstream. cache 30: caches answers. reload: picks up ConfigMap edits. loop: stops forwarding loops. health and ready: probe endpoints. prometheus :9153: metrics.'
+docs: https://kubernetes.io/docs/tasks/administer-cluster/dns-custom-nameservers/

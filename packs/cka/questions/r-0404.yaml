@@ -1,0 +1,9 @@
+id: cka-r-0404
+type: recite
+domain: networking
+competency: cni
+prompt: On a node, list the CNI config directory to see which network plugin is configured.
+accept:
+- ^(sudo )?ls( -[a-zA-Z]+)? /etc/cni/net\.d/?$
+explanation: 'Accepted answer: ls /etc/cni/net.d/ (the file name, such as 10-flannel.conflist or 10-calico.conflist, names the plugin)'
+docs: https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/

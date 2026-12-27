@@ -1,0 +1,9 @@
+id: cka-r-0501
+type: recite
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: Force delete pod web immediately, without waiting for a graceful shutdown.
+accept:
+- ^(kubectl|k) delete (pods?|po)[ /]web(?=.*\s(?:--force(=true)?)(?:\s|$))(?=.*\s(?:--grace-period[= ]0)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl delete pod web --grace-period=0 --force'
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

@@ -1,0 +1,13 @@
+id: cka-q-0522
+type: mcq
+domain: troubleshooting
+competency: resource-monitoring
+prompt: kubectl top nodes shows <unknown> for node03 while the others have numbers. What is the likely cause?
+choices:
+- node03 is cordoned, and metrics are hidden for nodes that are cordoned
+- kubectl top only reports nodes that carry the control-plane label
+- metrics-server can't scrape node03's kubelet (TLS or network)
+- node03 runs no pods, so there's nothing for metrics-server to measure
+answer: 2
+explanation: metrics-server collects from each kubelet on port 10250. Check the metrics-server logs for node03 errors, such as a certificate it won't accept or blocked traffic to 10250.
+docs: https://kubernetes.io/docs/tasks/debug/debug-cluster/resource-metrics-pipeline/

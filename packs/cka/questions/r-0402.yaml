@@ -1,0 +1,10 @@
+id: cka-r-0402
+type: recite
+domain: arch
+competency: extension-interfaces
+prompt: On a node, print the line of the kubelet's config file that sets its container runtime endpoint.
+accept:
+- ^(sudo )?grep (-i )?\"?[A-Za-z]*[Rr]untime[A-Za-z]*\"? /var/lib/kubelet/config\.yaml$
+- ^(sudo )?cat /var/lib/kubelet/config\.yaml ?\| ?grep (-i )?\"?[A-Za-z]*[Rr]untime[A-Za-z]*\"?$
+explanation: 'Accepted answer: grep containerRuntimeEndpoint /var/lib/kubelet/config.yaml (cat /var/lib/kubelet/config.yaml | grep -i runtime also works).'
+docs: https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/

@@ -1,0 +1,13 @@
+id: cka-q-0401
+type: mcq
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: You count etcd's TCP connections per port on a kubeadm control plane. Port 2379 has many ESTABLISHED connections and port 2380 has none. What does that tell you?
+choices:
+- 2380 is the metrics port, which only Prometheus connects to when it scrapes
+- 2379 carries kubectl traffic, so every connection there is an admin session
+- 2379 is the peer port; the other etcd members are all connected and healthy
+- 2379 is the API server's client port; 2380 is for peers, and there are none
+answer: 3
+explanation: etcd serves clients on 2379 (the kube-apiserver opens many connections there) and talks to other etcd members on 2380. A single stacked control plane has no peers, so 2380 only listens.
+docs: https://kubernetes.io/docs/reference/networking/ports-and-protocols/

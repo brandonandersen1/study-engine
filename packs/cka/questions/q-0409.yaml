@@ -1,0 +1,13 @@
+id: cka-q-0409
+type: mcq
+domain: networking
+competency: cni
+prompt: /etc/cni/net.d on a node contains 10-calico.conflist and 87-podman-bridge.conflist. Which configuration is used for pods?
+choices:
+- Neither, until the kubelet's config names one of them
+- 87-podman-bridge.conflist, the newest file by modification time
+- 10-calico.conflist, the first file in lexicographic order
+- Both, merged into one network for every pod on the node
+answer: 2
+explanation: containerd loads only one CNI config by default (max_conf_num = 1), and it takes the first file by name in sorted order. That's why plugins use number prefixes, and why a stray file with a lower number can take over pod networking.
+docs: https://github.com/containerd/containerd/blob/main/docs/cri/config.md

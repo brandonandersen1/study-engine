@@ -1,0 +1,13 @@
+id: cka-q-0518
+type: mcq
+domain: troubleshooting
+competency: network-troubleshooting
+prompt: From pods, Service names resolve but external names like example.com fail. kubernetes.default works. What do you check?
+choices:
+- The forward line in the Corefile and the upstream servers it points to
+- The Service's selector, since external names are routed through it
+- The kubernetes cluster.local line in the Corefile and the cluster domain
+- kube-proxy, since it handles DNS queries for names outside the cluster
+answer: 0
+explanation: Cluster names come from the kubernetes plugin, external names from forward. If only external lookups fail, check forward and the upstream resolv.conf CoreDNS uses, and that nodes can reach the upstream DNS.
+docs: https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/

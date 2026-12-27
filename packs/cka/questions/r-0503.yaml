@@ -1,0 +1,9 @@
+id: cka-r-0503
+type: recite
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: Print the expiry date of the kubelet client certificate /var/lib/kubelet/pki/kubelet-client-current.pem.
+accept:
+- ^(sudo )?openssl x509(?=.*\s(?:-in /var/lib/kubelet/pki/kubelet-client-current\.pem)(?:\s|$))(?=.*\s(?:-noout)(?:\s|$))(?=.*\s(?:-enddate|-dates|-text)(?:\s|$)).*$
+explanation: 'Accepted answer: openssl x509 -in /var/lib/kubelet/pki/kubelet-client-current.pem -noout -enddate'
+docs: https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-certs/

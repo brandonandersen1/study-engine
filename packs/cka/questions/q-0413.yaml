@@ -1,0 +1,17 @@
+id: cka-q-0413
+type: multi
+domain: networking
+competency: network-policies
+prompt: A cluster runs Flannel and now needs NetworkPolicies enforced. Which options work?
+choices:
+- Switch kube-proxy to IPVS mode so it enforces the policies
+- 'Add policyTypes: [Ingress, Egress] so Flannel starts enforcing'
+- Chain Cilium with Flannel through CNI chaining
+- Run Calico as the policy controller alongside Flannel
+- Enable netpol.enabled in Flannel's Helm chart, which deploys kube-network-policies
+answer:
+- 2
+- 3
+- 4
+explanation: Flannel only moves traffic between nodes. Policy needs a separate controller (kube-network-policies, Calico) or chaining with a plugin that enforces it. kube-proxy and the policy's own fields can't make Flannel enforce anything.
+docs: https://github.com/flannel-io/flannel

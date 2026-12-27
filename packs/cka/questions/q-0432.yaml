@@ -1,0 +1,13 @@
+id: cka-q-0432
+type: mcq
+domain: networking
+competency: coredns
+prompt: Pod billing is exposed by Service billing-svc. Both are in namespace finance, along with a reports pod that needs to call it. What is the shortest name reports can use?
+choices:
+- billing-svc.default
+- billing-svc.reports
+- billing-svc
+- billing
+answer: 2
+explanation: Pods resolve Service names, not pod names, and their DNS search list starts with their own namespace. In the same namespace the bare Service name works; billing-svc.finance or billing-svc.finance.svc.cluster.local also work from anywhere.
+docs: https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/

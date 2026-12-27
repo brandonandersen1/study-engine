@@ -1,0 +1,6 @@
+id: cka-f-0405
+domain: networking
+competency: network-policies
+front: Does Flannel enforce NetworkPolicy?
+back: No. The cluster accepts NetworkPolicy objects, but Flannel ignores them, so traffic still flows. Add a policy engine (Calico, kube-network-policies) or use a CNI that enforces policy, such as Calico or Cilium.
+docs: https://github.com/flannel-io/flannel

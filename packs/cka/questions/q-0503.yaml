@@ -1,0 +1,13 @@
+id: cka-q-0503
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: 'Every new pod stays Pending. The events say: 0/3 nodes are available: 3 node(s) were unschedulable. What happened?'
+choices:
+- All nodes ran out of disk space and the kubelet stopped accepting new pods
+- The scheduler lost its connection to etcd and can't read the node list
+- All nodes are cordoned; uncordon the ones that should take pods
+- A ResourceQuota in the namespace has blocked every new pod from starting
+answer: 2
+explanation: unschedulable means spec.unschedulable is set, which is what cordon and drain do. kubectl get nodes shows SchedulingDisabled. Uncordon the nodes once maintenance is done.
+docs: https://kubernetes.io/docs/concepts/architecture/nodes/#manual-node-administration

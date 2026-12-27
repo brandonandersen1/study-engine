@@ -1,0 +1,13 @@
+id: cka-q-0428
+type: mcq
+domain: networking
+competency: coredns
+prompt: Which Corefile line makes CoreDNS answer names like web.prod.svc.cluster.local?
+choices:
+- health with lameduck 5s and the ready plugin
+- kubernetes cluster.local in-addr.arpa ip6.arpa
+- forward . /etc/resolv.conf with max_concurrent
+- cache 30 together with the loadbalance plugin
+answer: 1
+explanation: The kubernetes plugin watches the API for Services and pods and answers for the cluster domain (cluster.local) and reverse lookups (in-addr.arpa, ip6.arpa). If the domain there doesn't match the cluster's, Service names stop resolving.
+docs: https://kubernetes.io/docs/tasks/administer-cluster/dns-custom-nameservers/

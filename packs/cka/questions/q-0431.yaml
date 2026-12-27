@@ -1,0 +1,13 @@
+id: cka-q-0431
+type: mcq
+domain: networking
+competency: coredns
+prompt: Besides the Corefile, where is the cluster domain (such as cluster.local) set so that pods get the right DNS search list?
+choices:
+- The kube-dns Service's annotations
+- clusterDomain in the kubelet config file
+- --cluster-cidr on the controller manager
+- dnsDomain in each pod's own spec
+answer: 1
+explanation: The kubelet writes search domains like <ns>.svc.cluster.local into each pod's /etc/resolv.conf using clusterDomain from /var/lib/kubelet/config.yaml. kubeadm sets it from networking.dnsDomain at init. It must match the domain in the Corefile.
+docs: https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/

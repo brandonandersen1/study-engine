@@ -1,0 +1,13 @@
+id: cka-q-0508
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: 'kubectl rollout status deployment web reports: error: deployment "web" exceeded its progress deadline. The new pods are in CrashLoopBackOff. What''s the fastest way to restore service?'
+choices:
+- kubectl delete deployment web and recreate it from the old YAML
+- kubectl rollout undo deployment web, then debug the new version
+- kubectl scale deployment web --replicas=0, then back to 3
+- kubectl rollout restart deployment web to retry the same version
+answer: 1
+explanation: undo goes back to the previous ReplicaSet, which still has working pods. Restarting or scaling reruns the broken version. ProgressDeadlineExceeded doesn't roll back on its own.
+docs: https://kubernetes.io/docs/concepts/workloads/controllers/deployment/#rolling-back-a-deployment

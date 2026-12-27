@@ -1,0 +1,13 @@
+id: cka-q-0433
+type: mcq
+domain: networking
+competency: services
+prompt: Several Services exist in a namespace. How do you find which one exposes pod hr?
+choices:
+- Pick the Service whose name contains hr, since Services must be named after pods
+- Run kubectl describe pod hr, which lists the Service name under its Events
+- Look for the Service with the lowest ClusterIP, which kube-proxy gives to new pods
+- Match each Service's selector to hr's labels, then check its endpoints show hr's IP
+answer: 3
+explanation: A Service finds pods by label selector. kubectl get pod hr --show-labels and kubectl get svc -o wide (SELECTOR column) show the match, and the Service's EndpointSlices should list the pod's IP.
+docs: https://kubernetes.io/docs/concepts/services-networking/service/

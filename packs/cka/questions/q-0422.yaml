@@ -1,0 +1,13 @@
+id: cka-q-0422
+type: mcq
+domain: networking
+competency: network-policies
+prompt: A cluster's network plugin is Canal. What does that combine?
+choices:
+- Flannel for pod networking with kube-proxy for policy
+- Calico for pod networking with Cilium for NetworkPolicy
+- Weave Net for routing between nodes with Flannel for IP address leases
+- Flannel for pod networking with Calico for NetworkPolicy
+answer: 3
+explanation: Canal pairs Flannel's simple overlay with Calico's policy engine, so NetworkPolicies are enforced. Its IP pool should match the cluster's --cluster-cidr, which you can check with kubectl get ippools.
+docs: https://docs.tigera.io/calico/latest/getting-started/kubernetes/flannel/install-for-flannel

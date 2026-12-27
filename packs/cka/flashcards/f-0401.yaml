@@ -1,0 +1,6 @@
+id: cka-f-0401
+domain: troubleshooting
+competency: component-troubleshooting
+front: What do the ss flags -t, -u, -a, -l, -n and -p do?
+back: -t TCP, -u UDP, -a all states (listening and established), -l listening only, -n numeric ports and addresses (no name lookups), -p show the owning process (needs root). ss -tanp | grep etcd lists etcd's sockets.
+docs: https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/

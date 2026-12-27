@@ -1,0 +1,13 @@
+id: cka-q-0435
+type: mcq
+domain: networking
+competency: coredns
+prompt: From a pod, api.shop.svc resolves even though it doesn't end in cluster.local. Why?
+choices:
+- The kubelet adds a hosts file entry for every Service in the cluster
+- CoreDNS treats any name ending in .svc as a Service lookup on its own
+- The pod's search list includes cluster.local, which gets appended
+- kube-proxy rewrites short names to full names before they reach DNS
+answer: 2
+explanation: The kubelet gives pods search domains <ns>.svc.cluster.local, svc.cluster.local and cluster.local, with ndots:5. A name with fewer than 5 dots is tried with each search domain appended, so api.shop.svc becomes api.shop.svc.cluster.local.
+docs: https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/

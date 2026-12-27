@@ -1,0 +1,13 @@
+id: cka-q-0504
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: 'A Deployment shows 0/3 ready and no pods exist at all. kubectl describe rs on its ReplicaSet shows: exceeded quota: compute-quota, requested: limits.memory=512Mi. What is wrong?'
+choices:
+- The namespace's ResourceQuota has no room left for the pods' memory limits
+- The Deployment uses Recreate, so it waits for old pods before it starts
+- The nodes are out of memory, so the scheduler has rejected all three pods
+- The kube-controller-manager is down, so the ReplicaSet can't create pods
+answer: 0
+explanation: Quota is checked when the pod is created, so the ReplicaSet's create calls are rejected and no pods appear. The error shows on the ReplicaSet, not the Deployment. Raise the quota, free usage, or lower the limits.
+docs: https://kubernetes.io/docs/concepts/policy/resource-quotas/

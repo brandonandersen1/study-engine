@@ -1,0 +1,13 @@
+id: cka-q-0411
+type: mcq
+domain: networking
+competency: cni
+prompt: You can't SSH to the nodes. How do you find out which network plugin the cluster runs, using only kubectl?
+choices:
+- Read the NetworkPlugin field that kubectl describe node prints for each node
+- Run kubectl get cni -A, which lists the plugin installed on every node
+- Check the networkPlugin key in the kube-proxy ConfigMap in kube-system
+- Look for its DaemonSet pods, such as kube-flannel-ds, calico-node or cilium
+answer: 3
+explanation: Network plugins run an agent as a DaemonSet, so kubectl get pods -A or kubectl get ds -A shows it, in kube-system or a namespace of its own (kube-flannel, calico-system). There's no cni resource, and kube-proxy doesn't record it.
+docs: https://kubernetes.io/docs/concepts/cluster-administration/addons/

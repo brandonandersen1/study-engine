@@ -1,0 +1,13 @@
+id: cka-q-0410
+type: mcq
+domain: networking
+competency: cni
+prompt: In a CNI config file, which field tells the runtime which plugin binary in the bin directory to run?
+choices:
+- type
+- cniVersion
+- name
+- ipam.subnet
+answer: 0
+explanation: Each plugin entry's type is the binary name, such as bridge, calico or flannel, and must exist in /opt/cni/bin. name is the network's name, cniVersion is the spec version, and ipam configures address allocation.
+docs: https://www.cni.dev/docs/spec/

@@ -1,0 +1,13 @@
+id: cka-q-0403
+type: mcq
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: On a kubeadm control plane, etcd also listens on 127.0.0.1:2381. What is that port for?
+choices:
+- Snapshot uploads that etcdutl sends during a restore operation
+- Client traffic from the kube-apiserver and from scheduled etcdctl backups
+- Peer traffic between etcd members in a highly available cluster
+- The metrics and health endpoints the etcd static pod's probes check
+answer: 3
+explanation: kubeadm sets --listen-metrics-urls=http://127.0.0.1:2381. The etcd pod's liveness and startup probes call /health there, and /metrics is served on it. It's bound to localhost, so other nodes can't reach it.
+docs: https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/

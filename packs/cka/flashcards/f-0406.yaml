@@ -1,0 +1,6 @@
+id: cka-f-0406
+domain: networking
+competency: cni
+front: What are the steps to install Calico with its operator?
+back: 1. kubectl create the operator CRDs. 2. kubectl create tigera-operator.yaml. 3. Download custom-resources.yaml and set the Installation ipPools cidr to the cluster's pod CIDR. 4. kubectl apply it. Calico pods then run in calico-system, the operator in tigera-operator.
+docs: https://docs.tigera.io/calico/latest/getting-started/kubernetes/self-managed-onprem/onpremises

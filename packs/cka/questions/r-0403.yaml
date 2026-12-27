@@ -1,0 +1,9 @@
+id: cka-r-0403
+type: recite
+domain: networking
+competency: cni
+prompt: List the CNI plugin binaries installed on this node.
+accept:
+- ^(sudo )?ls( -[a-zA-Z]+)? /opt/cni/bin/?$
+explanation: 'Accepted answer: ls /opt/cni/bin'
+docs: https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/

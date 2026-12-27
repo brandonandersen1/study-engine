@@ -1,0 +1,9 @@
+id: cka-r-0415
+type: recite
+domain: arch
+competency: kubectl
+prompt: List pods in every namespace, showing each pod's IP and node.
+accept:
+- ^(kubectl|k) get (pods?|po)(?=.*\s(?:-A|--all-namespaces)(?:\s|$))(?=.*\s(?:-o[= ]?wide|--output[= ]wide)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl get pods -A -o wide'
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

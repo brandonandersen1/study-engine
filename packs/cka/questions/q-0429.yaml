@@ -1,0 +1,13 @@
+id: cka-q-0429
+type: mcq
+domain: networking
+competency: coredns
+prompt: You edit the coredns ConfigMap and don't restart anything. About a minute later CoreDNS is using the new config. Which Corefile line makes that happen?
+choices:
+- cache 30
+- loop
+- ready
+- reload
+answer: 3
+explanation: The ConfigMap volume updates the mounted Corefile, and the reload plugin notices the change and loads it. loop detects forwarding loops, ready reports readiness, and cache 30 caches answers for up to 30 seconds.
+docs: https://kubernetes.io/docs/tasks/administer-cluster/dns-custom-nameservers/

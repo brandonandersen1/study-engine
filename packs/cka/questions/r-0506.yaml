@@ -1,0 +1,9 @@
+id: cka-r-0506
+type: recite
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: List every pod in every namespace that is running on node01.
+accept:
+- ^(kubectl|k) get (pods?|po)(?=.*\s(?:-A|--all-namespaces)(?:\s|$))(?=.*\s(?:--field-selector[= ]spec\.nodeName=node01)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl get pods -A --field-selector spec.nodeName=node01'
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

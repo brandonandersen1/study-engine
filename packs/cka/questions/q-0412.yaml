@@ -1,0 +1,13 @@
+id: cka-q-0412
+type: mcq
+domain: networking
+competency: network-policies
+prompt: A NetworkPolicy named deny-backend selects the backend pods and allows no ingress. frontend and backend are in the same namespace, yet curl from frontend to backend still returns the NGINX page. /etc/cni/net.d holds only 10-flannel.conflist. Why?
+choices:
+- The pods use host networking, which skips every NetworkPolicy
+- Flannel doesn't enforce NetworkPolicy, so the policy has no effect
+- The policy needs an egress rule on frontend before it applies
+- NetworkPolicies only block traffic between pods in different namespaces
+answer: 1
+explanation: 'The policy is stored, but only the network plugin enforces it, and Flannel''s flanneld doesn''t. The fix is a policy engine: Flannel''s Helm chart option for kube-network-policies, Calico alongside Flannel, or a plugin that enforces policy such as Calico or Cilium.'
+docs: https://github.com/flannel-io/flannel

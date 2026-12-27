@@ -1,0 +1,13 @@
+id: cka-q-0408
+type: mcq
+domain: networking
+competency: cni
+prompt: On a node, where are the CNI plugin binaries (bridge, host-local, loopback and the network plugin's own binary) installed by default?
+choices:
+- /opt/cni/bin
+- /etc/cni/net.d
+- /var/lib/cni/plugins
+- /etc/cni/bin
+answer: 0
+explanation: Binaries live in /opt/cni/bin and config files in /etc/cni/net.d. These are the defaults the container runtime uses (containerd's bin_dir and conf_dir). /var/lib/cni holds runtime state such as IP allocations.
+docs: https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/

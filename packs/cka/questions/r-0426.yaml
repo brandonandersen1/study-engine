@@ -1,0 +1,9 @@
+id: cka-r-0426
+type: recite
+domain: networking
+competency: gateway-api
+prompt: List the GatewayClasses in the cluster, which also shows each one's controller.
+accept:
+- ^(kubectl|k) get (gatewayclass(es)?|gc)(?=\s|$)( -o ?(wide|yaml))?$
+explanation: 'Accepted answer: kubectl get gatewayclass (the CONTROLLER column shows controllerName)'
+docs: https://kubernetes.io/docs/concepts/services-networking/gateway/

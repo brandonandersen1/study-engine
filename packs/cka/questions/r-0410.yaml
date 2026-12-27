@@ -1,0 +1,9 @@
+id: cka-r-0410
+type: recite
+domain: networking
+competency: services
+prompt: Show the logs of the kube-proxy pods using their label k8s-app=kube-proxy, filtered for the word Proxier.
+accept:
+- ^(kubectl|k) logs(?=.*\s(?:(-n|--namespace)[= ]?kube-system)(?:\s|$))(?=.*\s(?:(-l|--selector)[= ]k8s-app=kube-proxy)(?:\s|$)).*?( ?\| ?grep( -i)? \S+)?$
+explanation: 'Accepted answer: kubectl logs -n kube-system -l k8s-app=kube-proxy | grep Proxier'
+docs: https://kubernetes.io/docs/reference/networking/virtual-ips/

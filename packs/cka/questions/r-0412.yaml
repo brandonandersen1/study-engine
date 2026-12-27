@@ -1,0 +1,10 @@
+id: cka-r-0412
+type: recite
+domain: networking
+competency: coredns
+prompt: Show the coredns Deployment's container args so you can see which config file it uses.
+accept:
+- ^(kubectl|k) describe (deployments?|deploy)[ /]coredns(?=.*\s(?:(-n|--namespace)[= ]?kube-system)(?:\s|$)).*?( ?\| ?grep( -[A-Za-z0-9]+)* \"?-?(Args|conf)\"?( -[A-Za-z0-9]+)*)?$
+- ^(kubectl|k) get (deployments?|deploy)[ /]coredns(?=.*\s(?:(-n|--namespace)[= ]?kube-system)(?:\s|$))(?=.*\s-o ?yaml(\s|\||$)).*?( ?\| ?grep( -[A-Za-z0-9]+)* \"?-?(args|conf)\"?( -[A-Za-z0-9]+)*)?$
+explanation: 'Accepted answer: kubectl describe deployment coredns -n kube-system | grep -A2 Args (or kubectl get deploy coredns -n kube-system -o yaml | grep -A3 args)'
+docs: https://kubernetes.io/docs/tasks/administer-cluster/dns-custom-nameservers/

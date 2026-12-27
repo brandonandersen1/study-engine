@@ -1,0 +1,13 @@
+id: cka-q-0501
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: 'A pod stays Pending. Its event says: 0/3 nodes are available: pod has unbound immediate PersistentVolumeClaims. What do you check next?'
+choices:
+- The kube-scheduler logs, since the scheduler isn't running at all
+- 'The pod''s PVC: why it''s Pending and whether a PV or class exists'
+- The pod's image tag, since the image can't be pulled onto any node
+- The node's taints, since a taint is blocking the pod from scheduling
+answer: 1
+explanation: 'The scheduler won''t place a pod whose PVC isn''t bound. kubectl describe pvc shows why: no matching PV, no StorageClass, or a provisioner problem.'
+docs: https://kubernetes.io/docs/concepts/scheduling-eviction/kube-scheduler/

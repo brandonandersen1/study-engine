@@ -1,0 +1,13 @@
+id: cka-q-0423
+type: mcq
+domain: networking
+competency: services
+prompt: A task asks for the IP range used for Services. Which value do you report?
+choices:
+- clusterDNS in the kubelet's /var/lib/kubelet/config.yaml
+- --service-cluster-ip-range in the kube-apiserver manifest
+- --cluster-cidr in the kube-controller-manager manifest
+- The cidr of the network plugin's default IP pool
+answer: 1
+explanation: 'Services get ClusterIPs from --service-cluster-ip-range on the API server (kubeadm default 10.96.0.0/12). --cluster-cidr and the plugin''s IP pool are the pod range. clusterDNS is a single IP inside the Service range: the kube-dns Service.'
+docs: https://kubernetes.io/docs/concepts/services-networking/cluster-ip-allocation/

@@ -1,0 +1,13 @@
+id: cka-q-0405
+type: mcq
+domain: arch
+competency: extension-interfaces
+prompt: Where do you look to see which CRI socket the kubelet on a kubeadm node uses?
+choices:
+- containerRuntimeEndpoint in /var/lib/kubelet/config.yaml
+- The criSocket field in the kube-proxy ConfigMap
+- The runtime-endpoint line in /etc/kubernetes/kubelet.conf
+- The --container-runtime flag in kube-apiserver.yaml
+answer: 0
+explanation: Current kubelets read containerRuntimeEndpoint from their config file. On older kubeadm nodes it may still be the --container-runtime-endpoint flag in /var/lib/kubelet/kubeadm-flags.env. kubelet.conf is the kubelet's kubeconfig, not its settings.
+docs: https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/

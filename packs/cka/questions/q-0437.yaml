@@ -1,0 +1,13 @@
+id: cka-q-0437
+type: mcq
+domain: networking
+competency: coredns
+prompt: 'You run: kubectl exec app -- nslookup db.data > /root/out.txt. Where is out.txt written?'
+choices:
+- Nowhere; kubectl exec drops output redirection without an error
+- On the node that runs the app pod, in the kubelet's log directory
+- On your machine, because your local shell handles the > redirect
+- Inside the app container, because everything after -- runs in the pod
+answer: 2
+explanation: Your shell sees > before kubectl even runs, so the output of the whole kubectl command lands on your machine. To write a file inside the container you'd run kubectl exec app -- sh -c 'nslookup db.data > /tmp/out.txt'.
+docs: https://kubernetes.io/docs/reference/kubectl/generated/kubectl_exec/

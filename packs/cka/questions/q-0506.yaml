@@ -1,0 +1,13 @@
+id: cka-q-0506
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: 'A container keeps restarting. Events show: Liveness probe failed: Get http://10.244.1.7:8080/healthz: connection refused, then Killing. The app takes about 40 seconds to start. What is the best fix?'
+choices:
+- Change restartPolicy to OnFailure so the kubelet stops killing it
+- Remove the readiness probe so the liveness probe has time to pass
+- Raise the memory limit so the container starts faster on the node
+- Add a startupProbe, or raise initialDelaySeconds on liveness
+answer: 3
+explanation: The liveness probe kills the container before the app is listening. A startupProbe holds off liveness checks until the app is up, which is the recommended way to handle slow starts.
+docs: https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/

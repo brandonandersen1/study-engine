@@ -1,0 +1,9 @@
+id: cka-r-0422
+type: recite
+domain: networking
+competency: ingress
+prompt: List the IngressClasses in the cluster, to see which controllers are available.
+accept:
+- ^(kubectl|k) get (ingressclass(es)?)( -o ?(wide|yaml))?$
+explanation: 'Accepted answer: kubectl get ingressclass'
+docs: https://kubernetes.io/docs/concepts/services-networking/ingress/#ingress-class

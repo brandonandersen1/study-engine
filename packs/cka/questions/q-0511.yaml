@@ -1,0 +1,13 @@
+id: cka-q-0511
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: A pod has been stuck in Terminating for 20 minutes after kubectl delete. Its node is NotReady and won't come back. How do you remove it?
+choices:
+- kubectl drain the node with --delete-emptydir-data
+- kubectl delete pod <name> --grace-period=0 --force
+- kubectl rollout restart on the pod's Deployment
+- kubectl edit the pod and set its phase to Failed
+answer: 1
+explanation: The kubelet on a dead node can't confirm the pod stopped, so the API keeps it. --force with --grace-period=0 removes it from the API right away. Only do this when the node really is gone, or two copies may run.
+docs: https://kubernetes.io/docs/tasks/run-application/force-delete-stateful-set-pod/

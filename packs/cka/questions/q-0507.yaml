@@ -1,0 +1,13 @@
+id: cka-q-0507
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: 'A pod is in ErrImagePull. Events show: pull access denied for registry.example.com/team/api, repository does not exist or may require authorization. The image name is correct. What fixes it?'
+choices:
+- Add the registry's hostname to the coredns ConfigMap in kube-system
+- Create a docker-registry Secret and reference it in imagePullSecrets
+- Change imagePullPolicy to Always so the kubelet retries the download
+- Run the pod as root so it has permission to pull from the registry
+answer: 1
+explanation: A private registry needs credentials. kubectl create secret docker-registry <name> --docker-server --docker-username --docker-password, then set spec.imagePullSecrets (or attach the Secret to the ServiceAccount).
+docs: https://kubernetes.io/docs/tasks/configure-pod-container/pull-image-private-registry/

@@ -1,0 +1,17 @@
+id: cka-q-0446
+type: multi
+domain: networking
+competency: gateway-api
+prompt: Which statements about GatewayClass and Gateway are true?
+choices:
+- A GatewayClass is cluster scoped; a Gateway is namespaced
+- A GatewayClass is created automatically with each Gateway
+- Many Gateways can use the same GatewayClass
+- A Gateway must be in the same namespace as its GatewayClass
+- The GatewayClass's controllerName says who implements it
+answer:
+- 0
+- 2
+- 4
+explanation: The GatewayClass is a cluster-wide template, usually installed with the controller (like IngressClass). Each Gateway is a namespaced instance that points to it with gatewayClassName. Since GatewayClass has no namespace, there's nothing to match.
+docs: https://kubernetes.io/docs/concepts/services-networking/gateway/

@@ -1,0 +1,9 @@
+id: cka-r-0408
+type: recite
+domain: networking
+competency: services
+prompt: On the control plane node, find the IP range Services get their ClusterIPs from, in the API server's manifest.
+accept:
+- ^(sudo )?(grep( -i)? \"?-*service-cluster-ip-range\"? /etc/kubernetes/manifests/kube-apiserver\.yaml|cat /etc/kubernetes/manifests/kube-apiserver\.yaml ?\| ?grep( -i)? \"?-*service-cluster(-ip-range)?\"?)$
+explanation: 'Accepted answer: grep service-cluster-ip-range /etc/kubernetes/manifests/kube-apiserver.yaml'
+docs: https://kubernetes.io/docs/reference/command-line-tools-reference/kube-apiserver/

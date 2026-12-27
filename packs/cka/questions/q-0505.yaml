@@ -1,0 +1,13 @@
+id: cka-q-0505
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: A pod shows Running but READY 0/1, and its Service has no endpoints for it. What is the most likely cause?
+choices:
+- Its liveness probe is failing, so the kubelet has stopped routing traffic
+- Its readiness probe is failing, so it isn't added as an endpoint
+- The Service selector is wrong, which also marks the pod as not ready
+- The node is cordoned, so pods on it are kept out of every Service
+answer: 1
+explanation: Only Ready pods become endpoints. kubectl describe pod shows Readiness probe failed events. A failing liveness probe restarts the container instead.
+docs: https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/

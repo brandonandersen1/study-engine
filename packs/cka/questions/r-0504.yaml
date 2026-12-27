@@ -1,0 +1,9 @@
+id: cka-r-0504
+type: recite
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: Turn off swap on this node right now.
+accept:
+- ^(sudo )?swapoff -a$
+explanation: 'Accepted answer: swapoff -a'
+docs: https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/

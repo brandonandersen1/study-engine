@@ -1,0 +1,13 @@
+id: cka-q-0402
+type: mcq
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: You want to count etcd's established client connections. Why use ss -tanp instead of ss -tlnp?
+choices:
+- -l lists only listening sockets, so established ones are left out
+- -a adds UDP sockets, which is where etcd keeps its client connections
+- -l only works for root, while -a works for any user on the node
+- -l hides the process names, so you couldn't grep for etcd in the ss output
+answer: 0
+explanation: -l shows listening sockets only. -a shows every state, including ESTABLISHED, which is what you count. -p (process names) needs root for other users' processes.
+docs: https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/

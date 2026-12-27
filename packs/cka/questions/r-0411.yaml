@@ -1,0 +1,9 @@
+id: cka-r-0411
+type: recite
+domain: networking
+competency: coredns
+prompt: List the cluster DNS pods in kube-system using their label k8s-app=kube-dns.
+accept:
+- ^(kubectl|k) get (pods?|po)(?=.*\s(?:(-n|--namespace)[= ]?kube-system)(?:\s|$))(?=.*\s(?:(-l|--selector)[= ]k8s-app=kube-dns)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl get pods -n kube-system -l k8s-app=kube-dns'
+docs: https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/

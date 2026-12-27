@@ -1,0 +1,13 @@
+id: cka-q-0514
+type: mcq
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: After someone edited kube-apiserver.yaml, the API server keeps restarting. Its logs show it can't connect to etcd. The manifest has --etcd-servers=https://127.0.0.1:2380. What is wrong?
+choices:
+- The scheme must be http, because etcd on kubeadm doesn't use TLS
+- The address must be the node's IP, because etcd ignores 127.0.0.1
+- 2380 is the peer port; the API server must use client port 2379
+- The flag needs a second etcd server listed before it will connect
+answer: 2
+explanation: etcd serves clients on 2379 and talks to its peers on 2380. Fix the port in /etc/kubernetes/manifests/kube-apiserver.yaml and the kubelet restarts the static pod with the new flags.
+docs: https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/

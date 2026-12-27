@@ -1,0 +1,9 @@
+id: cka-r-0406
+type: recite
+domain: networking
+competency: cni
+prompt: On the control plane node, find the cluster's pod CIDR in the controller manager's manifest.
+accept:
+- ^(sudo )?(grep|cat /etc/kubernetes/manifests/kube-controller-manager\.yaml ?\| ?grep)( -i)? \"?-*cluster-cidr\"?( /etc/kubernetes/manifests/kube-controller-manager\.yaml)?$
+explanation: 'Accepted answer: grep cluster-cidr /etc/kubernetes/manifests/kube-controller-manager.yaml'
+docs: https://kubernetes.io/docs/reference/command-line-tools-reference/kube-controller-manager/

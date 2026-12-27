@@ -1,0 +1,13 @@
+id: cka-q-0418
+type: mcq
+domain: networking
+competency: cni
+prompt: You're removing Flannel. You deleted its DaemonSet and its ConfigMap. What else must go before you install another CNI?
+choices:
+- The kube-proxy DaemonSet and its iptables rules
+- The file /etc/cni/net.d/10-flannel.conflist on each node
+- Every NetworkPolicy object in the cluster
+- The CoreDNS Deployment, so it picks up the new network
+answer: 1
+explanation: Deleting the DaemonSet doesn't clean up the nodes. The leftover config in /etc/cni/net.d sorts first and would still be used, so remove it on every node (and reboot or clean up the flannel interfaces) before installing the new plugin.
+docs: https://github.com/flannel-io/flannel

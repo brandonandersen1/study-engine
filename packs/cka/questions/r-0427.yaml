@@ -1,0 +1,9 @@
+id: cka-r-0427
+type: recite
+domain: networking
+competency: services
+prompt: With a JSON patch, set the nodePort of the first port of Service nginx-gateway in namespace nginx-gateway to 30080.
+accept:
+- ^(kubectl|k) patch (services?|svc)[ /]nginx-gateway(?=.*\s(?:(-n|--namespace)[= ]?nginx-gateway)(?:\s|$))(?=.*\s(?:--type[= ]'?\"?json'?\"?)(?:\s|$)).*/spec/ports/0/nodePort.*30080.*$
+explanation: 'Accepted answer: kubectl patch svc nginx-gateway -n nginx-gateway --type=json -p=''[{"op":"replace","path":"/spec/ports/0/nodePort","value":30080}]'''
+docs: https://kubernetes.io/docs/tasks/manage-kubernetes-objects/update-api-object-kubectl-patch/

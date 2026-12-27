@@ -1,0 +1,13 @@
+id: cka-q-0445
+type: mcq
+domain: networking
+competency: gateway-api
+prompt: 'A listener''s allowedRoutes sets kinds: [{kind: HTTPRoute}]. What does that do?'
+choices:
+- The listener converts other route kinds, such as GRPCRoute, into HTTPRoutes
+- Every HTTPRoute in the cluster is attached to that listener automatically
+- HTTPRoutes skip the namespace check and can attach from any namespace
+- Only HTTPRoutes can attach there; other route kinds are rejected
+answer: 3
+explanation: 'allowedRoutes has two parts: namespaces (where routes may come from) and kinds (which route types may attach). Routes still have to name the Gateway in parentRefs.'
+docs: https://gateway-api.sigs.k8s.io/api-types/gateway/

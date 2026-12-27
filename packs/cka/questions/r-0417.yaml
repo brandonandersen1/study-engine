@@ -1,0 +1,9 @@
+id: cka-r-0417
+type: recite
+domain: arch
+competency: kubectl
+prompt: Show every field under pod.spec, nested fields included, without opening the docs.
+accept:
+- ^(kubectl|k) explain (pods?|po)\.spec(?=.*\s(?:--recursive(=true)?)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl explain pod.spec --recursive'
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

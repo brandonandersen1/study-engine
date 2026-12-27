@@ -1,0 +1,13 @@
+id: cka-q-0441
+type: mcq
+domain: networking
+competency: gateway-api
+prompt: Which field in a Gateway resource names the implementation that should run it?
+choices:
+- spec.parentRefs
+- spec.gatewayClassName
+- spec.controllerName
+- spec.ingressClassName
+answer: 1
+explanation: A Gateway points to a GatewayClass with spec.gatewayClassName, and the GatewayClass's spec.controllerName names the controller. parentRefs is how an HTTPRoute attaches to a Gateway, and ingressClassName belongs to Ingress.
+docs: https://gateway-api.sigs.k8s.io/api-types/gateway/

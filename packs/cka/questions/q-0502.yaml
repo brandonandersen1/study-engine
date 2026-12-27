@@ -1,0 +1,13 @@
+id: cka-q-0502
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: 'A pod stays Pending with the event: 0/3 nodes are available: 3 node(s) didn''t match Pod''s node affinity/selector. What is the likely fix?'
+choices:
+- Add a toleration so the pod can tolerate the taints on all three nodes
+- Label a node to match the pod's selector or affinity, or fix the rule
+- Restart the kubelet on every node so they pick up the pod's labels
+- Raise the pod's memory request so it fits on a larger node in the pool
+answer: 1
+explanation: No node carries the labels the pod requires. Compare kubectl get nodes --show-labels with the pod's nodeSelector or nodeAffinity, then label a node or correct the rule.
+docs: https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/

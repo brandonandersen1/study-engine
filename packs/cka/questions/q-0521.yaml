@@ -1,0 +1,13 @@
+id: cka-q-0521
+type: mcq
+domain: troubleshooting
+competency: container-logs
+prompt: 'kubectl logs web --previous returns: previous terminated container "web" in pod "web" not found. What does that tell you?'
+choices:
+- The pod was rescheduled, so its old logs moved to another node
+- The logs were rotated away, so you need journalctl on the node
+- The container has never restarted, so there are no earlier logs
+- The container name is wrong, so add -c with the correct name
+answer: 2
+explanation: --previous shows the last crashed instance. If there's no earlier instance, there's nothing to show; read the current logs instead. Check RESTARTS in kubectl get pods.
+docs: https://kubernetes.io/docs/concepts/cluster-administration/logging/

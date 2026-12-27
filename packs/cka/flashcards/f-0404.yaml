@@ -1,0 +1,6 @@
+id: cka-f-0404
+domain: networking
+competency: cni
+front: How do you identify which CNI plugin a cluster uses?
+back: 'On a node: ls /etc/cni/net.d (the config file name, such as 10-flannel.conflist), and ls /opt/cni/bin for the installed binaries. With kubectl: kubectl get ds -A and look for kube-flannel-ds, calico-node, cilium or antrea-agent.'
+docs: https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/

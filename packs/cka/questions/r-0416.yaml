@@ -1,0 +1,9 @@
+id: cka-r-0416
+type: recite
+domain: arch
+competency: kubectl
+prompt: List the pods in the current namespace with their labels shown.
+accept:
+- ^(kubectl|k) get (pods?|po)(?=.*\s(?:--show-labels)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl get pods --show-labels'
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

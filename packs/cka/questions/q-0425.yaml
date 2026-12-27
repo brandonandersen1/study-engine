@@ -1,0 +1,13 @@
+id: cka-q-0425
+type: mcq
+domain: networking
+competency: coredns
+prompt: kubectl get pods -n kube-system shows pods named coredns-7db6d8ff4d-x2k9p, and kubectl get svc -n kube-system shows a Service named kube-dns. Which DNS solution does the cluster run?
+choices:
+- kube-dns, since the Service name is what identifies the DNS server
+- Both, with CoreDNS caching answers in front of a kube-dns backend
+- CoreDNS; kube-dns is only the Service name kept for compatibility
+- Neither; the kubelet resolves names locally and the pods are unused
+answer: 2
+explanation: CoreDNS replaced kube-dns as the cluster DNS server, but the Service (and the k8s-app=kube-dns label) kept the old name so existing configs keep working. Go by the pod and Deployment names, not the Service name.
+docs: https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/

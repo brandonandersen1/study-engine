@@ -1,0 +1,9 @@
+id: cka-r-0409
+type: recite
+domain: networking
+competency: services
+prompt: Print the kube-proxy ConfigMap as YAML and filter it for the proxy mode.
+accept:
+- ^(kubectl|k) get (configmaps?|cm)[ /]kube-proxy(?=.*\s(?:(-n|--namespace)[= ]?kube-system)(?:\s|$))(?=.*\s-o ?yaml(\s|\||$)).*?( ?\| ?grep( -i)? \"?mode\"?)?$
+explanation: 'Accepted answer: kubectl get configmap kube-proxy -n kube-system -o yaml | grep mode'
+docs: https://kubernetes.io/docs/reference/networking/virtual-ips/

@@ -1,0 +1,13 @@
+id: cka-q-0515
+type: mcq
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: 'New pods stay Pending with no events. crictl logs on the kube-scheduler container shows: stat /etc/kubernetes/schedulr.conf: no such file or directory. What do you fix?'
+choices:
+- The kubelet's staticPodPath, since it points to the wrong directory
+- The node's /etc/hosts file, since schedulr.conf is a host name
+- The --kubeconfig path in the kube-scheduler manifest
+- The scheduler's RBAC role, since it can no longer read the pod list
+answer: 2
+explanation: The scheduler can't find its kubeconfig because of the typo, so it never starts. Correct the path to /etc/kubernetes/scheduler.conf in the static pod manifest.
+docs: https://kubernetes.io/docs/tasks/configure-pod-container/static-pod/

@@ -1,0 +1,6 @@
+id: cka-f-0403
+domain: arch
+competency: extension-interfaces
+front: Which CRI socket goes with which container runtime?
+back: 'containerd: unix:///run/containerd/containerd.sock (/var/run is a link to /run). CRI-O: unix:///var/run/crio/crio.sock. Docker Engine through cri-dockerd: unix:///var/run/cri-dockerd.sock. The kubelet sets it with containerRuntimeEndpoint; crictl with runtime-endpoint in /etc/crictl.yaml.'
+docs: https://kubernetes.io/docs/setup/production-environment/container-runtimes/

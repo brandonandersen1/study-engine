@@ -1,0 +1,6 @@
+id: cka-f-0503
+domain: troubleshooting
+competency: component-troubleshooting
+front: What do these kubectl connection errors tell you?
+back: 'localhost:8080 refused: kubectl has no kubeconfig. <ip>:6443 refused: the API server is down; check crictl and its manifest. x509 or certificate errors: wrong or expired certificate in the kubeconfig. Forbidden: you''re authenticated, but RBAC denies the action.'
+docs: https://kubernetes.io/docs/concepts/configuration/organize-cluster-access-kubeconfig/

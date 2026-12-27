@@ -1,0 +1,19 @@
+id: cka-q-0434
+type: multi
+domain: networking
+competency: coredns
+prompt: Service api is in namespace shop. A pod in namespace shop wants to reach it. Which names resolve to the Service?
+choices:
+- api.shop.pod
+- api.svc.shop
+- api
+- api.shop.svc.cluster.local
+- api.shop
+- api.shop.svc
+answer:
+- 2
+- 3
+- 4
+- 5
+explanation: Service records live under <service>.<namespace>.svc.cluster.local, and the pod's search list lets it drop trailing parts. .pod is the zone for pod records, which use the pod IP with dashes (10-244-1-5.shop.pod.cluster.local), never a Service name. The order is always service, namespace, then svc.
+docs: https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/

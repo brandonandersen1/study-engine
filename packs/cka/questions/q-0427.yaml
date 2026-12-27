@@ -1,0 +1,13 @@
+id: cka-q-0427
+type: mcq
+domain: networking
+competency: coredns
+prompt: In the default Corefile, which line sends lookups for names outside the cluster, such as google.com, to an upstream DNS server?
+choices:
+- kubernetes cluster.local
+- fallthrough in-addr.arpa ip6.arpa
+- prometheus :9153
+- forward . /etc/resolv.conf
+answer: 3
+explanation: forward . sends every name CoreDNS doesn't answer itself to the servers in the CoreDNS pod's /etc/resolv.conf, which comes from the node. The kubernetes line answers cluster names, and prometheus serves metrics.
+docs: https://kubernetes.io/docs/tasks/administer-cluster/dns-custom-nameservers/

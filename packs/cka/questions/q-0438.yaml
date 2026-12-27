@@ -1,0 +1,13 @@
+id: cka-q-0438
+type: mcq
+domain: networking
+competency: coredns
+prompt: A lookup returned NXDOMAIN, you fixed the Service, and the same lookup still fails for a short while. With the default Corefile, why?
+choices:
+- kube-proxy holds old Service rules until its next full resync
+- CoreDNS restarts after every Service change and is briefly down
+- cache 30 also caches the failed answer, for up to 30 seconds
+- The kubelet rewrites the pod's resolv.conf only once per minute
+answer: 2
+explanation: The cache plugin keeps negative answers (NXDOMAIN) as well as positive ones, up to the 30 seconds set in the Corefile. Wait it out or query the fully qualified name.
+docs: https://kubernetes.io/docs/tasks/administer-cluster/dns-custom-nameservers/

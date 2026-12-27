@@ -1,0 +1,13 @@
+id: cka-q-0520
+type: mcq
+domain: troubleshooting
+competency: container-logs
+prompt: kubectl logs web prints nothing, but the app is clearly working. The app writes its log to /var/log/app.log inside the container. Why is kubectl logs empty?
+choices:
+- Logs only appear after the pod passes its readiness probe check
+- kubectl logs needs --all-containers to read any log file at all
+- The kubelet only keeps logs for containers that have restarted once
+- It shows only stdout and stderr, not files inside the container
+answer: 3
+explanation: Kubernetes collects what containers write to stdout and stderr. Make the app log to stdout, or add a sidecar that tails the file to its own stdout.
+docs: https://kubernetes.io/docs/concepts/cluster-administration/logging/

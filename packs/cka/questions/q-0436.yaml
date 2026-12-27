@@ -1,0 +1,13 @@
+id: cka-q-0436
+type: mcq
+domain: networking
+competency: coredns
+prompt: Service api is in namespace shop. A pod in namespace default tries each name below. Which one fails to resolve?
+choices:
+- api.shop.svc.cluster.local
+- api.shop.svc.cluster
+- api.shop
+- api.shop.svc
+answer: 1
+explanation: 'The search list appends default.svc.cluster.local, svc.cluster.local or cluster.local. api.shop + svc.cluster.local and api.shop.svc + cluster.local both make the full name. api.shop.svc.cluster + cluster.local gives ...cluster.cluster.local, which doesn''t exist: you can only drop whole parts from the right, and cluster.local is one part.'
+docs: https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/

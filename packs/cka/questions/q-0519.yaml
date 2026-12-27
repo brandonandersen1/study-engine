@@ -1,0 +1,13 @@
+id: cka-q-0519
+type: mcq
+domain: troubleshooting
+competency: network-troubleshooting
+prompt: A NodePort Service works when you curl the node IP from inside the cluster, but not from your laptop. Pods and endpoints are fine. What is the likely cause?
+choices:
+- A firewall or security group blocks the node port from outside
+- The Service needs type LoadBalancer before outside clients connect
+- NodePort Services only accept traffic from inside the cluster
+- CoreDNS isn't publishing the Service's name to outside clients
+answer: 0
+explanation: If it works inside but not outside, the path in between is the problem. Open the port (30000 to 32767 range) in the node firewall or cloud security group.
+docs: https://kubernetes.io/docs/concepts/services-networking/service/#type-nodeport

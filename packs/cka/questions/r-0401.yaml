@@ -1,0 +1,10 @@
+id: cka-r-0401
+type: recite
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: On the control plane node, list every TCP socket with its owning process, numeric ports only, and filter for etcd.
+accept:
+- (sudo )?ss -(?=[tanp]*t)(?=[tanp]*a)(?=[tanp]*n)(?=[tanp]*p)[tanp]{4} ?\| ?grep etcd$
+- (sudo )?netstat -(?=[tanpl]*a)(?=[tanpl]*n)(?=[tanpl]*p)[tanp]{3,4} ?\| ?grep etcd$
+explanation: 'Accepted answer: ss -tanp | grep etcd (netstat -anp | grep etcd also works). -t TCP, -a all states, -n numeric, -p show the process.'
+docs: https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd/

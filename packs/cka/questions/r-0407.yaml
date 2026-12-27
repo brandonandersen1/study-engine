@@ -1,0 +1,9 @@
+id: cka-r-0407
+type: recite
+domain: networking
+competency: cni
+prompt: Show the CIDR of Calico's IP pools, filtering the YAML for the cidr field.
+accept:
+- ^(kubectl|k) get (ippools?)(\.crd\.projectcalico\.org)?(?=.*\s-o ?yaml(\s|\||$)).* ?\| ?grep( -i)? cidr$
+explanation: 'Accepted answer: kubectl get ippools.crd.projectcalico.org -o yaml | grep cidr'
+docs: https://docs.tigera.io/calico/latest/reference/resources/ippool

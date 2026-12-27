@@ -1,0 +1,13 @@
+id: cka-q-0512
+type: mcq
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: 'After a reboot, the kubelet on node01 won''t start. journalctl -u kubelet shows: failed to run Kubelet: running with swap on is not supported. What do you do?'
+choices:
+- Add more swap so the kubelet has room to start all the pods on the node
+- Raise the kubelet's memory limit in /etc/kubernetes/kubelet.conf
+- Run swapoff -a, remove swap from /etc/fstab, then restart kubelet
+- Delete node01 with kubectl and rejoin it using a fresh kubeadm token
+answer: 2
+explanation: Unless the kubelet is configured to allow swap, it refuses to start while swap is on. swapoff -a fixes it now; commenting out the swap line in /etc/fstab keeps it off after the next reboot.
+docs: https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/

@@ -1,0 +1,9 @@
+id: cka-r-0421
+type: recite
+domain: networking
+competency: coredns
+prompt: From pod hr in namespace default, look up Service mysql in namespace payroll with nslookup, and save the output to /root/CKA/nslookup.out on the node you're working from.
+accept:
+- ^(kubectl|k) exec( -it| -ti| -i)? (pods?/)?hr( -it| -ti| -i)? -- nslookup mysql\.payroll(\.svc(\.cluster\.local)?)? ?> ?/root/CKA/nslookup\.out$
+explanation: 'Accepted answer: kubectl exec hr -- nslookup mysql.payroll > /root/CKA/nslookup.out'
+docs: https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/

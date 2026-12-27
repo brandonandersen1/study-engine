@@ -1,0 +1,13 @@
+id: cka-q-0448
+type: mcq
+domain: networking
+competency: gateway-api
+prompt: Gateway API ships a standard channel and an experimental channel. What does the standard channel give you?
+choices:
+- Only the stable resources, such as Gateway, HTTPRoute and GRPCRoute
+- Every resource, including alpha ones such as TCPRoute and UDPRoute
+- The Ingress API, rewritten to run on top of Gateway API resources
+- A built-in controller, so no separate Gateway implementation is needed
+answer: 0
+explanation: Standard holds the GA and beta resources (GatewayClass, Gateway, HTTPRoute, GRPCRoute, ReferenceGrant). Experimental adds alpha resources and fields such as TCPRoute, TLSRoute and UDPRoute. Neither includes a controller.
+docs: https://gateway-api.sigs.k8s.io/concepts/versioning/

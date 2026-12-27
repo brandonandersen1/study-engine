@@ -1,0 +1,6 @@
+id: cka-f-0501
+domain: troubleshooting
+competency: pod-troubleshooting
+front: A pod is Pending. What do the common scheduler event messages mean?
+back: 'Insufficient cpu or memory: requests don''t fit; lower them or add capacity. untolerated taint: add a toleration or use another node. didn''t match node affinity/selector: label a node or fix the rule. unbound PersistentVolumeClaims: fix the PVC. were unschedulable: nodes are cordoned.'
+docs: https://kubernetes.io/docs/concepts/scheduling-eviction/kube-scheduler/

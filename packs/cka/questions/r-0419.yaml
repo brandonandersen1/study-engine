@@ -1,0 +1,9 @@
+id: cka-r-0419
+type: recite
+domain: arch
+competency: kubectl
+prompt: Print only the InternalIP address of every node, using jsonpath.
+accept:
+- ^(kubectl|k) get (nodes?|no)(?=.*\s(?:-o[= ]?\"?'?jsonpath=.*InternalIP.*)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl get nodes -o jsonpath=''{.items[*].status.addresses[?(@.type=="InternalIP")].address}'''
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

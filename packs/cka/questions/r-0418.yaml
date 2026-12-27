@@ -1,0 +1,9 @@
+id: cka-r-0418
+type: recite
+domain: arch
+competency: kubectl
+prompt: List pods in every namespace that are not in the Running phase.
+accept:
+- ^(kubectl|k) get (pods?|po)(?=.*\s(?:-A|--all-namespaces)(?:\s|$))(?=.*\s(?:--field-selector[= ]\"?status\.phase!=Running\"?)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl get pods -A --field-selector=status.phase!=Running'
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

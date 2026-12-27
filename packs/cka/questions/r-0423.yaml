@@ -1,0 +1,9 @@
+id: cka-r-0423
+type: recite
+domain: networking
+competency: ingress
+prompt: List the Ingress resources in every namespace.
+accept:
+- ^(kubectl|k) get (ingress(es)?|ing)(?=\s)(?=.*\s(?:-A|--all-namespaces)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl get ingress -A'
+docs: https://kubernetes.io/docs/concepts/services-networking/ingress/

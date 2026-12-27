@@ -1,0 +1,6 @@
+id: cka-f-0407
+domain: networking
+competency: services
+front: How do you check which mode kube-proxy runs in, and what are the modes?
+back: 'kubectl get cm kube-proxy -n kube-system -o yaml | grep mode, or the pod logs (Using iptables Proxier). Modes: iptables (Linux default, used when mode is empty), ipvs, nftables.'
+docs: https://kubernetes.io/docs/reference/networking/virtual-ips/

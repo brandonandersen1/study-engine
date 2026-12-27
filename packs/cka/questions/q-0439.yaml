@@ -1,0 +1,13 @@
+id: cka-q-0439
+type: mcq
+domain: networking
+competency: ingress
+prompt: You create an Ingress with correct host and path rules, but no requests ever reach your Service. kubectl get pods -A shows no ingress controller anywhere. Why?
+choices:
+- Ingress rules take effect only after you restart the kube-proxy DaemonSet pods
+- CoreDNS must add a record for the Ingress host before any routing can start
+- The API server applies Ingress rules only for Services of type LoadBalancer
+- An Ingress only holds rules; no controller is running to apply them
+answer: 3
+explanation: Kubernetes ships the Ingress API but no controller. A controller (Traefik, HAProxy, NGINX and others) runs as pods, watches Ingress objects, accepts the HTTP traffic and forwards it to the matching Services.
+docs: https://kubernetes.io/docs/concepts/services-networking/ingress-controllers/

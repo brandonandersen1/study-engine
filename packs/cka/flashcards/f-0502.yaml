@@ -1,0 +1,6 @@
+id: cka-f-0502
+domain: troubleshooting
+competency: pod-troubleshooting
+front: A pod is stuck in ContainerCreating. What are the usual causes?
+back: A missing ConfigMap or Secret used as a volume, a PVC that can't attach or mount, the CNI plugin failing to set up the pod network, or a slow image pull. kubectl describe pod shows the exact event.
+docs: https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/

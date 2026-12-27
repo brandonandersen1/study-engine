@@ -1,0 +1,13 @@
+id: cka-q-0430
+type: mcq
+domain: networking
+competency: coredns
+prompt: 'A Corefile contains the line: kubernetes cluster.local in-addr.arpa ip6.arpa. What is the cluster''s DNS domain?'
+choices:
+- kubernetes
+- the root zone .
+- cluster.local
+- in-addr.arpa
+answer: 2
+explanation: 'The first word is the plugin name (kubernetes). The zones after it are what it answers for: cluster.local is the cluster domain, and in-addr.arpa and ip6.arpa are reverse lookup zones for IPv4 and IPv6. The . at the top (.:53) is the server block catching every name.'
+docs: https://kubernetes.io/docs/tasks/administer-cluster/dns-custom-nameservers/

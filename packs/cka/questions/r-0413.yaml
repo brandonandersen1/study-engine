@@ -1,0 +1,9 @@
+id: cka-r-0413
+type: recite
+domain: networking
+competency: services
+prompt: List the Services in the current namespace with their selectors shown.
+accept:
+- ^(kubectl|k) get (services?|svc)(?=.*\s(?:-o[= ]?wide|--output[= ]wide)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl get svc -o wide (the SELECTOR column shows each Service''s selector)'
+docs: https://kubernetes.io/docs/concepts/services-networking/service/

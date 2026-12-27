@@ -1,0 +1,13 @@
+id: cka-q-0426
+type: mcq
+domain: networking
+competency: coredns
+prompt: The coredns Deployment starts CoreDNS with the args -conf /etc/coredns/Corefile. How does that file get into the pod?
+choices:
+- It's copied from /etc/resolv.conf on the node when the pod starts
+- It's mounted from the coredns ConfigMap in kube-system as a volume
+- It's baked into the CoreDNS image and copied there on every start
+- The kubelet writes it from the clusterDNS field of its own config
+answer: 1
+explanation: The Deployment mounts the coredns ConfigMap at /etc/coredns, and its Corefile key becomes /etc/coredns/Corefile. So to change CoreDNS, edit the ConfigMap, not a file in the pod.
+docs: https://kubernetes.io/docs/tasks/administer-cluster/dns-custom-nameservers/

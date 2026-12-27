@@ -1,0 +1,10 @@
+id: cka-r-0405
+type: recite
+domain: networking
+competency: cni
+prompt: Delete the Flannel DaemonSet kube-flannel-ds in namespace kube-flannel.
+accept:
+- ^(kubectl|k) delete (daemonsets?|ds)(?=.*\s(?:(daemonsets?/|ds/)?kube-flannel-ds)(?:\s|$))(?=.*\s(?:(-n|--namespace)[= ]kube-flannel)(?:\s|$)).*$
+- ^(kubectl|k) delete (daemonsets?|ds)/kube-flannel-ds(?=.*\s(?:(-n|--namespace)[= ]kube-flannel)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl delete daemonset kube-flannel-ds -n kube-flannel'
+docs: https://github.com/flannel-io/flannel

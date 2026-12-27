@@ -1,0 +1,13 @@
+id: cka-q-0509
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: 'A pod is stuck in ContainerCreating. Events show: MountVolume.SetUp failed for volume "config": configmap "app-settings" not found. What fixes it?'
+choices:
+- Restart the kubelet so it reloads its list of ConfigMaps
+- Create the ConfigMap in kube-system so every pod can mount it
+- Add a toleration so the pod moves to a node that has it
+- Create the app-settings ConfigMap in the pod's namespace
+answer: 3
+explanation: 'A ConfigMap volume must exist in the same namespace before the kubelet can mount it. Once it''s created, the kubelet retries and the pod starts. Mark the volume optional: true if it really is optional.'
+docs: https://kubernetes.io/docs/concepts/configuration/configmap/

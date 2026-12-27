@@ -1,0 +1,13 @@
+id: cka-q-0443
+type: mcq
+domain: networking
+competency: gateway-api
+prompt: How does an HTTPRoute attach to a Gateway?
+choices:
+- The GatewayClass links them when both are created in the same namespace
+- The Gateway lists every HTTPRoute it serves under spec.routes in its own spec
+- They match when the HTTPRoute and the Gateway carry the same app label
+- Its spec.parentRefs names the Gateway, and a sectionName can pick a listener
+answer: 3
+explanation: Routes point up to their Gateway with parentRefs. The Gateway's listener decides whether to accept them through allowedRoutes. kubectl describe httproute shows Accepted and ResolvedRefs conditions per parent.
+docs: https://gateway-api.sigs.k8s.io/api-types/httproute/

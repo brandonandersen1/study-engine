@@ -1,0 +1,6 @@
+id: cka-f-0402
+domain: troubleshooting
+competency: component-troubleshooting
+front: Which ports does etcd use on a kubeadm control plane, and who connects to each?
+back: '2379: client port, used by the kube-apiserver and etcdctl. 2380: peer port, used only by other etcd members, so it is idle with one control plane. 2381: metrics and health on 127.0.0.1, used by the etcd pod''s probes.'
+docs: https://kubernetes.io/docs/reference/networking/ports-and-protocols/

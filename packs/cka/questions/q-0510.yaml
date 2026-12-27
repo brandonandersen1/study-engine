@@ -1,0 +1,13 @@
+id: cka-q-0510
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: 'Pods on one node are stuck in ContainerCreating. Events show: failed to setup network for sandbox: plugin type="calico" failed: connection is unauthorized. Pods on other nodes are fine. Where do you look?'
+choices:
+- The kube-proxy ConfigMap, since it sets up networking for the sandbox
+- The pods' resource limits, since the sandbox ran out of memory
+- The CoreDNS pods, since the new pods can't resolve the sandbox name
+- The CNI agent pod on that node (for example calico-node) and its logs
+answer: 3
+explanation: 'The sandbox (pod network) is set up by the CNI plugin on that node. Check its DaemonSet pod there: kubectl get pods -A -o wide | grep <node>, then its logs.'
+docs: https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/

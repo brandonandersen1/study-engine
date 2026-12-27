@@ -1,0 +1,9 @@
+id: cka-r-0425
+type: recite
+domain: networking
+competency: gateway-api
+prompt: List the HTTPRoutes in every namespace.
+accept:
+- ^(kubectl|k) get httproutes?(?=\s)(?=.*\s(?:-A|--all-namespaces)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl get httproutes -A'
+docs: https://kubernetes.io/docs/concepts/services-networking/gateway/

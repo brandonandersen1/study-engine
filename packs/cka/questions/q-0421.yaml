@@ -1,0 +1,13 @@
+id: cka-q-0421
+type: mcq
+domain: networking
+competency: network-policies
+prompt: The cluster switches from Flannel to Calico. The deny-backend NetworkPolicy wasn't touched. What happens to curl from frontend to backend now?
+choices:
+- It's blocked only after you restart the backend pods
+- It's blocked, because Calico enforces the existing policy
+- It still works until you delete and recreate the policy for Calico
+- It still works, because Calico only enforces its own CRDs
+answer: 1
+explanation: NetworkPolicy objects are standard Kubernetes resources. Once a plugin that enforces them is running, existing policies take effect without being recreated.
+docs: https://kubernetes.io/docs/concepts/services-networking/network-policies/

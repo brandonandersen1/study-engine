@@ -1,0 +1,13 @@
+id: cka-q-0449
+type: mcq
+domain: networking
+competency: services
+prompt: kubectl patch svc web --type=json -p '[{"op":"replace","path":"/spec/ports/0/nodePort","value":30080}]'. What does this change?
+choices:
+- The nodePort of the first port in the Service's list
+- The targetPort of the Service's first port, set to 30080
+- Every port in the Service, which all become 30080
+- The nodePort of the port named 0 in the Service's spec
+answer: 0
+explanation: A JSON patch addresses list items by position, starting at 0, so /spec/ports/0 is the first port and /spec/ports/1 the second. kubectl edit svc web is the interactive way to make the same change.
+docs: https://kubernetes.io/docs/tasks/manage-kubernetes-objects/update-api-object-kubectl-patch/

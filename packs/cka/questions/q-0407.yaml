@@ -1,0 +1,13 @@
+id: cka-q-0407
+type: mcq
+domain: arch
+competency: extension-interfaces
+prompt: crictl ps on a containerd node fails because it can't find a runtime. How do you point crictl at the right socket?
+choices:
+- Export KUBECONFIG=/etc/kubernetes/admin.conf before running crictl
+- Set runtime-endpoint in /etc/crictl.yaml, or pass --runtime-endpoint
+- Set containerRuntimeEndpoint in /var/lib/kubelet/config.yaml again
+- Restart the kubelet so crictl picks up the socket path it uses
+answer: 1
+explanation: 'crictl has its own config in /etc/crictl.yaml. Set runtime-endpoint: unix:///run/containerd/containerd.sock, or pass it with --runtime-endpoint. It doesn''t read the kubelet config or a kubeconfig.'
+docs: https://kubernetes.io/docs/tasks/debug/debug-cluster/crictl/

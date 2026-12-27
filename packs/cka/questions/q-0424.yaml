@@ -1,0 +1,13 @@
+id: cka-q-0424
+type: mcq
+domain: networking
+competency: services
+prompt: 'The kube-proxy ConfigMap on a Linux cluster shows mode: "" (empty). Which proxy mode is kube-proxy using?'
+choices:
+- iptables, the default on Linux
+- None; Services are disabled until it's set
+- nftables, the default since it went GA
+- ipvs, picked when the kernel modules exist
+answer: 0
+explanation: An empty mode means the platform default, which is iptables on Linux. The kube-proxy logs confirm it with a line like Using iptables Proxier. Other modes are ipvs and nftables, set explicitly in the ConfigMap.
+docs: https://kubernetes.io/docs/reference/networking/virtual-ips/

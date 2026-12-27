@@ -1,0 +1,13 @@
+id: cka-q-0406
+type: mcq
+domain: arch
+competency: extension-interfaces
+prompt: A node's kubelet uses the endpoint unix:///var/run/cri-dockerd.sock. What does that tell you?
+choices:
+- The kubelet uses dockershim, which kubeadm still installs
+- The node runs CRI-O configured to accept Docker images
+- The node runs containerd with its built-in Docker CRI plugin
+- The node runs Docker Engine through the cri-dockerd adapter
+answer: 3
+explanation: dockershim was removed from the kubelet in v1.24. To keep using Docker Engine, a node needs cri-dockerd, which exposes a CRI socket. containerd uses /run/containerd/containerd.sock and CRI-O uses /var/run/crio/crio.sock.
+docs: https://kubernetes.io/docs/setup/production-environment/container-runtimes/

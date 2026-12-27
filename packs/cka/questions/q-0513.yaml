@@ -1,0 +1,13 @@
+id: cka-q-0513
+type: mcq
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: 'node02 went NotReady overnight. journalctl -u kubelet shows: x509: certificate has expired or is not yet valid. What do you check first?'
+choices:
+- The CoreDNS ConfigMap, since DNS lookups for the API server are failing
+- The CNI config, since the network plugin's certificate controls readiness
+- The disk space on node02, since a full disk makes certificates expire
+- The dates on the kubelet's client certificate in /var/lib/kubelet/pki
+answer: 3
+explanation: 'Check with openssl x509 -noout -enddate. Also check the node''s clock: a wrong time makes valid certificates look expired. The kubelet normally rotates its client certificate itself, so find out why rotation failed.'
+docs: https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-certs/

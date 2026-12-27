@@ -1,0 +1,13 @@
+id: cka-q-0444
+type: mcq
+domain: networking
+competency: gateway-api
+prompt: A Gateway listener should accept routes only from namespaces labeled shared-gateway=true. What do you set on the listener?
+choices:
+- 'allowedRoutes.namespaces.from: All, then label the allowed namespaces'
+- A ReferenceGrant in each namespace that is allowed to attach routes
+- A NetworkPolicy that only admits traffic from the labeled namespaces
+- 'allowedRoutes.namespaces.from: Selector, matching that label'
+answer: 3
+explanation: 'allowedRoutes.namespaces.from takes Same (the default: only the Gateway''s own namespace), All, or Selector with a label selector. ReferenceGrant is for routes pointing at backends in other namespaces, not for attaching to a Gateway.'
+docs: https://gateway-api.sigs.k8s.io/api-types/gateway/

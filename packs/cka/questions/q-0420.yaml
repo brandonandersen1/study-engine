@@ -1,0 +1,13 @@
+id: cka-q-0420
+type: mcq
+domain: networking
+competency: cni
+prompt: Calico's install steps use kubectl create, not kubectl apply, for its large CRD manifest. Why?
+choices:
+- create installs the operator as well, while apply installs only the CRDs
+- apply keeps the whole object in an annotation, too big for these CRDs
+- create runs faster because it skips the API server's schema validation
+- apply only works for namespaced objects, and CRDs are cluster scoped
+answer: 1
+explanation: Client-side kubectl apply stores the full object in the kubectl.kubernetes.io/last-applied-configuration annotation, and annotations have a size limit that huge CRDs exceed. create (or replace, or apply --server-side) avoids it.
+docs: https://kubernetes.io/docs/tasks/manage-kubernetes-objects/declarative-config/

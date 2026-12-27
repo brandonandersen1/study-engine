@@ -1,0 +1,13 @@
+id: cka-q-0447
+type: mcq
+domain: networking
+competency: gateway-api
+prompt: You're installing a Gateway API controller such as NGINX Gateway Fabric. Why do the Gateway API CRDs go in first?
+choices:
+- The API server only accepts Deployments after the CRDs are present
+- The CRDs create the controller's Deployment and its Service for you
+- The CRDs set the NodePorts that the controller later listens on
+- The controller watches those resource types and fails without them
+answer: 3
+explanation: Gateway API isn't built into Kubernetes. The CRDs add GatewayClass, Gateway, HTTPRoute and the rest to the API. Install them first, then the controller's own CRDs, then the controller itself.
+docs: https://gateway-api.sigs.k8s.io/guides/#installing-gateway-api

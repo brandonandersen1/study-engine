@@ -1,0 +1,9 @@
+id: cka-r-0414
+type: recite
+domain: arch
+competency: kubectl
+prompt: List the common workload objects (pods, Services, Deployments, ReplicaSets and more) in every namespace with one command.
+accept:
+- ^(kubectl|k) get all(?=.*\s(?:-A|--all-namespaces)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl get all -A'
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

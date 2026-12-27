@@ -1,0 +1,13 @@
+id: cka-q-0442
+type: mcq
+domain: networking
+competency: gateway-api
+prompt: What do you define in a Gateway's listeners?
+choices:
+- The controller that runs it and the namespaces it can serve
+- The path and header matches that pick a backend for a request
+- The backend Services and weights that requests are sent to
+- Port, protocol, hostname and TLS for incoming traffic
+answer: 3
+explanation: 'Listeners are the entry points: for example port 443, HTTPS, host shop.example.com, with a TLS certificate Secret. Matches and backends go in HTTPRoutes, and the controller is set by the GatewayClass.'
+docs: https://gateway-api.sigs.k8s.io/api-types/gateway/

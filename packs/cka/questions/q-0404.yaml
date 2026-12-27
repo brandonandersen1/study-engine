@@ -1,0 +1,17 @@
+id: cka-q-0404
+type: multi
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: A kubeadm cluster has a single control plane node. Which statements about etcd's ports there are true?
+choices:
+- 2380 is listening but has no connections, since there are no peers
+- 2379 has many established connections from the kube-apiserver
+- 2381 serves metrics and health checks on localhost only
+- 2380 carries the kube-scheduler's reads of pod and node state
+- 2381 is how the worker nodes' kubelets report status to etcd
+answer:
+- 0
+- 1
+- 2
+explanation: Only the API server talks to etcd, on 2379. 2380 is for etcd peers, so it stays idle with one member. 2381 is a localhost metrics and health port. The scheduler and kubelets go through the API server, never to etcd directly.
+docs: https://kubernetes.io/docs/reference/networking/ports-and-protocols/

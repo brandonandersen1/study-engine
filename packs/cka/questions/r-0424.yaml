@@ -1,0 +1,9 @@
+id: cka-r-0424
+type: recite
+domain: networking
+competency: gateway-api
+prompt: List the Gateways in every namespace.
+accept:
+- ^(kubectl|k) get (gateways?|gtw)(?=\s)(?=.*\s(?:-A|--all-namespaces)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl get gateways -A'
+docs: https://kubernetes.io/docs/concepts/services-networking/gateway/

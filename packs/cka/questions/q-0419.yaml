@@ -1,0 +1,13 @@
+id: cka-q-0419
+type: mcq
+domain: networking
+competency: cni
+prompt: You install Calico with the Tigera operator. Which setting must match the pod CIDR the cluster was built with?
+choices:
+- The --service-cluster-ip-range flag on kube-apiserver
+- The serviceSubnet field in the kube-system kubeadm-config ConfigMap
+- The clusterDNS address in /var/lib/kubelet/config.yaml
+- The ipPools cidr in the operator's Installation resource
+answer: 3
+explanation: The Installation custom resource tells the operator which IP pool to hand out to pods. It has to match the cluster's pod range (kubeadm --pod-network-cidr, the controller manager's --cluster-cidr), or pod traffic breaks. The other three are Service or DNS settings.
+docs: https://docs.tigera.io/calico/latest/getting-started/kubernetes/self-managed-onprem/onpremises

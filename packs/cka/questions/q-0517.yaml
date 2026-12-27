@@ -1,0 +1,13 @@
+id: cka-q-0517
+type: mcq
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: 'On a worker node, kubectl get nodes returns: The connection to the server localhost:8080 was refused. The API server is healthy. Why?'
+choices:
+- The kubelet on the worker blocks kubectl until the node is Ready
+- kube-proxy on the worker hasn't created the rule for the API server
+- kubectl there has no kubeconfig, so it falls back to localhost:8080
+- The API server only listens on 8080 for requests from the worker nodes
+answer: 2
+explanation: localhost:8080 is kubectl's default when it finds no config. Use a kubeconfig with --kubeconfig, KUBECONFIG, or ~/.kube/config. A refusal on <ip>:6443 would point to the API server itself.
+docs: https://kubernetes.io/docs/concepts/configuration/organize-cluster-access-kubeconfig/

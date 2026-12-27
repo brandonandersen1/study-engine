@@ -1,0 +1,9 @@
+id: cka-r-0502
+type: recite
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: List events in namespace prod in the order they happened.
+accept:
+- ^(kubectl|k) get (events|ev)(?=.*\s(?:(-n|--namespace)[= ]?prod)(?:\s|$))(?=.*\s(?:--sort-by[= ]'?\"?\.?(metadata\.creationTimestamp|lastTimestamp)'?\"?)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl get events -n prod --sort-by=.metadata.creationTimestamp'
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

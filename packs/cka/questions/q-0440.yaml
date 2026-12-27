@@ -1,0 +1,13 @@
+id: cka-q-0440
+type: mcq
+domain: networking
+competency: ingress
+prompt: 'An Ingress sets ingressClassName: nginx. How does Kubernetes decide which controller handles it?'
+choices:
+- The controller whose pod name contains nginx picks it up automatically
+- kube-proxy routes it to whichever controller registered the nginx port
+- The nginx IngressClass names a controller in its spec.controller
+- The Ingress's namespace must match the controller's namespace
+answer: 2
+explanation: Each IngressClass names a controller, such as k8s.io/ingress-nginx. A controller handles Ingresses whose class points at its controller value. Any implementation can claim that value, which is how Traefik serves the nginx class in your lab.
+docs: https://kubernetes.io/docs/concepts/services-networking/ingress/#ingress-class
