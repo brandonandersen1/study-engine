@@ -1,0 +1,13 @@
+id: cka-q-0454
+type: mcq
+domain: arch
+competency: helm
+prompt: You need to see the exact Kubernetes YAML that Helm applied for release web. Which command?
+choices:
+- helm get manifest web
+- helm template web
+- helm show chart web
+- helm status web --yaml
+answer: 0
+explanation: helm get manifest prints the rendered manifests stored with the release. helm template renders a chart locally without installing, so it may differ from what's running, and helm show reads a chart, not a release.
+docs: https://helm.sh/docs/helm/helm_get_manifest/

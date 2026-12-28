@@ -1,0 +1,13 @@
+id: cka-q-0457
+type: mcq
+domain: arch
+competency: kustomize
+prompt: 'A kustomization lists resources: - db/ and kubectl apply -k fails, saying it can''t find a kustomization file in db. What are the fixes?'
+choices:
+- 'Rename the folder entry to bases: db/, which accepts plain folders'
+- Add a trailing /* so the folder entry includes every file inside db
+- Run kubectl apply -f db first so kustomize can find the objects there
+- List each file in db, or add a kustomization.yaml inside db
+answer: 3
+explanation: A folder in resources is treated as another kustomization, so it needs its own kustomization.yaml. Otherwise list each YAML file. Globs aren't supported, and bases is deprecated in favor of resources.
+docs: https://kubernetes.io/docs/tasks/manage-kubernetes-objects/kustomization/

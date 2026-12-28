@@ -1,0 +1,13 @@
+id: cka-q-0461
+type: mcq
+domain: troubleshooting
+competency: network-troubleshooting
+prompt: mysql-service has an endpoint 10.244.1.9:8080, but the web app gets connection refused. The MySQL pod listens on 3306. What do you fix?
+choices:
+- The web pod's DB_Host, which needs :8080 added to the Service name
+- The Service's selector, which is matching the wrong pod on port 8080
+- The pod's containerPort, which must be 8080 to match the Service port
+- The targetPort, which must be 3306, the port MySQL listens on
+answer: 3
+explanation: The endpoint shows the pod IP plus the targetPort. Traffic is sent to 8080, where nothing listens. port is what clients call; targetPort must be what the container listens on.
+docs: https://kubernetes.io/docs/concepts/services-networking/service/

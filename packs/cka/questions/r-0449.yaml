@@ -1,0 +1,10 @@
+id: cka-r-0449
+type: recite
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: kubectl is refused because the API server is down. On the control plane node, find the kube-apiserver container, including exited ones.
+accept:
+- ^(sudo )?crictl ps (-a|--all) ?\| ?grep( -i)? kube-apiserver$
+- ^(sudo )?crictl ps (-a|--all) --name[= ]kube-apiserver$
+explanation: 'Accepted answer: crictl ps -a | grep kube-apiserver'
+docs: https://kubernetes.io/docs/tasks/debug/debug-cluster/

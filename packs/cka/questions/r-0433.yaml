@@ -1,0 +1,9 @@
+id: cka-r-0433
+type: recite
+domain: arch
+competency: helm
+prompt: Confirm the helm client is installed and print its version.
+accept:
+- ^helm (version|version --short|help)$
+explanation: 'Accepted answer: helm version'
+docs: https://helm.sh/docs/intro/install/

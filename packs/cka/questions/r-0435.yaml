@@ -1,0 +1,9 @@
+id: cka-r-0435
+type: recite
+domain: arch
+competency: helm
+prompt: Show every value Helm used for release web, including the chart's defaults, not just the ones you set.
+accept:
+- ^helm get values web(?=.*\s(?:-a|--all(=true)?)(?:\s|$)).*$
+explanation: 'Accepted answer: helm get values web --all'
+docs: https://helm.sh/docs/helm/helm_get_values/

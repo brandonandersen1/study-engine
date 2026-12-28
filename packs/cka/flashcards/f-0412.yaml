@@ -1,0 +1,6 @@
+id: cka-f-0412
+domain: troubleshooting
+competency: component-troubleshooting
+front: How do you fix a broken control plane static pod?
+back: '1. kubectl get pods -n kube-system (or crictl ps -a if the API is down). 2. Read its logs: kubectl logs or crictl logs. 3. Back up the manifest outside /etc/kubernetes/manifests, then fix it there: flags, file paths, hostPath volumes. 4. Save and wait up to a minute; the kubelet recreates it. Don''t kubectl apply it.'
+docs: https://kubernetes.io/docs/tasks/configure-pod-container/static-pod/

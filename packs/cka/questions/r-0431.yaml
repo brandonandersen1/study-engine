@@ -1,0 +1,9 @@
+id: cka-r-0431
+type: recite
+domain: arch
+competency: kubeadm
+prompt: List every kubeadm version the configured apt repositories offer.
+accept:
+- ^(sudo )?apt-cache madison kubeadm$
+explanation: 'Accepted answer: sudo apt-cache madison kubeadm'
+docs: https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-upgrade/

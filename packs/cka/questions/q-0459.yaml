@@ -1,0 +1,13 @@
+id: cka-q-0459
+type: mcq
+domain: troubleshooting
+competency: network-troubleshooting
+prompt: The web pod is in namespace web, and Service mysql-service is in namespace db. DB_Host is set to mysql-service and lookups fail. What should DB_Host be?
+choices:
+- mysql-service.web
+- mysql-service.svc
+- db.mysql-service
+- mysql-service.db
+answer: 3
+explanation: 'A bare Service name only resolves in the pod''s own namespace. Across namespaces add the namespace: mysql-service.db, or the full mysql-service.db.svc.cluster.local.'
+docs: https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/

@@ -1,0 +1,9 @@
+id: cka-r-0429
+type: recite
+domain: arch
+competency: cluster-infra-prep
+prompt: Check the current value of IPv4 packet forwarding on this node.
+accept:
+- ^(sudo )?sysctl( -n)? net\.ipv4\.ip_forward$
+explanation: 'Accepted answer: sysctl net.ipv4.ip_forward (it should print net.ipv4.ip_forward = 1)'
+docs: https://kubernetes.io/docs/setup/production-environment/container-runtimes/#prerequisite-ipv4-forwarding-optional

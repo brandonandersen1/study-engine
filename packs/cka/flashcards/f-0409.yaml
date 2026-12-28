@@ -1,0 +1,6 @@
+id: cka-f-0409
+domain: arch
+competency: helm
+front: What are the quickest ways to install Helm on a Linux node?
+back: 'Install script: curl -fsSL -o get_helm.sh https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-4, then chmod 700 get_helm.sh and ./get_helm.sh. Or download the release tarball, tar -zxvf it and mv linux-amd64/helm /usr/local/bin/helm. Check with helm version. The Helm docs are allowed in the exam.'
+docs: https://helm.sh/docs/intro/install/

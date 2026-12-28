@@ -1,0 +1,9 @@
+id: cka-r-0454
+type: recite
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: Without opening an editor, replace /etc/kubernetes/pki/WRONG-CA-FILE.crt with /etc/kubernetes/pki/ca.crt in /var/lib/kubelet/config.yaml.
+accept:
+- ^(sudo )?sed -i(\.bak)? ['\"]?s.*WRONG-CA-FILE\.crt.*ca\.crt.*['\"]? /var/lib/kubelet/config\.yaml$
+explanation: 'Accepted answer: sed -i ''s#/etc/kubernetes/pki/WRONG-CA-FILE.crt#/etc/kubernetes/pki/ca.crt#'' /var/lib/kubelet/config.yaml'
+docs: https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/

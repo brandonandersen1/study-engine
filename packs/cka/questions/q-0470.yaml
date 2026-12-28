@@ -1,0 +1,17 @@
+id: cka-q-0470
+type: multi
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: A Deployment shows READY 0/3 and its pods are Pending with no node assigned. Which steps are good next moves?
+choices:
+- Fix the error in /etc/kubernetes/manifests/kube-scheduler.yaml
+- kubectl apply -f the scheduler manifest to load the fix right away
+- kubectl delete deployment and recreate it with more replicas
+- kubectl get pods -n kube-system to look for a failing kube-scheduler
+- kubectl logs or crictl logs on the scheduler to read its error
+answer:
+- 0
+- 3
+- 4
+explanation: Pending with no node means nothing is scheduling. Find the broken control plane pod, read its logs, fix its static pod manifest, then wait for the kubelet to recreate it. You don't kubectl apply static pod manifests; the kubelet watches the folder.
+docs: https://kubernetes.io/docs/tasks/debug/debug-cluster/

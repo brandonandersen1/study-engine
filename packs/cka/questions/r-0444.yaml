@@ -1,0 +1,9 @@
+id: cka-r-0444
+type: recite
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: Watch the pods in kube-system so you see the control plane pod come back after your fix.
+accept:
+- ^(kubectl|k) get (pods?|po)(?=.*\s(?:(-n|--namespace)[= ]?kube-system)(?:\s|$))(?=.*\s(?:-w|--watch(=true)?)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl get pods -n kube-system -w'
+docs: https://kubernetes.io/docs/tasks/configure-pod-container/static-pod/

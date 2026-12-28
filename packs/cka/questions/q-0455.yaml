@@ -1,0 +1,13 @@
+id: cka-q-0455
+type: mcq
+domain: arch
+competency: helm
+prompt: What is the difference between helm search hub and helm search repo?
+choices:
+- They're the same command; hub is the older name kept for compatibility
+- hub searches repos you've added; repo searches the Artifact Hub site
+- hub lists releases installed in the cluster; repo lists chart versions
+- hub searches Artifact Hub online; repo searches only repos you've added
+answer: 3
+explanation: helm search hub queries Artifact Hub, which indexes charts from many publishers. helm search repo only looks in repositories you added with helm repo add (run helm repo update first). Installed releases are helm list.
+docs: https://helm.sh/docs/helm/helm_search/

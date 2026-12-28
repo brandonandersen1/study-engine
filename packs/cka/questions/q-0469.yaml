@@ -1,0 +1,19 @@
+id: cka-q-0469
+type: multi
+domain: troubleshooting
+competency: network-troubleshooting
+prompt: A two tier app is broken. Which checks belong in your troubleshooting pass?
+choices:
+- 'The web pod''s env: DB_Host, DB_User and DB_Password'
+- The DB Service's name, selector, targetPort and endpoints
+- The etcd member list, to confirm the database pod is registered
+- The kube-scheduler's leader election Lease in kube-system
+- The MySQL pod's own password env and its listening port
+- The web Service's nodePort, port, targetPort and selector
+answer:
+- 0
+- 1
+- 4
+- 5
+explanation: 'Walk the path a request takes: user to web Service, web pod and its config, DB Service and endpoints, DB pod and its config, plus any NetworkPolicy. Scheduler leases and etcd membership have nothing to do with app traffic.'
+docs: https://kubernetes.io/docs/tasks/debug/debug-application/

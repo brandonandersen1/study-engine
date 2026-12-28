@@ -1,0 +1,13 @@
+id: cka-q-0472
+type: mcq
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: 'kube-controller-manager is in CrashLoopBackOff. Its logs say: unable to load client CA file "/etc/kubernetes/pki/ca.crt": no such file or directory. The file exists on the node. What do you check in its manifest?'
+choices:
+- The hostPath of the volume mounted at /etc/kubernetes/pki
+- The --cluster-cidr flag and the node's pod CIDR allocation
+- The liveness probe port on the controller manager container
+- The resources.requests on the controller manager container
+answer: 0
+explanation: Static control plane pods see host files only through hostPath volumes. If the volume points at a wrong host folder, the path exists on the node but not inside the container. Compare volumes and volumeMounts with the real folder.
+docs: https://kubernetes.io/docs/tasks/configure-pod-container/static-pod/

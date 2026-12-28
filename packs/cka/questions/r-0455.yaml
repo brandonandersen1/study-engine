@@ -1,0 +1,9 @@
+id: cka-r-0455
+type: recite
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: After restarting the kubelet, check it's active (running), with full lines and no pager.
+accept:
+- ^(sudo )?systemctl status kubelet(\.service)?( --no-pager| -l)*$
+explanation: 'Accepted answer: systemctl status kubelet --no-pager'
+docs: https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/

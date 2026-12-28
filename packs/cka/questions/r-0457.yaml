@@ -1,0 +1,9 @@
+id: cka-r-0457
+type: recite
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: On node01, change port 6553 to 6443 in the kubelet's kubeconfig without opening an editor.
+accept:
+- ^(sudo )?sed -i(\.bak)? ['\"]?s(.)(https://controlplane)?:6553\3(https://controlplane)?:6443\3g?['\"]? /etc/kubernetes/kubelet\.conf$
+explanation: 'Accepted answer: sed -i ''s#:6553#:6443#'' /etc/kubernetes/kubelet.conf'
+docs: https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/kubelet-integration/

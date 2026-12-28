@@ -1,0 +1,13 @@
+id: cka-q-0456
+type: mcq
+domain: arch
+competency: kustomize
+prompt: k8s/kustomization.yaml must include k8s/db/db-depl.yaml. How do you write that entry under resources?
+choices:
+- k8s/db/db-depl.yaml, relative to where you run kubectl apply
+- /root/k8s/db/db-depl.yaml, since resources need absolute paths
+- db/db-depl.yaml, relative to the kustomization file
+- db, since resources only accept folder names, not single files
+answer: 2
+explanation: Paths in a kustomization are relative to the kustomization file itself, so it works no matter where you run kubectl from. Entries can be files, or folders that have their own kustomization.yaml.
+docs: https://kubernetes.io/docs/tasks/manage-kubernetes-objects/kustomization/

@@ -1,0 +1,9 @@
+id: cka-r-0443
+type: recite
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: kubectl edit couldn't save your change to a running pod and left it in /tmp/kubectl-edit-123.yaml. Recreate the pod from that file.
+accept:
+- ^(kubectl|k) replace(?=.*\s(?:--force(=true)?)(?:\s|$))(?=.*\s(?:-f[= ]?/tmp/kubectl-edit-123\.yaml)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl replace --force -f /tmp/kubectl-edit-123.yaml'
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

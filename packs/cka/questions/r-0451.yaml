@@ -1,0 +1,10 @@
+id: cka-r-0451
+type: recite
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: Show which API server address the kubelet on this node connects to.
+accept:
+- ^(sudo )?grep( -i)? \"?server\"? /etc/kubernetes/kubelet\.conf$
+- ^(sudo )?cat /etc/kubernetes/kubelet\.conf ?\| ?grep( -i)? \"?server\"?$
+explanation: 'Accepted answer: grep server /etc/kubernetes/kubelet.conf'
+docs: https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/kubelet-integration/

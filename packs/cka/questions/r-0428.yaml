@@ -1,0 +1,9 @@
+id: cka-r-0428
+type: recite
+domain: arch
+competency: cluster-infra-prep
+prompt: You added net.ipv4.ip_forward=1 to a file in /etc/sysctl.d/. Apply every sysctl config file now, without rebooting.
+accept:
+- ^(sudo )?sysctl --system$
+explanation: 'Accepted answer: sudo sysctl --system'
+docs: https://kubernetes.io/docs/setup/production-environment/container-runtimes/#prerequisite-ipv4-forwarding-optional

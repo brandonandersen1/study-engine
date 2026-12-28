@@ -1,0 +1,13 @@
+id: cka-q-0471
+type: mcq
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: Before editing /etc/kubernetes/manifests/kube-scheduler.yaml you want a backup. Where should the copy go?
+choices:
+- Nowhere; the kubelet keeps old versions of every static pod manifest
+- Outside the manifests folder, such as /root/kube-scheduler.yaml.bak
+- In the same folder as kube-scheduler.yaml.bak, next to the original
+- In /etc/kubernetes/manifests/backup/, a subfolder the kubelet skips
+answer: 1
+explanation: The kubelet tries to run the manifest files it finds in its static pod folder, so a copy there can start a second, conflicting pod. Keep backups somewhere else.
+docs: https://kubernetes.io/docs/tasks/configure-pod-container/static-pod/

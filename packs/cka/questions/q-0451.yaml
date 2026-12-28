@@ -1,0 +1,13 @@
+id: cka-q-0451
+type: mcq
+domain: arch
+competency: cluster-upgrade
+prompt: apt-cache madison kubeadm lists only 1.37.x versions, but you need 1.38.0. What is the reason?
+choices:
+- The pkgs.k8s.io repo line points at v1.37; switch it to v1.38
+- apt-mark hold hides newer versions until you run apt-mark unhold first
+- The apt cache is stale; apt-get clean shows every version in the repo
+- kubeadm 1.38 can only be installed with kubeadm upgrade apply itself
+answer: 0
+explanation: Each Kubernetes minor version has its own repository on pkgs.k8s.io, and the version is in the URL. Edit /etc/apt/sources.list.d/kubernetes.list (and fetch the matching Release.key if needed), then apt-get update.
+docs: https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-upgrade/

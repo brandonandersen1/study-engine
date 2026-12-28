@@ -1,0 +1,9 @@
+id: cka-r-0439
+type: recite
+domain: troubleshooting
+competency: network-troubleshooting
+prompt: Show Service mysql-service's selector, ports, targetPort and endpoints in one view.
+accept:
+- ^(kubectl|k) describe (services?|svc)[ /]mysql-service( (-n|--namespace)[= ]?\S+)?$
+explanation: 'Accepted answer: kubectl describe svc mysql-service'
+docs: https://kubernetes.io/docs/tasks/debug/debug-application/debug-service/

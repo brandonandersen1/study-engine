@@ -1,0 +1,13 @@
+id: cka-q-0473
+type: mcq
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: You fixed a wrong path in /var/lib/kubelet/config.yaml on node01, but the node stays NotReady and journalctl shows the same error. What did you miss?
+choices:
+- Draining node01 so the kubelet reloads its config
+- 'Restarting the kubelet: systemctl restart kubelet'
+- Running kubectl apply -f on the kubelet config file
+- Running kubeadm reset so the node can rejoin fresh
+answer: 1
+explanation: The kubelet reads config.yaml only when it starts. Unlike static pod manifests, there's no watch on this file, so restart the service and then check journalctl again.
+docs: https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/

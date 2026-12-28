@@ -1,0 +1,9 @@
+id: cka-r-0453
+type: recite
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: On node01, show the line (with its line number) where the kubelet config sets its client CA file.
+accept:
+- ^(sudo )?grep( -n| -i)* \"?clientCAFile\"? /var/lib/kubelet/config\.yaml$
+explanation: 'Accepted answer: grep -n clientCAFile /var/lib/kubelet/config.yaml'
+docs: https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/

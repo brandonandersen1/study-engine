@@ -1,0 +1,9 @@
+id: cka-r-0456
+type: recite
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: On the control plane, confirm the address and port the API server is reachable at.
+accept:
+- ^(kubectl|k) cluster-info$
+explanation: 'Accepted answer: kubectl cluster-info'
+docs: https://kubernetes.io/docs/reference/kubectl/generated/kubectl_cluster-info/

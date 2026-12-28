@@ -1,0 +1,10 @@
+id: cka-r-0440
+type: recite
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: Print the environment variables of pod webapp that start with DB_.
+accept:
+- ^(kubectl|k) exec (pods?/)?webapp -- (env|printenv) ?\| ?grep( -i)? \"?\^?DB_?\"?$
+- ^(kubectl|k) describe (pods?/|pods? )?webapp ?\| ?grep( -i)?( -A ?\d+)? \"?DB_?\"?$
+explanation: 'Accepted answer: kubectl exec webapp -- env | grep DB_'
+docs: https://kubernetes.io/docs/tasks/inject-data-application/define-environment-variable-container/

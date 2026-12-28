@@ -1,0 +1,13 @@
+id: cka-q-0465
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: You find a wrong DB_Password in a bare pod (no Deployment). kubectl edit pod lets you open it, but saving the env change fails. Why, and what do you do?
+choices:
+- Pod env can't change while running; save, then kubectl replace --force -f
+- The pod is locked while Running; scale it to zero first, then kubectl edit will save
+- You lack RBAC rights to edit pods; ask for cluster-admin, then run kubectl edit again
+- kubectl edit only works on Deployments; convert the pod to one, then edit the copy
+answer: 0
+explanation: Most of a pod's spec is immutable. kubectl edit saves your change to a file under /tmp; kubectl replace --force -f <that file> deletes and recreates the pod with it. For a Deployment, kubectl set env or edit the Deployment instead.
+docs: https://kubernetes.io/docs/concepts/workloads/pods/#pod-update-and-replacement

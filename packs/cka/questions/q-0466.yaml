@@ -1,0 +1,13 @@
+id: cka-q-0466
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: The web app is a Deployment. How do you change its DB_Host env var with one command?
+choices:
+- kubectl edit pod webapp-7d9c and change DB_Host in place
+- kubectl patch pod webapp-7d9c --env DB_Host=mysql-service
+- kubectl exec webapp-7d9c -- export DB_Host=mysql-service
+- kubectl set env deployment/webapp DB_Host=mysql-service
+answer: 3
+explanation: set env changes the pod template, so the Deployment rolls out new pods with the value. Editing or exec'ing into one pod doesn't stick, and export only affects that shell.
+docs: https://kubernetes.io/docs/tasks/inject-data-application/define-environment-variable-container/

@@ -1,0 +1,9 @@
+id: cka-r-0442
+type: recite
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: Decode the password key of Secret db-secret and print it.
+accept:
+- ^(kubectl|k) get secrets? db-secret(?=.*\s(?:-o[= ]?'?\"?jsonpath='?\"?\{?\.data\.password\}?'?\"?)(?:\s|$)).*\| ?base64 (-d|--decode)$
+explanation: 'Accepted answer: kubectl get secret db-secret -o jsonpath=''{.data.password}'' | base64 -d'
+docs: https://kubernetes.io/docs/concepts/configuration/secret/

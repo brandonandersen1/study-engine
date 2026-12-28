@@ -1,0 +1,9 @@
+id: cka-r-0445
+type: recite
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: kube-controller-manager-controlplane is in CrashLoopBackOff and kubectl works. Read its logs.
+accept:
+- ^(kubectl|k) logs(?=.*\s(?:(-n|--namespace)[= ]?kube-system)(?:\s|$))(?=.*\s(?:(pods?/)?kube-controller-manager-controlplane)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl logs -n kube-system kube-controller-manager-controlplane (add --previous if the current one is empty)'
+docs: https://kubernetes.io/docs/tasks/debug/debug-cluster/

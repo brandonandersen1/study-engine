@@ -1,0 +1,9 @@
+id: cka-r-0446
+type: recite
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: kube-scheduler-controlplane keeps restarting. Read its logs.
+accept:
+- ^(kubectl|k) logs(?=.*\s(?:(-n|--namespace)[= ]?kube-system)(?:\s|$))(?=.*\s(?:(pods?/)?kube-scheduler-controlplane)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl logs -n kube-system kube-scheduler-controlplane'
+docs: https://kubernetes.io/docs/tasks/debug/debug-cluster/

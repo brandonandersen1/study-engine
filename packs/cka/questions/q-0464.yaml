@@ -1,0 +1,13 @@
+id: cka-q-0464
+type: mcq
+domain: troubleshooting
+competency: network-troubleshooting
+prompt: 'The web app shows: Access denied for user ''sql-user''@''10.244.1.4'' (using password: YES). DNS and ports are fine. What do you compare?'
+choices:
+- The Service's targetPort with the containerPort on the MySQL pod's container spec
+- The web pod's labels with the selector on mysql-service in the same namespace
+- DB_User and DB_Password on the web pod vs the MySQL pod's settings
+- The node's /etc/resolv.conf with the coredns ConfigMap in the kube-system namespace
+answer: 2
+explanation: Access denied means the connection worked and login failed. Check the web pod's env (kubectl describe pod, Environment) against the MySQL pod's MYSQL_ROOT_PASSWORD, MYSQL_USER and MYSQL_PASSWORD.
+docs: https://kubernetes.io/docs/tasks/inject-data-application/define-environment-variable-container/

@@ -1,0 +1,6 @@
+id: cka-f-0413
+domain: troubleshooting
+competency: component-troubleshooting
+front: How do you read the logs of a control plane component?
+back: 'Static pods are named <component>-<node name> in kube-system: kubectl logs -n kube-system kube-controller-manager-controlplane (or kube-scheduler-, kube-apiserver-, etcd-). Add --previous after a crash. If kubectl is refused (API server down): crictl ps -a | grep <component>, then crictl logs <id>.'
+docs: https://kubernetes.io/docs/tasks/debug/debug-cluster/

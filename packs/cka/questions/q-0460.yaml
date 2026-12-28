@@ -1,0 +1,13 @@
+id: cka-q-0460
+type: mcq
+domain: troubleshooting
+competency: network-troubleshooting
+prompt: 'kubectl describe svc mysql-service shows Selector: name=mysql and Endpoints: <none>. The MySQL pod is Running with the label name=mysql-db. What is wrong?'
+choices:
+- The pod isn't Ready yet, so kube-proxy hasn't published its endpoint
+- The selector doesn't match the pod's label, so no endpoints exist
+- The Service needs a targetPort before it will create any endpoints
+- Endpoints only appear after the web pod sends its first request
+answer: 1
+explanation: Empty endpoints with a Running pod nearly always means a selector and label mismatch. Fix the Service's selector to name=mysql-db (or relabel the pod), then the endpoint appears.
+docs: https://kubernetes.io/docs/tasks/debug/debug-application/debug-service/

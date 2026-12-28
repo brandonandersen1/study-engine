@@ -1,0 +1,9 @@
+id: cka-r-0452
+type: recite
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: You edited the kubelet's config file. Make the kubelet load it.
+accept:
+- ^(sudo )?systemctl restart kubelet(\.service)?$
+explanation: 'Accepted answer: sudo systemctl restart kubelet'
+docs: https://kubernetes.io/docs/reference/config-api/kubelet-config.v1beta1/

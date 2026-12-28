@@ -1,0 +1,13 @@
+id: cka-q-0462
+type: mcq
+domain: troubleshooting
+competency: network-troubleshooting
+prompt: Users can't reach the web app at http://<node-ip>:30080. kubectl get svc web-service shows 8080:30081/TCP. What is wrong?
+choices:
+- The targetPort is 30081, so pods get the wrong port
+- NodePort Services only accept traffic on port 8080
+- The Service port must also be 30080 to accept users
+- The nodePort is 30081, not the 30080 users expect
+answer: 3
+explanation: 'In PORT(S), 8080:30081 means Service port 8080 and node port 30081. Edit the Service and set nodePort: 30080 (it must be free and inside 30000 to 32767).'
+docs: https://kubernetes.io/docs/concepts/services-networking/service/

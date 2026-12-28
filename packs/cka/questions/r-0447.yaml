@@ -1,0 +1,9 @@
+id: cka-r-0447
+type: recite
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: The etcd static pod on node controlplane is failing and kubectl still works. Read its logs.
+accept:
+- ^(kubectl|k) logs(?=.*\s(?:(-n|--namespace)[= ]?kube-system)(?:\s|$))(?=.*\s(?:(pods?/)?etcd-controlplane)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl logs -n kube-system etcd-controlplane'
+docs: https://kubernetes.io/docs/tasks/debug/debug-cluster/

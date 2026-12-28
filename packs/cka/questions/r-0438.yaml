@@ -1,0 +1,9 @@
+id: cka-r-0438
+type: recite
+domain: arch
+competency: kustomize
+prompt: You're inside the folder that holds kustomization.yaml. Apply it.
+accept:
+- ^(kubectl|k) apply (-k|--kustomize)[= ]\.(/)?$
+explanation: 'Accepted answer: kubectl apply -k .'
+docs: https://kubernetes.io/docs/tasks/manage-kubernetes-objects/kustomization/

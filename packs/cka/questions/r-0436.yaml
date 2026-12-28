@@ -1,0 +1,9 @@
+id: cka-r-0436
+type: recite
+domain: arch
+competency: helm
+prompt: Search Artifact Hub for wordpress charts.
+accept:
+- ^helm search hub wordpress$
+explanation: 'Accepted answer: helm search hub wordpress'
+docs: https://helm.sh/docs/helm/helm_search_hub/

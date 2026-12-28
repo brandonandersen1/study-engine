@@ -1,0 +1,13 @@
+id: cka-q-0463
+type: mcq
+domain: troubleshooting
+competency: network-troubleshooting
+prompt: In a Service spec, what do port, targetPort and nodePort each mean?
+choices:
+- 'port: the port on each node; targetPort: the container''s port; nodePort: the Service''s own port'
+- 'port: the Service''s own port; targetPort: the port on each node; nodePort: the container''s port'
+- 'port: the container''s port; targetPort: the Service''s own port; nodePort: the port on each node'
+- 'port: the Service''s own port; targetPort: the container''s port; nodePort: the port on each node'
+answer: 3
+explanation: Clients inside the cluster call ClusterIP:port, which forwards to podIP:targetPort. For NodePort Services, nodeIP:nodePort forwards to the same place. If targetPort is left out, it defaults to port.
+docs: https://kubernetes.io/docs/concepts/services-networking/service/

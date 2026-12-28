@@ -1,0 +1,19 @@
+id: cka-q-0453
+type: multi
+domain: arch
+competency: helm
+prompt: Which of these are valid helm get subcommands for an installed release?
+choices:
+- values
+- output
+- hooks
+- manifest
+- logs
+- notes
+answer:
+- 0
+- 2
+- 3
+- 5
+explanation: 'helm get has all, hooks, manifest, metadata, notes and values. There''s no output or logs: for pod logs use kubectl logs, and for release status use helm status.'
+docs: https://helm.sh/docs/helm/helm_get/

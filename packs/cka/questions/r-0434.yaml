@@ -1,0 +1,9 @@
+id: cka-r-0434
+type: recite
+domain: arch
+competency: helm
+prompt: Print the rendered Kubernetes manifests of Helm release web in namespace web.
+accept:
+- ^helm get manifest web(?=.*\s(?:(-n|--namespace)[= ]?web)(?:\s|$)).*$
+explanation: 'Accepted answer: helm get manifest web -n web'
+docs: https://helm.sh/docs/helm/helm_get_manifest/

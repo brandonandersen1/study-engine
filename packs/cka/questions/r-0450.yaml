@@ -1,0 +1,9 @@
+id: cka-r-0450
+type: recite
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: You found the crashed kube-apiserver container's ID with crictl. Read its logs (use <id> for the ID).
+accept:
+- ^(sudo )?crictl logs( --tail[= ]?\d+)? \S+$
+explanation: 'Accepted answer: crictl logs <id>'
+docs: https://kubernetes.io/docs/tasks/debug/debug-cluster/

@@ -1,0 +1,6 @@
+id: cka-f-0411
+domain: troubleshooting
+competency: network-troubleshooting
+front: What do these database connection errors point to?
+back: 'Name or service not known: wrong DB_Host or Service name. Connection refused: wrong targetPort or nothing listening. Timeout: NetworkPolicy or no endpoints. Access denied: wrong user or password.'
+docs: https://kubernetes.io/docs/tasks/debug/debug-application/debug-service/

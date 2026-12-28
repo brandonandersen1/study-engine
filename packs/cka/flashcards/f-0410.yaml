@@ -1,0 +1,6 @@
+id: cka-f-0410
+domain: troubleshooting
+competency: network-troubleshooting
+front: What is the checklist for a two tier app (web to MySQL) that doesn't work?
+back: '1. Web Service: nodePort, port, targetPort, selector matches web pods. 2. Web pod: DB_Host matches the DB Service name (plus .namespace), DB_User and DB_Password. 3. DB Service: name, selector, targetPort 3306, endpoints present. 4. DB pod: its password env, Ready. 5. NetworkPolicies allowing web to DB on 3306.'
+docs: https://kubernetes.io/docs/tasks/debug/debug-application/

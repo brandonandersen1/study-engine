@@ -1,0 +1,9 @@
+id: cka-r-0437
+type: recite
+domain: arch
+competency: helm
+prompt: You added the bitnami repo. List every available version of the bitnami/wordpress chart, not just the latest.
+accept:
+- ^helm search repo bitnami/wordpress(?=.*\s(?:-l|--versions)(?:\s|$)).*$
+explanation: 'Accepted answer: helm search repo bitnami/wordpress --versions'
+docs: https://helm.sh/docs/helm/helm_search_repo/

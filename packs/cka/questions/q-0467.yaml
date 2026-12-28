@@ -1,0 +1,13 @@
+id: cka-q-0467
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: 'The MySQL password comes from a Secret, through env valueFrom.secretKeyRef. kubectl get secret db-secret -o yaml shows password: cGFzc3dvcmQxMjM=. What is the actual password?'
+choices:
+- A hash of the password, which you can't turn back into the original
+- The base64-decoded value, which you get by piping it to base64 -d
+- An encrypted value that only the kubelet on the node can read back
+- cGFzc3dvcmQxMjM= exactly as shown, since Secrets store plain text
+answer: 1
+explanation: Secret data is base64 encoded, not encrypted. Decode it (here it's password123) and compare it with what the web pod sends. A wrong key name in secretKeyRef gives CreateContainerConfigError instead.
+docs: https://kubernetes.io/docs/concepts/configuration/secret/

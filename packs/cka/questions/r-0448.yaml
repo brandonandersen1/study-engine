@@ -1,0 +1,9 @@
+id: cka-r-0448
+type: recite
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: Read the logs of the previous (crashed) instance of kube-apiserver-controlplane, while the API is still answering.
+accept:
+- ^(kubectl|k) logs(?=.*\s(?:(-n|--namespace)[= ]?kube-system)(?:\s|$))(?=.*\s(?:(pods?/)?kube-apiserver-controlplane)(?:\s|$))(?=.*\s(?:-p|--previous(=true)?)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl logs -n kube-system kube-apiserver-controlplane --previous'
+docs: https://kubernetes.io/docs/tasks/debug/debug-cluster/

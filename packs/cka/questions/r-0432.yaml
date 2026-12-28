@@ -1,0 +1,9 @@
+id: cka-r-0432
+type: recite
+domain: arch
+competency: helm
+prompt: You unpacked the Helm release tarball, which created a linux-amd64 folder. Move the helm binary into /usr/local/bin.
+accept:
+- ^(sudo )?(mv|cp|install( -m ?0?755)?) (\./)?linux-amd64/helm /usr/local/bin/(helm)?/?$
+explanation: 'Accepted answer: sudo mv linux-amd64/helm /usr/local/bin/helm'
+docs: https://helm.sh/docs/intro/install/

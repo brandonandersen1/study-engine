@@ -1,0 +1,9 @@
+id: cka-r-0441
+type: recite
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: Change the DB_Host environment variable of deployment webapp to mysql-service.
+accept:
+- ^(kubectl|k) set env (deployments?/|deploy/|deployments? |deploy )webapp(?=.*\s(?:DB_Host=mysql-service)(?:\s|$)).*$
+explanation: 'Accepted answer: kubectl set env deployment/webapp DB_Host=mysql-service'
+docs: https://kubernetes.io/docs/tasks/inject-data-application/define-environment-variable-container/

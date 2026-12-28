@@ -1,0 +1,6 @@
+id: cka-f-0414
+domain: troubleshooting
+competency: node-troubleshooting
+front: Which kubelet files on a node hold what, and which need a restart?
+back: '/var/lib/kubelet/config.yaml: kubelet settings (CA file, cgroup driver, staticPodPath, clusterDNS). /etc/kubernetes/kubelet.conf: kubeconfig with the API server address and credentials. /var/lib/kubelet/kubeadm-flags.env: extra flags. After changing any of them: systemctl restart kubelet, then journalctl -u kubelet -n 30 --no-pager.'
+docs: https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/kubelet-integration/

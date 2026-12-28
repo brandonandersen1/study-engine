@@ -1,0 +1,13 @@
+id: cka-q-0468
+type: mcq
+domain: troubleshooting
+competency: network-troubleshooting
+prompt: DNS works, mysql-service has the right endpoint and targetPort, and the passwords match, yet the web pod times out connecting to 3306. kubectl get netpol shows a policy on the MySQL pods. What do you check?
+choices:
+- That the policy allows egress from the MySQL pods to the web pods
+- That the policy is in kube-system, where it must be to take effect
+- That the policy lists the Service name instead of the pod labels
+- That it allows ingress from the web pods' labels on port 3306
+answer: 3
+explanation: A timeout (not refused) with everything else correct points to traffic being dropped. Compare the policy's from podSelector and ports with the web pods' labels (kubectl get pods --show-labels) and port 3306.
+docs: https://kubernetes.io/docs/concepts/services-networking/network-policies/

@@ -1,0 +1,13 @@
+id: cka-q-0458
+type: mcq
+domain: troubleshooting
+competency: network-troubleshooting
+prompt: 'The web app shows: Can''t connect to MySQL server on ''mysql'' (Name or service not known). kubectl get svc shows the database Service is named mysql-service. What is the fix?'
+choices:
+- Change the mysql-service type to NodePort so the web pod can reach it
+- Add a hostAliases entry for mysql in the MySQL pod's own pod spec
+- Set DB_Host to mysql-service, or rename the Service to mysql
+- Restart CoreDNS so it picks up a record for the name mysql in the cluster
+answer: 2
+explanation: 'Name or service not known is a DNS failure: no Service called mysql exists. The host name the app uses must match a Service name exactly (plus .<namespace> if it''s in another namespace).'
+docs: https://kubernetes.io/docs/tasks/debug/debug-application/debug-service/

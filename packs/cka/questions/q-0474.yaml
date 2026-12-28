@@ -1,0 +1,13 @@
+id: cka-q-0474
+type: mcq
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: 'node01 is NotReady. journalctl -u kubelet shows: dial tcp 192.168.1.10:6553: connect: connection refused. Where is the wrong port set?'
+choices:
+- The port field in /var/lib/kubelet/config.yaml; it should be 6553
+- The server line in /etc/kubernetes/kubelet.conf; it should be 6443
+- The kube-proxy ConfigMap; its bindAddress should be on port 6443
+- The kube-apiserver manifest on node01; it should listen on 6553
+answer: 1
+explanation: 'kubelet.conf is the kubelet''s kubeconfig: it holds the API server address and the node''s credentials. The API server listens on 6443, so fix the server URL and restart the kubelet.'
+docs: https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/kubelet-integration/

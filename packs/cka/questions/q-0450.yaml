@@ -1,0 +1,13 @@
+id: cka-q-0450
+type: mcq
+domain: arch
+competency: kubeadm
+prompt: A task says to install kubeadm and kubelet on every node, but kubectl only on the control plane. Why can workers skip kubectl?
+choices:
+- kubectl is only an API client; nodes need just kubelet and kubeadm
+- kubeadm join installs kubectl on the workers later, at the right version
+- kubectl on a worker would register it as a second control plane node
+- Workers can't reach the API server, so kubectl would never work there
+answer: 0
+explanation: The kubelet runs pods and kubeadm joins the node. kubectl is just a command-line client; you need it wherever you run commands, usually the control plane or your own machine.
+docs: https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/

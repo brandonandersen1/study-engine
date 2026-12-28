@@ -1,0 +1,13 @@
+id: cka-q-0452
+type: mcq
+domain: arch
+competency: helm
+prompt: A task says to install Helm on the control plane node only. Why don't the worker nodes need it?
+choices:
+- The Helm installer copies itself to every worker when it first contacts the API
+- Helm runs as a DaemonSet once installed, so one node is enough to deploy it
+- Helm is only a client; it talks to the API and runs nothing in-cluster
+- Workers get Helm through the kubelet, which pulls the version the server uses
+answer: 2
+explanation: Since Helm 3 there's no server side (the old Tiller is gone). Helm reads your kubeconfig and sends manifests to the API server, so install it wherever you run commands.
+docs: https://helm.sh/docs/intro/install/
