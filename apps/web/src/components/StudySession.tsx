@@ -69,7 +69,7 @@ export function StudySession({
         itemId: current.item.id,
         mode,
         correct,
-        score: correct ? 1 : 0,
+        score: quality ?? (correct ? 1 : 0),
         timeTakenMs: Date.now() - startedAt,
         ...(quality !== undefined ? { quality } : {}),
       });
@@ -123,7 +123,7 @@ export function StudySession({
           <FlashcardCard
             card={current.item}
             onRate={(rating: FlashcardRating) => {
-              void save(rating !== 'again', qualityFromRating(rating));
+              void save(rating === 'good' || rating === 'easy', qualityFromRating(rating));
             }}
           />
         ) : null}

@@ -69,7 +69,7 @@ export function quickReviewItems(
   const due = dueReviewItems(pack, srs, now);
   const weakIds = new Set(
     competencyStats(pack, attempts)
-      .filter((row) => row.attempted > 0 && row.mastery < 70)
+      .filter((row) => row.seen > 0 && row.mastery < 70)
       .map((row) => row.competency),
   );
   const weak = packReviewItems(pack).filter((entry) => {

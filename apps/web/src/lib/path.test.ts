@@ -38,6 +38,7 @@ const pack: PackDetail = {
   ],
   flashcards: [],
   lessons: [],
+  labs: [],
   questionCount: 2,
   flashcardCount: 0,
   labCount: 0,

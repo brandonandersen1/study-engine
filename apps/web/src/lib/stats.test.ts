@@ -45,6 +45,7 @@ const pack: PackDetail = {
   ],
   flashcards: [],
   lessons: [],
+  labs: [],
   questionCount: 3,
   flashcardCount: 0,
   labCount: 0,
@@ -64,25 +65,26 @@ function attempt(itemId: string, correct: boolean, timestamp: number): Attempt {
 }
 
 describe('examStats', () => {
-  it('counts only mcq and multi items', () => {
+  it('counts scored items and requires two correct attempts to master one', () => {
     const stats = examStats(pack, [attempt('q1', true, 1), attempt('q2', true, 2)]);
-    expect(stats.questions).toBe(2);
-    expect(stats.attempted).toBe(1);
-    expect(stats.correct).toBe(1);
-    expect(stats.mastery).toBe(100);
-    expect(stats.level).toBe('Mastered');
+    expect(stats.items).toBe(3);
+    expect(stats.seen).toBe(2);
+    expect(stats.mastered).toBe(0);
+    expect(stats.accuracy).toBe(100);
+    expect(stats.mastery).toBe(0);
+    expect(stats.level).toBe('Weak');
   });
 });
 
 describe('domainStats', () => {
-  it('reports zero mastery before any quiz attempts', () => {
+  it('reports Not started before any attempts', () => {
     const rows = domainStats(pack, []);
     expect(rows[0]).toMatchObject({
       domainId: 'storage',
-      questions: 1,
-      attempted: 0,
+      items: 2,
+      seen: 0,
       mastery: 0,
-      level: 'Weak',
+      level: 'Not started',
     });
   });
 });

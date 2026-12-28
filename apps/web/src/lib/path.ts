@@ -1,4 +1,3 @@
-import { masteryPercent } from './mastery';
 import type { PackDetail } from './packs';
 import type { Attempt } from '../db/db';
 import { domainStats } from './stats';
@@ -29,7 +28,7 @@ export function pathDomains(
     rows.push({
       domainId: domain.id,
       name: domain.name,
-      mastery: current?.mastery ?? masteryPercent([]),
+      mastery: current?.mastery ?? 0,
       unlocked,
     });
   }

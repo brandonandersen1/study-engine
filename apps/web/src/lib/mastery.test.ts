@@ -1,44 +1,74 @@
 import { describe, expect, it } from 'vitest';
-import { barTone, formatChartMastery, masteryLevel, masteryPercent } from './mastery';
+import {
+  barTone,
+  formatChartMastery,
+  itemStatus,
+  itemStatusFromHistory,
+  masteryLevel,
+  summarizeMastery,
+  type ScoredItemHistory,
+} from './mastery';
 
-function attempts(results: boolean[]): { correct: boolean; timestamp: number }[] {
-  return results.map((correct, index) => ({ correct, timestamp: index + 1 }));
+function question(id: string, results: boolean[]): ScoredItemHistory {
+  return {
+    id,
+    kind: 'question',
+    attempts: results.map((correct, index) => ({ correct, timestamp: index + 1 })),
+  };
 }
 
-describe('masteryPercent', () => {
-  it('is zero with no attempts', () => {
-    expect(masteryPercent([])).toBe(0);
+describe('summarizeMastery', () => {
+  it('treats two correct attempts out of 24 items as coverage, not mastery', () => {
+    const items = Array.from({ length: 24 }, (_, index) => question(`q-${index}`, index < 2 ? [true] : []));
+    const summary = summarizeMastery(items);
+    expect(Math.round(summary.coverage * 10) / 10).toBe(8.3);
+    expect(summary.accuracy).toBe(100);
+    expect(summary.mastery).toBe(0);
+  });
+});
+
+describe('itemStatus', () => {
+  it('is Mastered only when the last two attempts are both correct', () => {
+    expect(itemStatus([false, true, true])).toBe('Mastered');
+    expect(itemStatus([true, true, false])).toBe('Learning');
+    expect(itemStatus([])).toBe('Unseen');
+    expect(itemStatus([true])).toBe('Learning');
   });
 
-  it('is correct over attempted when there are at most 10 attempts', () => {
-    expect(masteryPercent(attempts([true, true, false, true]))).toBe(75);
+  it('counts two Good flashcard ratings as Mastered', () => {
+    expect(
+      itemStatusFromHistory({
+        id: 'card',
+        kind: 'flashcard',
+        attempts: [
+          { correct: true, rating: 'good', timestamp: 1 },
+          { correct: true, rating: 'good', timestamp: 2 },
+        ],
+      }),
+    ).toBe('Mastered');
   });
 
-  it('weights the last 10 attempts double', () => {
-    const history = attempts([
-      false,
-      false,
-      false,
-      false,
-      false,
-      false,
-      false,
-      false,
-      false,
-      false,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-    ]);
-    // Older 0/10 plus recent 10/10 counted twice: 20 / 30.
-    expect(masteryPercent(history)).toBeCloseTo((20 / 30) * 100);
+  it('counts Hard as wrong and a lab as correct at 0.8', () => {
+    expect(
+      itemStatusFromHistory({
+        id: 'card',
+        kind: 'flashcard',
+        attempts: [
+          { correct: false, rating: 'hard', timestamp: 1 },
+          { correct: false, rating: 'hard', timestamp: 2 },
+        ],
+      }),
+    ).toBe('Learning');
+    expect(
+      itemStatusFromHistory({
+        id: 'lab',
+        kind: 'lab',
+        attempts: [
+          { correct: false, score: 0.8, timestamp: 1 },
+          { correct: false, score: 1, timestamp: 2 },
+        ],
+      }),
+    ).toBe('Mastered');
   });
 });
 

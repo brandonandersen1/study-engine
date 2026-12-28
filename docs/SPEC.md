@@ -74,7 +74,11 @@ The agent only runs scripts that ship inside signed, versioned packs it download
 - `sessions`: mock exam runs with per task scores.
 - `settings`: daily goal, active pack, theme, agent URL.
 
-Mastery per domain = correct over attempted, weighted toward the last 10 attempts. Levels: Weak under 60%, Fair 60 to 74%, Good 75 to 89%, Mastered 90% and up.
+Scored items are mcq, multi, and recite questions, plus flashcards and labs. A flashcard attempt counts correct for Good or Easy and wrong for Again or Hard. A lab attempt counts correct when its score is at least 0.8.
+
+Each item is Unseen when it has no attempts, Learning when it has been attempted but the last two attempts are not both correct, and Mastered when the last two attempts are both correct.
+
+Coverage is items with at least one attempt over total items. Accuracy is correct attempts over all attempts. Mastery is Mastered items over total items, per pack and per domain. Levels use Mastery percent: Weak under 60%, Fair 60 to 74%, Good 75 to 89%, Mastered 90% and up. A group with no attempts is Not started.
 
 ## Features
 

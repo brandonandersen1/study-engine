@@ -1,44 +1,35 @@
 import type { Attempt } from '../db/db';
-import { masteryLevel, masteryPercent, type MasteryLevel } from './mastery';
-import type { PackDetail, QuizQuestion } from './packs';
+import {
+  displayLevel,
+  summarizeMastery,
+  type DisplayLevel,
+  type MasteryAttempt,
+  type ScoredItemHistory,
+  type ScoredKind,
+} from './mastery';
+import type { FlashcardRating } from './srs';
+import type { Flashcard, LabItem, PackDetail, PackQuestion, QuizQuestion } from './packs';
 import { quizItems } from './quiz';
 
 export interface DomainStats {
   domainId: string;
   name: string;
-  questions: number;
-  attempted: number;
-  correct: number;
+  items: number;
+  seen: number;
+  mastered: number;
+  quizItems: number;
+  accuracy: number;
   mastery: number;
-  level: MasteryLevel;
+  level: DisplayLevel;
 }
 
 export interface ExamStats {
-  questions: number;
-  attempted: number;
-  correct: number;
+  items: number;
+  seen: number;
+  mastered: number;
+  accuracy: number;
   mastery: number;
-  level: MasteryLevel;
-}
-
-const QUIZ_MODES = new Set([
-  'full',
-  'category',
-  'review',
-  'practice-missed',
-  'review-flagged',
-  'srs',
-  'quick',
-  'course',
-  'weak',
-  'path',
-]);
-
-export function quizAttempts(attempts: readonly Attempt[], packId: string): Attempt[] {
-  return attempts.filter(
-    (attempt) =>
-      attempt.packId === packId && attempt.correct !== null && QUIZ_MODES.has(attempt.mode),
-  );
+  level: DisplayLevel;
 }
 
 export function studyAttempts(attempts: readonly Attempt[], packId: string): Attempt[] {
@@ -46,46 +37,33 @@ export function studyAttempts(attempts: readonly Attempt[], packId: string): Att
 }
 
 export function domainStats(pack: PackDetail, attempts: readonly Attempt[]): DomainStats[] {
-  const items = quizItems(pack.questions);
-  const relevant = quizAttempts(attempts, pack.id);
+  const histories = scoredHistories(pack, attempts);
   return pack.domains.map((domain) => {
-    const domainItems = items.filter((item) => item.domain === domain.id);
-    const ids = new Set(domainItems.map((item) => item.id));
-    const domainAttempts = relevant.filter((attempt) => ids.has(attempt.itemId));
-    const mastery = masteryPercent(
-      domainAttempts.map((attempt) => ({
-        correct: attempt.correct === true,
-        timestamp: attempt.timestamp,
-      })),
-    );
+    const domainItems = histories.filter((item) => item.domainId === domain.id);
+    const summary = summarizeMastery(domainItems);
     return {
       domainId: domain.id,
       name: domain.name,
-      questions: domainItems.length,
-      attempted: domainAttempts.length,
-      correct: domainAttempts.filter((attempt) => attempt.correct === true).length,
-      mastery,
-      level: masteryLevel(mastery),
+      items: summary.total,
+      seen: summary.seen,
+      mastered: summary.mastered,
+      quizItems: quizItems(pack.questions).filter((item) => item.domain === domain.id).length,
+      accuracy: summary.accuracy,
+      mastery: summary.mastery,
+      level: displayLevel(summary.seen, summary.mastery),
     };
   });
 }
 
 export function examStats(pack: PackDetail, attempts: readonly Attempt[]): ExamStats {
-  const items = quizItems(pack.questions);
-  const ids = new Set(items.map((item) => item.id));
-  const relevant = quizAttempts(attempts, pack.id).filter((attempt) => ids.has(attempt.itemId));
-  const mastery = masteryPercent(
-    relevant.map((attempt) => ({
-      correct: attempt.correct === true,
-      timestamp: attempt.timestamp,
-    })),
-  );
+  const summary = summarizeMastery(scoredHistories(pack, attempts));
   return {
-    questions: items.length,
-    attempted: relevant.length,
-    correct: relevant.filter((attempt) => attempt.correct === true).length,
-    mastery,
-    level: masteryLevel(mastery),
+    items: summary.total,
+    seen: summary.seen,
+    mastered: summary.mastered,
+    accuracy: summary.accuracy,
+    mastery: summary.mastery,
+    level: displayLevel(summary.seen, summary.mastery),
   };
 }
 
@@ -111,44 +89,94 @@ export interface CompetencyStats {
   competency: string;
   domainId: string;
   domainName: string;
-  attempted: number;
-  correct: number;
+  seen: number;
   mastery: number;
+  level: DisplayLevel;
 }
 
 export function competencyStats(pack: PackDetail, attempts: readonly Attempt[]): CompetencyStats[] {
-  const relevant = studyAttempts(attempts, pack.id);
-  const groups = new Map<string, { domainId: string; itemIds: Set<string> }>();
-  for (const question of pack.questions) {
-    const competency = question.competency ?? question.domain;
-    const group = groups.get(competency) ?? { domainId: question.domain, itemIds: new Set<string>() };
-    group.itemIds.add(question.id);
-    groups.set(competency, group);
-  }
-  for (const card of pack.flashcards) {
-    const competency = card.competency ?? card.domain;
-    const group = groups.get(competency) ?? { domainId: card.domain, itemIds: new Set<string>() };
-    group.itemIds.add(card.id);
-    groups.set(competency, group);
+  const histories = scoredHistories(pack, attempts);
+  const groups = new Map<string, { domainId: string; items: ScoredItemHistory[] }>();
+  for (const item of histories) {
+    const group = groups.get(item.competency) ?? { domainId: item.domainId, items: [] };
+    group.items.push(item);
+    groups.set(item.competency, group);
   }
   const domainNames = new Map(pack.domains.map((domain) => [domain.id, domain.name]));
   return [...groups.entries()].map(([competency, group]) => {
-    const competencyAttempts = relevant.filter((attempt) => group.itemIds.has(attempt.itemId));
-    const mastery = masteryPercent(
-      competencyAttempts.map((attempt) => ({
-        correct: attempt.correct === true,
-        timestamp: attempt.timestamp,
-      })),
-    );
+    const summary = summarizeMastery(group.items);
     return {
       competency,
       domainId: group.domainId,
       domainName: domainNames.get(group.domainId) ?? group.domainId,
-      attempted: competencyAttempts.length,
-      correct: competencyAttempts.filter((attempt) => attempt.correct === true).length,
-      mastery,
+      seen: summary.seen,
+      mastery: summary.mastery,
+      level: displayLevel(summary.seen, summary.mastery),
     };
   });
+}
+
+interface TaggedHistory extends ScoredItemHistory {
+  domainId: string;
+  competency: string;
+}
+
+function scoredHistories(pack: PackDetail, attempts: readonly Attempt[]): TaggedHistory[] {
+  const relevant = studyAttempts(attempts, pack.id);
+  const byItem = new Map<string, Attempt[]>();
+  for (const attempt of relevant) {
+    const list = byItem.get(attempt.itemId) ?? [];
+    list.push(attempt);
+    byItem.set(attempt.itemId, list);
+  }
+  const items: TaggedHistory[] = [
+    ...pack.questions.map((question) => historyFor(question.id, 'question', question, byItem)),
+    ...pack.flashcards.map((card) => historyFor(card.id, 'flashcard', card, byItem)),
+    ...pack.labs.map((lab) => historyFor(lab.id, 'lab', lab, byItem)),
+  ];
+  return items;
+}
+
+function historyFor(
+  id: string,
+  kind: ScoredKind,
+  source: PackQuestion | Flashcard | LabItem,
+  byItem: Map<string, Attempt[]>,
+): TaggedHistory {
+  const competency = source.competency ?? source.domain;
+  return {
+    id,
+    kind,
+    domainId: source.domain,
+    competency,
+    attempts: (byItem.get(id) ?? []).map((attempt) => toMasteryAttempt(kind, attempt)),
+  };
+}
+
+function toMasteryAttempt(kind: ScoredKind, attempt: Attempt): MasteryAttempt {
+  const rating = kind === 'flashcard' ? flashcardRating(attempt) : undefined;
+  return {
+    correct: attempt.correct,
+    timestamp: attempt.timestamp,
+    score: attempt.score,
+    ...(rating !== undefined ? { rating } : {}),
+  };
+}
+
+function flashcardRating(attempt: Attempt): FlashcardRating | undefined {
+  if (attempt.score === 5) {
+    return 'easy';
+  }
+  if (attempt.score === 4) {
+    return 'good';
+  }
+  if (attempt.score === 3) {
+    return 'hard';
+  }
+  if (attempt.score === 1 && attempt.correct === false) {
+    return 'again';
+  }
+  return undefined;
 }
 
 export function questionById(items: readonly QuizQuestion[], itemId: string): QuizQuestion | undefined {

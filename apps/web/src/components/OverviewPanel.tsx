@@ -1,11 +1,11 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import type { Attempt } from '../db/db';
-import { barTone, formatChartMastery, formatMastery } from '../lib/mastery';
+import { barTone, formatMastery, formatMasteryChartLabel } from '../lib/mastery';
 import type { PackDetail } from '../lib/packs';
 import { domainStats, examStats, type DomainStats } from '../lib/stats';
 
-type SortKey = 'name' | 'questions' | 'attempted' | 'correct' | 'mastery';
+type SortKey = 'name' | 'items' | 'seen' | 'mastered' | 'accuracy' | 'mastery';
 
 const BAR_CLASS = {
   green: 'bg-emerald-500',
@@ -23,10 +23,11 @@ export function OverviewPanel({ pack, attempts }: { pack: PackDetail; attempts: 
     <div className="space-y-5">
       <section className="rounded border border-sky-100 bg-[#e7f3fb] px-6 py-5 text-center">
         <h2 className="text-xl font-semibold">Full Exam Mastery</h2>
-        <div className="mt-4 grid grid-cols-2 gap-3 text-sm sm:grid-cols-5">
-          <Stat label="Questions" value={String(exam.questions)} />
-          <Stat label="Attempted" value={String(exam.attempted)} />
-          <Stat label="Correct" value={String(exam.correct)} />
+        <div className="mt-4 grid grid-cols-2 gap-3 text-sm sm:grid-cols-3 lg:grid-cols-6">
+          <Stat label="Items" value={String(exam.items)} />
+          <Stat label="Seen" value={String(exam.seen)} />
+          <Stat label="Mastered" value={String(exam.mastered)} />
+          <Stat label="Accuracy" value={formatMastery(exam.accuracy)} />
           <Stat label="Mastery" value={formatMastery(exam.mastery)} accent />
           <Stat label="Level" value={exam.level} accent />
         </div>
@@ -42,16 +43,16 @@ export function OverviewPanel({ pack, attempts }: { pack: PackDetail; attempts: 
         <h2 className="text-center text-xl font-semibold">Category Mastery Chart</h2>
         <ul className="mt-4 space-y-2">
           {domains.map((domain) => (
-            <li key={domain.domainId} className="grid grid-cols-1 items-center gap-2 text-sm sm:grid-cols-[minmax(0,16rem)_1fr_7.5rem] sm:gap-3">
+            <li key={domain.domainId} className="grid grid-cols-1 items-center gap-2 text-sm sm:grid-cols-[minmax(0,14rem)_1fr_minmax(12rem,auto)] sm:gap-3">
               <span className="truncate text-slate-600 sm:text-right">{domain.name}</span>
               <div className="h-3 overflow-hidden rounded bg-slate-200">
                 <div
                   className={`h-full ${BAR_CLASS[barTone(domain.mastery)]}`}
-                  style={{ width: `${domain.attempted === 0 ? 0 : domain.mastery}%` }}
+                  style={{ width: `${domain.mastery}%` }}
                 />
               </div>
               <span className="text-slate-600">
-                {formatChartMastery(domain.mastery)} ({domain.attempted} tried)
+                {formatMasteryChartLabel(domain.mastery, domain.seen, domain.items)}
               </span>
             </li>
           ))}
@@ -70,9 +71,10 @@ export function OverviewPanel({ pack, attempts }: { pack: PackDetail; attempts: 
               }}
             >
               <option value="name">Category Name</option>
-              <option value="questions">Questions</option>
-              <option value="attempted">Attempted</option>
-              <option value="correct">Correct</option>
+              <option value="items">Items</option>
+              <option value="seen">Seen</option>
+              <option value="mastered">Mastered</option>
+              <option value="accuracy">Accuracy %</option>
               <option value="mastery">Mastery %</option>
             </select>
           </label>
@@ -82,9 +84,10 @@ export function OverviewPanel({ pack, attempts }: { pack: PackDetail; attempts: 
           <thead>
             <tr className="bg-slate-100 text-left">
               <th className="px-3 py-2">Category</th>
-              <th className="px-3 py-2">Questions</th>
-              <th className="px-3 py-2">Attempted</th>
-              <th className="px-3 py-2">Correct</th>
+              <th className="px-3 py-2">Items</th>
+              <th className="px-3 py-2">Seen</th>
+              <th className="px-3 py-2">Mastered</th>
+              <th className="px-3 py-2">Accuracy %</th>
               <th className="px-3 py-2">Mastery %</th>
               <th className="px-3 py-2" />
             </tr>
@@ -93,12 +96,13 @@ export function OverviewPanel({ pack, attempts }: { pack: PackDetail; attempts: 
             {rows.map((domain) => (
               <tr key={domain.domainId} className="border-t border-slate-200">
                 <td className="px-3 py-2">{domain.name}</td>
-                <td className="px-3 py-2">{domain.questions}</td>
-                <td className="px-3 py-2">{domain.attempted}</td>
-                <td className="px-3 py-2">{domain.correct}</td>
+                <td className="px-3 py-2">{domain.items}</td>
+                <td className="px-3 py-2">{domain.seen}</td>
+                <td className="px-3 py-2">{domain.mastered}</td>
+                <td className="px-3 py-2">{formatMastery(domain.accuracy)}</td>
                 <td className="px-3 py-2">{formatMastery(domain.mastery)}</td>
                 <td className="px-3 py-2">
-                  {domain.questions > 0 ? (
+                  {domain.quizItems > 0 ? (
                     <Link
                       to={`/exam/category/${domain.domainId}`}
                       className="inline-block rounded bg-[#3b82c4] px-3 py-1 text-white hover:bg-[#2f6ea8]"

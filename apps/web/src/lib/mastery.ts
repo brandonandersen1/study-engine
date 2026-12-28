@@ -1,56 +1,156 @@
+import type { FlashcardRating } from './srs';
+
 export type MasteryLevel = 'Weak' | 'Fair' | 'Good' | 'Mastered';
+
+export type DisplayLevel = MasteryLevel | 'Not started';
 
 export type BarTone = 'green' | 'blue' | 'orange';
 
-export interface AttemptResult {
-  correct: boolean;
+export type ItemStatus = 'Unseen' | 'Learning' | 'Mastered';
+
+export type ScoredKind = 'question' | 'flashcard' | 'lab';
+
+export interface MasteryAttempt {
+  correct: boolean | null;
   timestamp: number;
+  score?: number | null;
+  rating?: FlashcardRating;
 }
 
-/** Correct over attempted, with the last 10 attempts weighted double. */
-export function masteryPercent(attempts: readonly AttemptResult[]): number {
-  if (attempts.length === 0) {
-    return 0;
+export interface ScoredItemHistory {
+  id: string;
+  kind: ScoredKind;
+  attempts: readonly MasteryAttempt[];
+}
+
+export interface MasterySummary {
+  total: number;
+  seen: number;
+  mastered: number;
+  coverage: number;
+  accuracy: number;
+  mastery: number;
+}
+
+const LAB_PASS = 0.8;
+
+/** Good and Easy count as correct. Again and Hard count as wrong. */
+export function flashcardRatingCorrect(rating: FlashcardRating): boolean {
+  return rating === 'good' || rating === 'easy';
+}
+
+export function attemptIsCorrect(kind: ScoredKind, attempt: MasteryAttempt): boolean {
+  if (kind === 'flashcard') {
+    if (attempt.rating !== undefined) {
+      return flashcardRatingCorrect(attempt.rating);
+    }
+    if (attempt.score === 4 || attempt.score === 5) {
+      return true;
+    }
+    if (attempt.score === 3) {
+      return false;
+    }
+    if (attempt.score === 1 && attempt.correct === false) {
+      return false;
+    }
+    return attempt.correct === true;
   }
-  const ordered = [...attempts].sort((left, right) => left.timestamp - right.timestamp);
-  const recent = ordered.slice(-10);
-  const older = ordered.slice(0, -10);
-  const recentCorrect = recent.filter((attempt) => attempt.correct).length;
-  const olderCorrect = older.filter((attempt) => attempt.correct).length;
-  const weightedCorrect = olderCorrect + recentCorrect * 2;
-  const weightedTotal = older.length + recent.length * 2;
-  return (weightedCorrect / weightedTotal) * 100;
+  if (kind === 'lab') {
+    return (attempt.score ?? 0) >= LAB_PASS;
+  }
+  return attempt.correct === true;
 }
 
-export function masteryLevel(percent: number): MasteryLevel {
-  if (percent >= 90) {
+export function itemStatus(results: readonly boolean[]): ItemStatus {
+  if (results.length === 0) {
+    return 'Unseen';
+  }
+  const last = results.at(-1) === true;
+  const previous = results.at(-2) === true;
+  return last && previous ? 'Mastered' : 'Learning';
+}
+
+export function itemStatusFromHistory(item: ScoredItemHistory): ItemStatus {
+  const ordered = [...item.attempts].sort((left, right) => left.timestamp - right.timestamp);
+  return itemStatus(ordered.map((attempt) => attemptIsCorrect(item.kind, attempt)));
+}
+
+export function summarizeMastery(items: readonly ScoredItemHistory[]): MasterySummary {
+  let seen = 0;
+  let mastered = 0;
+  let correctAttempts = 0;
+  let allAttempts = 0;
+  for (const item of items) {
+    const ordered = [...item.attempts].sort((left, right) => left.timestamp - right.timestamp);
+    const results = ordered.map((attempt) => attemptIsCorrect(item.kind, attempt));
+    const status = itemStatus(results);
+    if (status !== 'Unseen') {
+      seen += 1;
+    }
+    if (status === 'Mastered') {
+      mastered += 1;
+    }
+    allAttempts += results.length;
+    correctAttempts += results.filter((result) => result).length;
+  }
+  const total = items.length;
+  return {
+    total,
+    seen,
+    mastered,
+    coverage: percent(seen, total),
+    accuracy: percent(correctAttempts, allAttempts),
+    mastery: percent(mastered, total),
+  };
+}
+
+export function masteryLevel(percentValue: number): MasteryLevel {
+  if (percentValue >= 90) {
     return 'Mastered';
   }
-  if (percent >= 75) {
+  if (percentValue >= 75) {
     return 'Good';
   }
-  if (percent >= 60) {
+  if (percentValue >= 60) {
     return 'Fair';
   }
   return 'Weak';
 }
 
-export function barTone(percent: number): BarTone {
-  if (percent >= 85) {
+export function displayLevel(seen: number, mastery: number): DisplayLevel {
+  if (seen === 0) {
+    return 'Not started';
+  }
+  return masteryLevel(mastery);
+}
+
+export function barTone(percentValue: number): BarTone {
+  if (percentValue >= 85) {
     return 'green';
   }
-  if (percent >= 70) {
+  if (percentValue >= 70) {
     return 'blue';
   }
   return 'orange';
 }
 
-export function formatMastery(percent: number): string {
-  return `${percent.toFixed(1)}%`;
+export function formatMastery(percentValue: number): string {
+  return `${percentValue.toFixed(1)}%`;
 }
 
 /** Chart labels drop a trailing .0 so 83.0 reads as 83%. */
-export function formatChartMastery(percent: number): string {
-  const rounded = Math.round(percent * 10) / 10;
+export function formatChartMastery(percentValue: number): string {
+  const rounded = Math.round(percentValue * 10) / 10;
   return Number.isInteger(rounded) ? `${rounded}%` : `${rounded.toFixed(1)}%`;
+}
+
+export function formatMasteryChartLabel(mastery: number, seen: number, total: number): string {
+  return `${formatChartMastery(mastery)} mastered (${seen} of ${total} seen)`;
+}
+
+function percent(part: number, total: number): number {
+  if (total === 0) {
+    return 0;
+  }
+  return (part / total) * 100;
 }

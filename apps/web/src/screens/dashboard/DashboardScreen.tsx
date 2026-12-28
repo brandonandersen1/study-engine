@@ -5,7 +5,8 @@ import type { StudySnapshot } from '../../lib/useStudy';
 
 export function DashboardScreen({ snapshot }: { snapshot: StudySnapshot }) {
   const remaining = Math.max(0, snapshot.settings.dailyGoal - snapshot.attemptsToday);
-  const weakest = [...domainStats(snapshot.pack, snapshot.attempts)].sort(
+  const started = domainStats(snapshot.pack, snapshot.attempts).filter((domain) => domain.seen > 0);
+  const weakest = [...started].sort(
     (left, right) => left.mastery - right.mastery || left.name.localeCompare(right.name),
   )[0];
 

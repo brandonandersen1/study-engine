@@ -74,6 +74,12 @@ export interface Lesson {
   body: string;
 }
 
+export interface LabItem {
+  id: string;
+  domain: string;
+  competency?: string;
+}
+
 export interface PackDetail {
   id: string;
   name: string;
@@ -86,6 +92,7 @@ export interface PackDetail {
   questions: PackQuestion[];
   flashcards: Flashcard[];
   lessons: Lesson[];
+  labs: LabItem[];
   questionCount: number;
   flashcardCount: number;
   labCount: number;
@@ -133,6 +140,7 @@ export function parsePackDetail(value: unknown): PackDetail {
   const questions = array(record, 'questions', 'Pack file').map((question) => parseQuestion(question));
   const flashcards = array(record, 'flashcards', 'Pack file').map((card) => parseFlashcard(card));
   const lessons = array(record, 'lessons', 'Pack file').map((lesson) => parseLesson(lesson));
+  const labs = array(record, 'labs', 'Pack file').map((lab) => parseLab(lab));
   return {
     id: requiredString(record, 'id', 'Pack file'),
     name: requiredString(record, 'name', 'Pack file'),
@@ -145,9 +153,10 @@ export function parsePackDetail(value: unknown): PackDetail {
     questions,
     flashcards,
     lessons,
+    labs,
     questionCount: questions.length,
     flashcardCount: flashcards.length,
-    labCount: array(record, 'labs', 'Pack file').length,
+    labCount: labs.length,
     lessonCount: lessons.length,
   };
 }
@@ -199,6 +208,16 @@ function parseFlashcard(value: unknown): Flashcard {
     back: requiredString(record, 'back', 'Flashcard'),
     ...(competency !== undefined ? { competency } : {}),
     ...(docs !== undefined ? { docs } : {}),
+  };
+}
+
+function parseLab(value: unknown): LabItem {
+  const record = object(value, 'Lab');
+  const competency = optionalString(record, 'competency', 'Lab');
+  return {
+    id: requiredString(record, 'id', 'Lab'),
+    domain: requiredString(record, 'domain', 'Lab'),
+    ...(competency !== undefined ? { competency } : {}),
   };
 }
 
