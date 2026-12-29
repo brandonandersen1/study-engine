@@ -25,11 +25,9 @@ const NAV: { to: string; label: string; end?: boolean }[] = [
 
 export function AppShell({
   snapshot,
-  title,
   children,
 }: {
   snapshot: StudySnapshot;
-  title: string;
   children: ReactNode;
 }) {
   const bumpStats = useAppStore((state) => state.bumpStats);
@@ -41,7 +39,10 @@ export function AppShell({
   const sidebar = (
     <aside className="flex h-full w-56 shrink-0 flex-col bg-[#0c2340] text-slate-100">
       <div className="px-4 pb-3 pt-4">
-        <p className="text-lg font-semibold leading-tight">COE Forge</p>
+        <p className="flex items-center gap-2 text-lg font-semibold leading-tight">
+          <img src="/icons/logo-64.png" alt="" width={32} height={32} className="h-8 w-8" />
+          COE Forge
+        </p>
         <label className="mt-3 block text-xs text-slate-300" htmlFor="pack-switcher">
           Pack
         </label>
@@ -130,7 +131,9 @@ export function AppShell({
           >
             Menu
           </button>
-          <p className="flex-1 text-center text-lg font-semibold md:flex-none">{title}</p>
+          <p className="min-w-0 flex-1 break-words text-center text-base font-semibold leading-tight md:flex-none md:text-lg">
+            COE Forge - Where experts are made
+          </p>
         </header>
         <main className="flex-1 overflow-auto p-4 md:p-6">{children}</main>
       </div>

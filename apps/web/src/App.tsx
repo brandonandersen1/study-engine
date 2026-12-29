@@ -1,4 +1,4 @@
-import { Route, Routes, useLocation } from 'react-router-dom';
+import { Route, Routes } from 'react-router-dom';
 import { AppShell } from './components/AppShell';
 import { useStudy } from './lib/useStudy';
 import { CategoryExamScreen } from './screens/category-exam/CategoryExamScreen';
@@ -21,7 +21,6 @@ import { WeakDrillRoute } from './screens/weak-areas/WeakDrillRoute';
 
 export function App() {
   const { snapshot, error } = useStudy();
-  const location = useLocation();
 
   if (error !== null) {
     return <p className="p-6 text-orange-700">{error}</p>;
@@ -31,7 +30,7 @@ export function App() {
   }
 
   return (
-    <AppShell snapshot={snapshot} title={screenTitle(location.pathname)}>
+    <AppShell snapshot={snapshot}>
       <Routes>
         <Route path="/" element={<DashboardScreen snapshot={snapshot} />} />
         <Route path="/study" element={<StudyScreen snapshot={snapshot} />} />
@@ -55,59 +54,4 @@ export function App() {
       </Routes>
     </AppShell>
   );
-}
-
-function screenTitle(pathname: string): string {
-  if (pathname === '/') {
-    return 'Dashboard';
-  }
-  if (pathname === '/study') {
-    return 'Study';
-  }
-  if (pathname === '/category-exam') {
-    return 'Category Overview & Mastery';
-  }
-  if (pathname === '/exam/full') {
-    return 'Full Exam';
-  }
-  if (pathname.startsWith('/exam/category/')) {
-    return 'Category Exam';
-  }
-  if (pathname === '/course' || pathname.startsWith('/course/')) {
-    return 'Course';
-  }
-  if (pathname === '/recite') {
-    return 'Recite';
-  }
-  if (pathname === '/path') {
-    return 'Path';
-  }
-  if (pathname === '/practice-missed') {
-    return 'Practice Missed';
-  }
-  if (pathname === '/review-flagged') {
-    return 'Review Flagged';
-  }
-  if (pathname === '/srs-review') {
-    return 'SRS Review';
-  }
-  if (pathname === '/flashcards') {
-    return 'Flashcards';
-  }
-  if (pathname === '/weak-areas') {
-    return 'Weak Areas';
-  }
-  if (pathname.startsWith('/weak-areas/drill/')) {
-    return 'Weak Areas Drill';
-  }
-  if (pathname === '/weak-areas/report') {
-    return 'Weak Areas Report';
-  }
-  if (pathname === '/quick-review') {
-    return 'Quick Review';
-  }
-  if (pathname === '/settings') {
-    return 'Settings';
-  }
-  return 'COE Forge';
 }
