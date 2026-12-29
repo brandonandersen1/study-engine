@@ -33,8 +33,11 @@ export function qualityFromRating(rating: FlashcardRating): number {
   return 5;
 }
 
-export function qualityFromCorrect(correct: boolean): number {
-  return correct ? 4 : 1;
+export function qualityFromCorrect(correct: boolean, guessed = false): number {
+  if (!correct) {
+    return 1;
+  }
+  return guessed ? 3 : 4;
 }
 
 export function isDue(state: SrsState | undefined, now: number): boolean {

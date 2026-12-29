@@ -2,7 +2,7 @@ import type { Attempt, FlagRecord, SrsRecord } from '../db/db';
 import type { Flashcard, PackDetail, PackQuestion, QuizQuestion } from './packs';
 import { quizItems, shuffleItems } from './quiz';
 import { isDue } from './srs';
-import { competencyStats, latestCorrectByItem } from './stats';
+import { competencyStats, latestAttemptByItem } from './stats';
 import { missedItemIds } from './progress';
 
 export type ReviewItem =
@@ -44,7 +44,7 @@ export function dueReviewItems(
 }
 
 export function missedReviewItems(pack: PackDetail, attempts: readonly Attempt[]): ReviewItem[] {
-  const latest = latestCorrectByItem(attempts, pack.id);
+  const latest = latestAttemptByItem(attempts, pack.id);
   const missed = new Set(
     missedItemIds(
       packReviewItems(pack).map((entry) => entry.item.id),

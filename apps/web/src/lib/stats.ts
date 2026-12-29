@@ -67,20 +67,32 @@ export function examStats(pack: PackDetail, attempts: readonly Attempt[]): ExamS
   };
 }
 
-export function latestCorrectByItem(attempts: readonly Attempt[], packId: string): Map<string, boolean> {
-  const latest = new Map<string, { correct: boolean; timestamp: number }>();
+export interface LatestAttempt {
+  correct: boolean;
+  guessed: boolean;
+}
+
+export function latestAttemptByItem(
+  attempts: readonly Attempt[],
+  packId: string,
+): Map<string, LatestAttempt> {
+  const latest = new Map<string, LatestAttempt & { timestamp: number }>();
   for (const attempt of studyAttempts(attempts, packId)) {
     if (attempt.correct === null) {
       continue;
     }
     const previous = latest.get(attempt.itemId);
     if (previous === undefined || attempt.timestamp >= previous.timestamp) {
-      latest.set(attempt.itemId, { correct: attempt.correct, timestamp: attempt.timestamp });
+      latest.set(attempt.itemId, {
+        correct: attempt.correct,
+        guessed: attempt.guessed === true,
+        timestamp: attempt.timestamp,
+      });
     }
   }
-  const result = new Map<string, boolean>();
+  const result = new Map<string, LatestAttempt>();
   for (const [itemId, value] of latest) {
-    result.set(itemId, value.correct);
+    result.set(itemId, { correct: value.correct, guessed: value.guessed });
   }
   return result;
 }
@@ -159,6 +171,7 @@ function toMasteryAttempt(kind: ScoredKind, attempt: Attempt): MasteryAttempt {
     correct: attempt.correct,
     timestamp: attempt.timestamp,
     score: attempt.score,
+    guessed: attempt.guessed === true,
     ...(rating !== undefined ? { rating } : {}),
   };
 }

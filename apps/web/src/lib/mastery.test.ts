@@ -27,12 +27,36 @@ describe('summarizeMastery', () => {
   });
 });
 
+function result(correct: boolean, guessed = false): { correct: boolean; guessed: boolean } {
+  return { correct, guessed };
+}
+
 describe('itemStatus', () => {
   it('is Mastered only when the last two attempts are both correct', () => {
-    expect(itemStatus([false, true, true])).toBe('Mastered');
-    expect(itemStatus([true, true, false])).toBe('Learning');
+    expect(itemStatus([result(false), result(true), result(true)])).toBe('Mastered');
+    expect(itemStatus([result(true), result(true), result(false)])).toBe('Learning');
     expect(itemStatus([])).toBe('Unseen');
-    expect(itemStatus([true])).toBe('Learning');
+    expect(itemStatus([result(true)])).toBe('Learning');
+  });
+
+  it('requires the last attempt to be correct and not guessed', () => {
+    expect(itemStatus([result(true, true), result(true)])).toBe('Mastered');
+    expect(itemStatus([result(true), result(true, true)])).toBe('Learning');
+    expect(itemStatus([result(false), result(true, true), result(true)])).toBe('Mastered');
+    expect(itemStatus([result(true, true)])).toBe('Learning');
+  });
+
+  it('treats old attempts with no guessed field as unguessed', () => {
+    expect(
+      itemStatusFromHistory({
+        id: 'q1',
+        kind: 'question',
+        attempts: [
+          { correct: true, timestamp: 1 },
+          { correct: true, timestamp: 2 },
+        ],
+      }),
+    ).toBe('Mastered');
   });
 
   it('counts two Good flashcard ratings as Mastered', () => {

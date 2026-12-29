@@ -27,7 +27,10 @@ export function streakDays(timestamps: readonly number[], now: number): number {
 
 export function missedItemIds(
   itemIds: readonly string[],
-  latestCorrect: ReadonlyMap<string, boolean>,
+  latest: ReadonlyMap<string, { correct: boolean; guessed?: boolean }>,
 ): string[] {
-  return itemIds.filter((itemId) => latestCorrect.get(itemId) === false);
+  return itemIds.filter((itemId) => {
+    const attempt = latest.get(itemId);
+    return attempt !== undefined && (attempt.correct === false || attempt.guessed === true);
+  });
 }

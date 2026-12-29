@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
+import { GuessedCheckbox } from '../../components/GuessedCheckbox';
 import { db, isFlagged, setFlag } from '../../db/db';
 import { recordStudyResult } from '../../lib/study';
 import type { QuizQuestion } from '../../lib/packs';
@@ -21,6 +22,7 @@ interface AnsweredItem {
   question: QuizQuestion;
   selected: number[];
   correct: boolean;
+  guessed: boolean;
 }
 
 export function ExamScreen({
@@ -41,6 +43,7 @@ export function ExamScreen({
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<number[]>([]);
   const [submitted, setSubmitted] = useState(false);
+  const [guessed, setGuessed] = useState(false);
   const [flagged, setFlagged] = useState(false);
   const [questionStartedAt, setQuestionStartedAt] = useState(() => Date.now());
   const [examStartedAt, setExamStartedAt] = useState(() => Date.now());
@@ -58,6 +61,7 @@ export function ExamScreen({
     setIndex(0);
     setSelected([]);
     setSubmitted(false);
+    setGuessed(false);
     setQuestionStartedAt(Date.now());
     setExamStartedAt(Date.now());
     setAnswers([]);
@@ -108,6 +112,7 @@ export function ExamScreen({
           setIndex(0);
           setSelected([]);
           setSubmitted(false);
+          setGuessed(false);
           setQuestionStartedAt(Date.now());
           setExamStartedAt(Date.now());
           setAnswers([]);
@@ -217,7 +222,8 @@ export function ExamScreen({
           ) : null}
         </div>
       ) : null}
-      <div className="mt-5 flex justify-end">
+      <div className="mt-5 flex items-center justify-end gap-4">
+        <GuessedCheckbox guessed={guessed} locked={submitted} onChange={setGuessed} />
         {submitted ? (
           <button
             type="button"
@@ -233,6 +239,7 @@ export function ExamScreen({
               setIndex((current) => current + 1);
               setSelected([]);
               setSubmitted(false);
+              setGuessed(false);
               setQuestionStartedAt(Date.now());
             }}
           >
@@ -245,12 +252,18 @@ export function ExamScreen({
             disabled={selected.length === 0}
             onClick={() => {
               const correct = gradeQuestion(question, selected);
-              const answered: AnsweredItem = { question, selected: [...selected], correct };
+              const answered: AnsweredItem = {
+                question,
+                selected: [...selected],
+                correct,
+                guessed,
+              };
               void recordStudyResult({
                 itemId: question.id,
                 packId: snapshot.pack.id,
                 mode: activeMode,
                 correct,
+                guessed,
                 score: correct ? 1 : 0,
                 timeTakenMs: Date.now() - questionStartedAt,
               })
@@ -360,6 +373,19 @@ function ResultsView({
           ))}
         </tbody>
       </table>
+      <ul className="mt-5 space-y-2 text-sm">
+        {answers.map((answer, answerIndex) => (
+          <li key={`${answer.question.id}-${answerIndex}`} className="rounded border border-slate-200 px-3 py-2">
+            <p className="whitespace-pre-wrap">{answer.question.prompt}</p>
+            <p className="mt-1 text-slate-600">
+              {answer.correct ? 'Correct' : 'Wrong'}
+              {answer.guessed ? (
+                <span className="ml-2 rounded bg-amber-50 px-1.5 py-0.5 text-xs text-amber-800">guessed</span>
+              ) : null}
+            </p>
+          </li>
+        ))}
+      </ul>
       <div className="mt-5 flex flex-wrap gap-3">
         {missed.length > 0 ? (
           <button

@@ -7,16 +7,19 @@ export async function recordStudyResult(input: {
   mode: string;
   correct: boolean;
   score: number;
+  guessed?: boolean;
   timeTakenMs: number;
   quality?: number;
 }): Promise<Attempt> {
   const timestamp = Date.now();
+  const guessed = input.guessed === true;
   const attempt: Attempt = {
     itemId: input.itemId,
     packId: input.packId,
     mode: input.mode,
     correct: input.correct,
     score: input.score,
+    guessed,
     timeTakenMs: input.timeTakenMs,
     timestamp,
   };
@@ -30,7 +33,7 @@ export async function recordStudyResult(input: {
       repetitions: current.repetitions,
       due: current.due,
     },
-    input.quality ?? qualityFromCorrect(input.correct),
+    input.quality ?? qualityFromCorrect(input.correct, guessed),
     timestamp,
   );
   await writeSrs({

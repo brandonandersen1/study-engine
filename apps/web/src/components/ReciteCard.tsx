@@ -1,17 +1,25 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { ReciteQuestion } from '../lib/packs';
 import { matchesRecite } from '../lib/recite';
+import { GuessedCheckbox } from './GuessedCheckbox';
 
 export function ReciteCard({
   question,
   onSubmit,
 }: {
   question: ReciteQuestion;
-  onSubmit: (correct: boolean) => void;
+  onSubmit: (correct: boolean, guessed: boolean) => void;
 }) {
   const [value, setValue] = useState('');
   const [submitted, setSubmitted] = useState(false);
+  const [guessed, setGuessed] = useState(false);
   const correct = submitted ? matchesRecite(value, question.accept) : false;
+
+  useEffect(() => {
+    setValue('');
+    setSubmitted(false);
+    setGuessed(false);
+  }, [question.id]);
 
   return (
     <div className="space-y-4">
@@ -51,13 +59,14 @@ export function ReciteCard({
           ) : null}
         </div>
       ) : null}
-      <div className="flex justify-end">
+      <div className="flex items-center justify-end gap-4">
+        <GuessedCheckbox guessed={guessed} locked={submitted} onChange={setGuessed} />
         {submitted ? (
           <button
             type="button"
             className="rounded bg-[#3b82c4] px-4 py-2 text-white hover:bg-[#2f6ea8]"
             onClick={() => {
-              onSubmit(correct);
+              onSubmit(correct, guessed);
             }}
           >
             Next

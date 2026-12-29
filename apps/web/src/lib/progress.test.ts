@@ -33,10 +33,18 @@ describe('attemptsOnDay', () => {
 
 describe('missedItemIds', () => {
   it('includes items whose latest attempt was wrong', () => {
-    const latest = new Map<string, boolean>([
-      ['a', false],
-      ['b', true],
+    const latest = new Map([
+      ['a', { correct: false }],
+      ['b', { correct: true }],
     ]);
     expect(missedItemIds(['a', 'b', 'c'], latest)).toEqual(['a']);
+  });
+
+  it('includes items whose latest attempt was guessed, even when correct', () => {
+    const latest = new Map([
+      ['a', { correct: true, guessed: true }],
+      ['b', { correct: true, guessed: false }],
+    ]);
+    expect(missedItemIds(['a', 'b'], latest)).toEqual(['a']);
   });
 });

@@ -68,7 +68,7 @@ The agent only runs scripts that ship inside signed, versioned packs it download
 
 **Data model** (IndexedDB tables)
 
-- `attempts`: item id, pack id, mode, correct or score, time taken, timestamp.
+- `attempts`: item id, pack id, mode, correct or score, optional guessed flag, time taken, timestamp.
 - `srs`: item id, ease, interval, due date (SM-2 algorithm).
 - `flags`, `notes`: per item.
 - `sessions`: mock exam runs with per task scores.
@@ -76,7 +76,7 @@ The agent only runs scripts that ship inside signed, versioned packs it download
 
 Scored items are mcq, multi, and recite questions, plus flashcards and labs. A flashcard attempt counts correct for Good or Easy and wrong for Again or Hard. A lab attempt counts correct when its score is at least 0.8.
 
-Each item is Unseen when it has no attempts, Learning when it has been attempted but the last two attempts are not both correct, and Mastered when the last two attempts are both correct.
+Each item is Unseen when it has no attempts, Learning when it has been attempted but is not Mastered, and Mastered when the last attempt is correct and not guessed and the attempt before it is correct. A guessed correct answer still counts toward accuracy. Practice Missed includes items whose latest attempt was wrong or guessed.
 
 Coverage is items with at least one attempt over total items. Accuracy is correct attempts over all attempts. Mastery is Mastered items over total items, per pack and per domain. Levels use Mastery percent: Weak under 60%, Fair 60 to 74%, Good 75 to 89%, Mastered 90% and up. A group with no attempts is Not started.
 

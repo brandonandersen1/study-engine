@@ -4,6 +4,7 @@ import { FlashcardCard } from './FlashcardCard';
 import { QuizCard } from './QuizCard';
 import { ReciteCard } from './ReciteCard';
 import type { ReviewItem } from '../lib/review';
+import { queueGuessedRepeat } from '../lib/sessionQueue';
 import { qualityFromRating, type FlashcardRating } from '../lib/srs';
 import { recordStudyResult } from '../lib/study';
 import { useAppStore } from '../store';
@@ -22,7 +23,8 @@ export function StudySession({
   backTo: string;
 }) {
   const bumpStats = useAppStore((state) => state.bumpStats);
-  const [sessionItems] = useState(items);
+  const [sessionItems, setSessionItems] = useState(items);
+  const [repeatedIds, setRepeatedIds] = useState(() => new Set<string>());
   const [index, setIndex] = useState(0);
   const [startedAt, setStartedAt] = useState(() => Date.now());
   const [correctCount, setCorrectCount] = useState(0);
@@ -59,7 +61,7 @@ export function StudySession({
     return <p>Item not found.</p>;
   }
 
-  async function save(correct: boolean, quality?: number): Promise<void> {
+  async function save(correct: boolean, guessed = false, quality?: number): Promise<void> {
     if (current === undefined) {
       return;
     }
@@ -69,15 +71,19 @@ export function StudySession({
         itemId: current.item.id,
         mode,
         correct,
+        guessed,
         score: quality ?? (correct ? 1 : 0),
         timeTakenMs: Date.now() - startedAt,
         ...(quality !== undefined ? { quality } : {}),
       });
       bumpStats();
+      const queued = queueGuessedRepeat(sessionItems, current, guessed, repeatedIds);
+      setSessionItems(queued.queue);
+      setRepeatedIds(queued.repeatedIds);
       if (correct) {
         setCorrectCount((count) => count + 1);
       }
-      if (index + 1 >= sessionItems.length) {
+      if (index + 1 >= queued.queue.length) {
         setDone(true);
         return;
       }
@@ -103,27 +109,29 @@ export function StudySession({
       <div className="mt-5">
         {current.kind === 'quiz' ? (
           <QuizCard
+            key={`${current.item.id}-${index}`}
             packId={packId}
             question={current.item}
-            onSubmit={(correct) => {
-              void save(correct);
+            onSubmit={(correct, guessed) => {
+              void save(correct, guessed);
             }}
           />
         ) : null}
         {current.kind === 'recite' ? (
           <ReciteCard
-            key={current.item.id}
+            key={`${current.item.id}-${index}`}
             question={current.item}
-            onSubmit={(correct) => {
-              void save(correct);
+            onSubmit={(correct, guessed) => {
+              void save(correct, guessed);
             }}
           />
         ) : null}
         {current.kind === 'flashcard' ? (
           <FlashcardCard
+            key={`${current.item.id}-${index}`}
             card={current.item}
             onRate={(rating: FlashcardRating) => {
-              void save(rating === 'good' || rating === 'easy', qualityFromRating(rating));
+              void save(rating === 'good' || rating === 'easy', false, qualityFromRating(rating));
             }}
           />
         ) : null}

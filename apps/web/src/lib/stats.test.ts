@@ -74,6 +74,15 @@ describe('examStats', () => {
     expect(stats.mastery).toBe(0);
     expect(stats.level).toBe('Weak');
   });
+
+  it('does not master an item whose latest correct attempt was guessed', () => {
+    const stats = examStats(pack, [
+      attempt('q1', true, 1),
+      { ...attempt('q1', true, 2), guessed: true },
+    ]);
+    expect(stats.mastered).toBe(0);
+    expect(stats.accuracy).toBe(100);
+  });
 });
 
 describe('domainStats', () => {

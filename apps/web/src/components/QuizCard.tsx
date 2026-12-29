@@ -3,6 +3,7 @@ import { isFlagged, setFlag } from '../db/db';
 import type { QuizQuestion } from '../lib/packs';
 import { correctChoiceIndexes, gradeQuestion, isMultiQuestion } from '../lib/quiz';
 import { useAppStore } from '../store';
+import { GuessedCheckbox } from './GuessedCheckbox';
 
 export function QuizCard({
   packId,
@@ -11,11 +12,12 @@ export function QuizCard({
 }: {
   packId: string;
   question: QuizQuestion;
-  onSubmit: (correct: boolean) => void;
+  onSubmit: (correct: boolean, guessed: boolean) => void;
 }) {
   const bumpStats = useAppStore((state) => state.bumpStats);
   const [selected, setSelected] = useState<number[]>([]);
   const [submitted, setSubmitted] = useState(false);
+  const [guessed, setGuessed] = useState(false);
   const [flagged, setFlagged] = useState(false);
   const correctIndexes = correctChoiceIndexes(question);
   const lastCorrect = submitted ? gradeQuestion(question, selected) : false;
@@ -23,6 +25,7 @@ export function QuizCard({
   useEffect(() => {
     setSelected([]);
     setSubmitted(false);
+    setGuessed(false);
     let cancelled = false;
     void isFlagged(packId, question.id).then((value) => {
       if (!cancelled) {
@@ -119,13 +122,14 @@ export function QuizCard({
           ) : null}
         </div>
       ) : null}
-      <div className="mt-5 flex justify-end">
+      <div className="mt-5 flex items-center justify-end gap-4">
+        <GuessedCheckbox guessed={guessed} locked={submitted} onChange={setGuessed} />
         {submitted ? (
           <button
             type="button"
             className="rounded bg-[#3b82c4] px-4 py-2 text-white hover:bg-[#2f6ea8]"
             onClick={() => {
-              onSubmit(lastCorrect);
+              onSubmit(lastCorrect, guessed);
             }}
           >
             Next

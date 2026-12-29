@@ -7,6 +7,7 @@ export interface Attempt {
   mode: string;
   correct: boolean | null;
   score: number | null;
+  guessed?: boolean;
   timeTakenMs: number;
   timestamp: number;
 }
@@ -269,6 +270,9 @@ function parseAttempt(value: unknown): Attempt {
   };
   if (typeof record.id === 'number') {
     attempt.id = record.id;
+  }
+  if (typeof record.guessed === 'boolean') {
+    attempt.guessed = record.guessed;
   }
   return attempt;
 }

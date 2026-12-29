@@ -16,7 +16,9 @@ describe('quality mapping', () => {
     expect(qualityFromRating('good')).toBe(4);
     expect(qualityFromRating('easy')).toBe(5);
     expect(qualityFromCorrect(true)).toBe(4);
+    expect(qualityFromCorrect(true, true)).toBe(3);
     expect(qualityFromCorrect(false)).toBe(1);
+    expect(qualityFromCorrect(false, true)).toBe(1);
   });
 });
 

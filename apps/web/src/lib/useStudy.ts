@@ -4,7 +4,7 @@ import { useAppStore } from '../store';
 import { loadPack, loadPackIndex, type PackDetail, type PackIndex } from './packs';
 import { attemptsOnDay, missedItemIds, streakDays } from './progress';
 import { dueReviewItems, packReviewItems } from './review';
-import { latestCorrectByItem } from './stats';
+import { latestAttemptByItem } from './stats';
 
 export interface StudySnapshot {
   index: PackIndex;
@@ -47,7 +47,7 @@ export function useStudy(): {
         const now = Date.now();
         const srsRows = await listSrs(packId);
         const flags = await listFlags(packId);
-        const latest = latestCorrectByItem(attempts, packId);
+        const latest = latestAttemptByItem(attempts, packId);
         const missedPool = missedItemIds(
           packReviewItems(pack).map((entry) => entry.item.id),
           latest,

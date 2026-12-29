@@ -15,6 +15,12 @@ export interface MasteryAttempt {
   timestamp: number;
   score?: number | null;
   rating?: FlashcardRating;
+  guessed?: boolean;
+}
+
+export interface ItemAttemptResult {
+  correct: boolean;
+  guessed?: boolean;
 }
 
 export interface ScoredItemHistory {
@@ -61,18 +67,26 @@ export function attemptIsCorrect(kind: ScoredKind, attempt: MasteryAttempt): boo
   return attempt.correct === true;
 }
 
-export function itemStatus(results: readonly boolean[]): ItemStatus {
+export function itemStatus(results: readonly ItemAttemptResult[]): ItemStatus {
   if (results.length === 0) {
     return 'Unseen';
   }
-  const last = results.at(-1) === true;
-  const previous = results.at(-2) === true;
-  return last && previous ? 'Mastered' : 'Learning';
+  const last = results.at(-1);
+  const previous = results.at(-2);
+  const lastProvesMastery = last?.correct === true && last.guessed !== true;
+  return lastProvesMastery && previous?.correct === true ? 'Mastered' : 'Learning';
 }
 
 export function itemStatusFromHistory(item: ScoredItemHistory): ItemStatus {
+  return itemStatus(attemptResults(item));
+}
+
+function attemptResults(item: ScoredItemHistory): ItemAttemptResult[] {
   const ordered = [...item.attempts].sort((left, right) => left.timestamp - right.timestamp);
-  return itemStatus(ordered.map((attempt) => attemptIsCorrect(item.kind, attempt)));
+  return ordered.map((attempt) => ({
+    correct: attemptIsCorrect(item.kind, attempt),
+    guessed: attempt.guessed === true,
+  }));
 }
 
 export function summarizeMastery(items: readonly ScoredItemHistory[]): MasterySummary {
@@ -81,8 +95,7 @@ export function summarizeMastery(items: readonly ScoredItemHistory[]): MasterySu
   let correctAttempts = 0;
   let allAttempts = 0;
   for (const item of items) {
-    const ordered = [...item.attempts].sort((left, right) => left.timestamp - right.timestamp);
-    const results = ordered.map((attempt) => attemptIsCorrect(item.kind, attempt));
+    const results = attemptResults(item);
     const status = itemStatus(results);
     if (status !== 'Unseen') {
       seen += 1;
@@ -91,7 +104,7 @@ export function summarizeMastery(items: readonly ScoredItemHistory[]): MasterySu
       mastered += 1;
     }
     allAttempts += results.length;
-    correctAttempts += results.filter((result) => result).length;
+    correctAttempts += results.filter((result) => result.correct).length;
   }
   const total = items.length;
   return {
