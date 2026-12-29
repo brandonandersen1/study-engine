@@ -82,7 +82,7 @@ export function SettingsScreen({ snapshot }: { snapshot: StudySnapshot }) {
               const url = URL.createObjectURL(blob);
               const link = document.createElement('a');
               link.href = url;
-              link.download = 'study-engine-progress.json';
+              link.download = 'coe-forge-progress.json';
               link.click();
               URL.revokeObjectURL(url);
               setMessage('Progress exported.');

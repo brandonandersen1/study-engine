@@ -65,6 +65,19 @@ describe('compilePacks', () => {
     );
     expect(summary?.questionCount).toBe(questionIds(pack).length);
     expect(await readFile(path.join(outDir, 'index.json'), 'utf8')).toContain('"id": "cka"');
+    expect(index.packs[0]?.id).toBe('cka');
+    expect(index.packs[0]?.order).toBe(1);
+  });
+
+  it('sorts the index by order, then by id', async () => {
+    const root = await makeTempDir();
+    const packsDir = path.join(root, 'packs');
+    await writeNamedPack(packsDir, 'avi', 2);
+    await writeNamedPack(packsDir, 'cka', 1);
+    await writeNamedPack(packsDir, 'zeta');
+    const outDir = path.join(root, 'out');
+    const index = await compilePacks({ packsDir, outDir, schemaDir });
+    expect(index.packs.map((pack) => pack.id)).toEqual(['cka', 'avi', 'zeta']);
   });
 
   it('compiles questions, flashcards, lessons, and labs into one pack file', async () => {
@@ -356,6 +369,17 @@ describe('packc cli', () => {
     }
   });
 });
+
+async function writeNamedPack(packsDir: string, id: string, order?: number): Promise<void> {
+  const packDir = path.join(packsDir, id);
+  await mkdir(path.join(packDir, 'questions'), { recursive: true });
+  const orderLine = order === undefined ? '' : `order: ${order}\n`;
+  await writeFile(
+    path.join(packDir, 'pack.yaml'),
+    `id: ${id}\nname: ${id}\n${orderLine}version: 1.0.0\nformat: mcq\ndurationMinutes: 30\npassingScore: 70\ndomains:\n  - id: storage\n    name: Storage\n    weight: 100\n`,
+  );
+  await writeFile(path.join(packDir, 'questions', 'q.yaml'), baseQuestion.replace('demo-q-1', `${id}-q-1`));
+}
 
 async function tempPack(files: Record<string, string>): Promise<{ packsDir: string; outDir: string }> {
   const root = await makeTempDir();

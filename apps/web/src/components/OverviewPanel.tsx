@@ -102,16 +102,24 @@ export function OverviewPanel({ pack, attempts }: { pack: PackDetail; attempts: 
                 <td className="px-3 py-2">{formatMastery(domain.accuracy)}</td>
                 <td className="px-3 py-2">{formatMastery(domain.mastery)}</td>
                 <td className="px-3 py-2">
-                  {domain.quizItems > 0 ? (
+                  <div className="flex flex-wrap gap-2">
                     <Link
-                      to={`/exam/category/${domain.domainId}`}
-                      className="inline-block rounded bg-[#3b82c4] px-3 py-1 text-white hover:bg-[#2f6ea8]"
+                      to={`/study?category=${domain.domainId}`}
+                      className="inline-block rounded bg-emerald-600 px-3 py-1 text-white hover:bg-emerald-700"
                     >
-                      Start Exam
+                      Study
                     </Link>
-                  ) : (
-                    <span className="text-slate-400">No quiz items</span>
-                  )}
+                    {domain.quizItems > 0 ? (
+                      <Link
+                        to={`/exam/category/${domain.domainId}`}
+                        className="inline-block rounded bg-[#3b82c4] px-3 py-1 text-white hover:bg-[#2f6ea8]"
+                      >
+                        Start Exam
+                      </Link>
+                    ) : (
+                      <span className="text-slate-400">No quiz items</span>
+                    )}
+                  </div>
                 </td>
               </tr>
             ))}

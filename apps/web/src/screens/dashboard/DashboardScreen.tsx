@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { OverviewPanel } from '../../components/OverviewPanel';
+import { formatStreak } from '../../lib/progress';
 import { domainStats } from '../../lib/stats';
 import type { StudySnapshot } from '../../lib/useStudy';
 
@@ -14,7 +15,7 @@ export function DashboardScreen({ snapshot }: { snapshot: StudySnapshot }) {
     <div className="space-y-5">
       <h2 className="text-center text-2xl font-semibold">Dashboard</h2>
       <div className="grid gap-4 md:grid-cols-3">
-        <SummaryCard label="Streak" value={`${snapshot.streak} days`} />
+        <SummaryCard label="Streak" value={formatStreak(snapshot.streak)} />
         <SummaryCard
           label="Daily goal"
           value={`${snapshot.attemptsToday}/${snapshot.settings.dailyGoal}`}

@@ -15,12 +15,16 @@ export function StudySession({
   items,
   emptyText,
   backTo,
+  onStudyAgain,
+  onChangeSelection,
 }: {
   packId: string;
   mode: string;
   items: ReviewItem[];
   emptyText: string;
   backTo: string;
+  onStudyAgain?: () => void;
+  onChangeSelection?: () => void;
 }) {
   const bumpStats = useAppStore((state) => state.bumpStats);
   const [sessionItems, setSessionItems] = useState(items);
@@ -50,9 +54,28 @@ export function StudySession({
         <p className="mt-3">
           {correctCount}/{sessionItems.length} marked correct
         </p>
-        <Link to={backTo} className="mt-4 inline-block text-sky-700 hover:underline">
-          Back
-        </Link>
+        {onStudyAgain !== undefined && onChangeSelection !== undefined ? (
+          <div className="mt-4 flex flex-wrap gap-3">
+            <button
+              type="button"
+              className="rounded bg-emerald-600 px-4 py-2 text-white hover:bg-emerald-700"
+              onClick={onStudyAgain}
+            >
+              Study again
+            </button>
+            <button
+              type="button"
+              className="rounded border border-slate-300 px-4 py-2 hover:bg-slate-50"
+              onClick={onChangeSelection}
+            >
+              Change selection
+            </button>
+          </div>
+        ) : (
+          <Link to={backTo} className="mt-4 inline-block text-sky-700 hover:underline">
+            Back
+          </Link>
+        )}
       </section>
     );
   }

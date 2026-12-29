@@ -1,10 +1,10 @@
-# Study Engine: Spec and Cursor Prompt Pack
+# COE Forge: Spec and Cursor Prompt Pack
 
 Dec 4, 2026 · Brandon
 
 ## Overview
 
-Study Engine is a free, shareable web app for passing IT certification exams, built once and filled with swappable exam packs. CKA ships first; Avi, VCF and the rest of the Golden Kubestronaut path follow as new packs, not new apps.
+COE Forge is a free, shareable web app for passing IT certification exams, built once and filled with swappable exam packs. CKA ships first; Avi, VCF and the rest of the Golden Kubestronaut path follow as new packs, not new apps.
 
 **Goals**
 
@@ -86,6 +86,7 @@ Every screen in the Avi app carries over, and four new modes cover what a hands-
 
 | Screen | What it does | Needs agent | Phase |
 | --- | --- | --- | --- |
+| Study | Pick category, topic, type, status, and count, then start a mixed study session | No | 3 |
 | Dashboard | Streak, daily goal, SRS due count, mastery by domain, next suggested action | No | 2 |
 | Category Overview | Mastery chart and table per domain with Start buttons (the screen in the reference screenshot) | No | 2 |
 | Full Exam | Multiple choice mock for MCQ exams; timed 2 hour lab mock with 17 weighted tasks for CKA | Lab for CKA | 2, 6 |
@@ -130,6 +131,7 @@ packs/cka/
 ```yaml
 id: cka
 name: Certified Kubernetes Administrator
+order: 1
 version: 2026.12.0
 format: performance        # mcq | performance | mixed
 k8sVersion: "1.35"

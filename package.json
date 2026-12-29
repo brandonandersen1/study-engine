@@ -1,5 +1,5 @@
 {
-  "name": "study-engine",
+  "name": "coe-forge",
   "private": true,
   "workspaces": [
     "apps/*",

@@ -13,6 +13,7 @@ export interface PackFile {
   name: string;
   version: string;
   format: PackFormat;
+  order?: number;
   k8sVersion?: string;
   durationMinutes: number;
   passingScore: number;
@@ -95,6 +96,7 @@ export interface CompiledPack {
   name: string;
   version: string;
   format: PackFormat;
+  order?: number;
   k8sVersion?: string;
   durationMinutes: number;
   passingScore: number;
@@ -110,6 +112,7 @@ export interface PackSummary {
   name: string;
   version: string;
   format: PackFormat;
+  order?: number;
   questionCount: number;
   flashcardCount: number;
   labCount: number;

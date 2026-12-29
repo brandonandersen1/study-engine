@@ -3,6 +3,7 @@ export interface PackSummary {
   name: string;
   version: string;
   format: string;
+  order?: number;
   questionCount: number;
   flashcardCount: number;
   labCount: number;
@@ -241,11 +242,13 @@ function parseLesson(value: unknown): Lesson {
 
 function parseSummary(value: unknown): PackSummary {
   const record = object(value, 'Pack summary');
+  const order = optionalNumber(record, 'order', 'Pack summary');
   return {
     id: requiredString(record, 'id', 'Pack summary'),
     name: requiredString(record, 'name', 'Pack summary'),
     version: requiredString(record, 'version', 'Pack summary'),
     format: requiredString(record, 'format', 'Pack summary'),
+    ...(order !== undefined ? { order } : {}),
     questionCount: requiredNumber(record, 'questionCount', 'Pack summary'),
     flashcardCount: requiredNumber(record, 'flashcardCount', 'Pack summary'),
     labCount: requiredNumber(record, 'labCount', 'Pack summary'),
@@ -298,6 +301,17 @@ function requiredNumber(record: Record<string, unknown>, key: string, label: str
     throw new Error(`${label} ${key} must be a number`);
   }
   return value;
+}
+
+function optionalNumber(
+  record: Record<string, unknown>,
+  key: string,
+  label: string,
+): number | undefined {
+  if (!(key in record) || record[key] === undefined) {
+    return undefined;
+  }
+  return requiredNumber(record, key, label);
 }
 
 function array(record: Record<string, unknown>, key: string, label: string): unknown[] {

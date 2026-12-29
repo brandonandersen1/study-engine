@@ -56,6 +56,15 @@ export interface SettingsRecord {
   theme: 'dark' | 'light';
   agentUrl: string;
   unlockAll: boolean;
+  studyByPack: Record<string, StudySelectionRecord>;
+}
+
+export interface StudySelectionRecord {
+  category: string;
+  topic: string;
+  type: string;
+  status: string;
+  count: string;
 }
 
 export const DEFAULT_SETTINGS: SettingsRecord = {
@@ -65,6 +74,7 @@ export const DEFAULT_SETTINGS: SettingsRecord = {
   theme: 'light',
   agentUrl: 'http://127.0.0.1:7420',
   unlockAll: false,
+  studyByPack: {},
 };
 
 export interface ProgressExport {
@@ -87,6 +97,7 @@ export class StudyDatabase extends Dexie {
   settings!: Table<SettingsRecord, string>;
 
   constructor() {
+    // Keep the original database name so existing saved progress survives the rename to COE Forge.
     super('study-engine');
     this.version(1).stores({
       attempts: '++id, itemId, packId, timestamp',
@@ -136,6 +147,7 @@ export async function readSettings(): Promise<SettingsRecord> {
     ...DEFAULT_SETTINGS,
     ...stored,
     unlockAll: stored.unlockAll === true,
+    studyByPack: stored.studyByPack ?? {},
   };
 }
 
@@ -243,7 +255,7 @@ export async function resetProgress(): Promise<void> {
 
 function parseProgressExport(value: unknown): ProgressExport {
   if (!isRecord(value) || value.version !== 1) {
-    throw new Error('Progress file is not a Study Engine export.');
+    throw new Error('Progress file is not a COE Forge export.');
   }
   return {
     version: 1,
@@ -340,7 +352,38 @@ function parseSettings(value: unknown): SettingsRecord {
     theme,
     agentUrl: requiredString(record, 'agentUrl'),
     unlockAll: record.unlockAll === true,
+    studyByPack: parseStudyByPack(record.studyByPack),
   };
+}
+
+function parseStudyByPack(value: unknown): Record<string, StudySelectionRecord> {
+  if (value === undefined || value === null) {
+    return {};
+  }
+  const record = asRecord(value, 'Study selections');
+  const result: Record<string, StudySelectionRecord> = {};
+  for (const [packId, entry] of Object.entries(record)) {
+    if (!isRecord(entry)) {
+      continue;
+    }
+    if (
+      typeof entry.category !== 'string' ||
+      typeof entry.topic !== 'string' ||
+      typeof entry.type !== 'string' ||
+      typeof entry.status !== 'string' ||
+      typeof entry.count !== 'string'
+    ) {
+      continue;
+    }
+    result[packId] = {
+      category: entry.category,
+      topic: entry.topic,
+      type: entry.type,
+      status: entry.status,
+      count: entry.count,
+    };
+  }
+  return result;
 }
 
 function recordArray(value: unknown, label: string): unknown[] {

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { attemptsOnDay, missedItemIds, streakDays } from './progress';
+import { attemptsOnDay, formatStreak, missedItemIds, streakDays } from './progress';
 
 describe('streakDays', () => {
   it('counts back from today when today has an attempt', () => {
@@ -19,6 +19,14 @@ describe('streakDays', () => {
     const now = new Date(2026, 11, 5, 8).getTime();
     const twoDaysAgo = new Date(2026, 11, 3, 20).getTime();
     expect(streakDays([twoDaysAgo], now)).toBe(0);
+  });
+});
+
+describe('formatStreak', () => {
+  it('uses the singular label for one day', () => {
+    expect(formatStreak(1)).toBe('1 day');
+    expect(formatStreak(0)).toBe('0 days');
+    expect(formatStreak(2)).toBe('2 days');
   });
 });
 

@@ -1,10 +1,12 @@
 import { useState, type ReactNode } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
 import { writeSettings } from '../db/db';
+import { formatStreak } from '../lib/progress';
 import type { StudySnapshot } from '../lib/useStudy';
 import { useAppStore } from '../store';
 
 const NAV: { to: string; label: string; end?: boolean }[] = [
+  { to: '/study', label: 'Study' },
   { to: '/', label: 'Dashboard', end: true },
   { to: '/exam/full', label: 'Full Exam' },
   { to: '/category-exam', label: 'Category Exam' },
@@ -39,7 +41,7 @@ export function AppShell({
   const sidebar = (
     <aside className="flex h-full w-56 shrink-0 flex-col bg-[#0c2340] text-slate-100">
       <div className="px-4 pb-3 pt-4">
-        <p className="text-lg font-semibold leading-tight">Study Engine</p>
+        <p className="text-lg font-semibold leading-tight">COE Forge</p>
         <label className="mt-3 block text-xs text-slate-300" htmlFor="pack-switcher">
           Pack
         </label>
@@ -89,7 +91,7 @@ export function AppShell({
         <p>Total Questions: {snapshot.pack.questionCount}</p>
         <p>Domains: {snapshot.pack.domains.length}</p>
         <p>Missed Pool: {snapshot.missedPool}</p>
-        <p className="text-amber-300">Streak: {snapshot.streak} days</p>
+        <p className="text-amber-300">Streak: {formatStreak(snapshot.streak)}</p>
         <p>Daily Goal</p>
         <div className="h-2 overflow-hidden rounded bg-slate-700">
           <div className="h-full bg-sky-400" style={{ width: `${goalPercent}%` }} />

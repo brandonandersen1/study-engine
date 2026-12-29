@@ -14,6 +14,7 @@ import { ReciteScreen } from './screens/recite/ReciteScreen';
 import { ReviewFlaggedScreen } from './screens/review-flagged/ReviewFlaggedScreen';
 import { SettingsScreen } from './screens/settings/SettingsScreen';
 import { SrsReviewScreen } from './screens/srs-review/SrsReviewScreen';
+import { StudyScreen } from './screens/study/StudyScreen';
 import { WeakAreasReportScreen } from './screens/weak-areas/WeakAreasReportScreen';
 import { WeakAreasScreen } from './screens/weak-areas/WeakAreasScreen';
 import { WeakDrillRoute } from './screens/weak-areas/WeakDrillRoute';
@@ -26,13 +27,14 @@ export function App() {
     return <p className="p-6 text-orange-700">{error}</p>;
   }
   if (snapshot === null) {
-    return <p className="p-6 text-slate-600">Loading Study Engine…</p>;
+    return <p className="p-6 text-slate-600">Loading COE Forge…</p>;
   }
 
   return (
     <AppShell snapshot={snapshot} title={screenTitle(location.pathname)}>
       <Routes>
         <Route path="/" element={<DashboardScreen snapshot={snapshot} />} />
+        <Route path="/study" element={<StudyScreen snapshot={snapshot} />} />
         <Route path="/category-exam" element={<CategoryExamScreen snapshot={snapshot} />} />
         <Route path="/exam/full" element={<ExamScreen snapshot={snapshot} mode="full" />} />
         <Route path="/exam/category/:domainId" element={<ExamScreen snapshot={snapshot} mode="category" />} />
@@ -58,6 +60,9 @@ export function App() {
 function screenTitle(pathname: string): string {
   if (pathname === '/') {
     return 'Dashboard';
+  }
+  if (pathname === '/study') {
+    return 'Study';
   }
   if (pathname === '/category-exam') {
     return 'Category Overview & Mastery';
@@ -104,5 +109,5 @@ function screenTitle(pathname: string): string {
   if (pathname === '/settings') {
     return 'Settings';
   }
-  return 'Study Engine';
+  return 'COE Forge';
 }

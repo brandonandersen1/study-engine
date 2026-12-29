@@ -10,6 +10,10 @@ export function attemptsOnDay(timestamps: readonly number[], now: number): numbe
   return timestamps.filter((timestamp) => localDayKey(timestamp) === today).length;
 }
 
+export function formatStreak(days: number): string {
+  return days === 1 ? '1 day' : `${days} days`;
+}
+
 /** Consecutive days with at least one attempt, ending today or yesterday. */
 export function streakDays(timestamps: readonly number[], now: number): number {
   const days = new Set(timestamps.map((timestamp) => localDayKey(timestamp)));

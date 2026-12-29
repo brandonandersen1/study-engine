@@ -15,6 +15,10 @@
       "type": "string",
       "minLength": 1
     },
+    "order": {
+      "type": "integer",
+      "description": "Optional pack list order. Lower numbers come first; ties break by id."
+    },
     "version": {
       "type": "string",
       "pattern": "^\\d+\\.\\d+\\.\\d+$"

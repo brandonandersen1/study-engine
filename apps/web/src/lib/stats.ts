@@ -1,8 +1,10 @@
 import type { Attempt } from '../db/db';
 import {
   displayLevel,
+  itemStatusFromHistory,
   summarizeMastery,
   type DisplayLevel,
+  type ItemStatus,
   type MasteryAttempt,
   type ScoredItemHistory,
   type ScoredKind,
@@ -70,6 +72,14 @@ export function examStats(pack: PackDetail, attempts: readonly Attempt[]): ExamS
 export interface LatestAttempt {
   correct: boolean;
   guessed: boolean;
+}
+
+export function itemStatusById(pack: PackDetail, attempts: readonly Attempt[]): Map<string, ItemStatus> {
+  const statuses = new Map<string, ItemStatus>();
+  for (const item of scoredHistories(pack, attempts)) {
+    statuses.set(item.id, itemStatusFromHistory(item));
+  }
+  return statuses;
 }
 
 export function latestAttemptByItem(

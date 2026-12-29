@@ -50,7 +50,7 @@ export async function compilePacks(options: CompileOptions): Promise<PackIndex> 
   for (const packDir of packDirs) {
     compiled.push(await compilePack(packDir, packsDir, validators));
   }
-  compiled.sort((left, right) => left.id.localeCompare(right.id));
+  compiled.sort(comparePacks);
 
   const index: PackIndex = {
     packs: compiled.map((pack) => ({
@@ -58,6 +58,7 @@ export async function compilePacks(options: CompileOptions): Promise<PackIndex> 
       name: pack.name,
       version: pack.version,
       format: pack.format,
+      ...(pack.order !== undefined ? { order: pack.order } : {}),
       questionCount: pack.questions.length,
       flashcardCount: pack.flashcards.length,
       labCount: pack.labs.length,
@@ -135,6 +136,7 @@ async function compilePack(
     name: pack.name,
     version: pack.version,
     format: pack.format,
+    ...(pack.order !== undefined ? { order: pack.order } : {}),
     ...(pack.k8sVersion !== undefined ? { k8sVersion: pack.k8sVersion } : {}),
     durationMinutes: pack.durationMinutes,
     passingScore: pack.passingScore,
@@ -486,6 +488,15 @@ async function removeStaleJson(outDir: string, keep: Set<string>): Promise<void>
 }
 
 function byId<T extends { id: string }>(left: T, right: T): number {
+  return left.id.localeCompare(right.id);
+}
+
+function comparePacks(left: { id: string; order?: number }, right: { id: string; order?: number }): number {
+  const leftOrder = left.order ?? Number.POSITIVE_INFINITY;
+  const rightOrder = right.order ?? Number.POSITIVE_INFINITY;
+  if (leftOrder !== rightOrder) {
+    return leftOrder - rightOrder;
+  }
   return left.id.localeCompare(right.id);
 }
 
