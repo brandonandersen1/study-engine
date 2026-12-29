@@ -1,0 +1,13 @@
+id: cka-q-0491
+type: mcq
+domain: arch
+competency: kubectl
+prompt: Which jsonpath prints the InternalIP of a node, ignoring its other addresses such as Hostname?
+choices:
+- '{.status.addresses[?(@.address=="InternalIP")].type}'
+- '{.status.addresses[?(@.type=="InternalIP")].address}'
+- '{.status.InternalIP.address}'
+- '{.status.addresses[0].address}'
+answer: 1
+explanation: Node addresses are a list of objects with type and address. A filter on type is safe; index [0] depends on the order the kubelet reports, which is not guaranteed.
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

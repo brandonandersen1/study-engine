@@ -1,0 +1,9 @@
+id: avi-r-0007
+type: recite
+domain: service-engines
+competency: se-ops
+prompt: In the Avi shell, list the Service Engines.
+accept:
+- ^show serviceengine$
+explanation: 'Accepted answer: show serviceengine'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

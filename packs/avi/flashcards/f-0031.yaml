@@ -1,0 +1,6 @@
+id: avi-f-0031
+domain: waf
+competency: waf-policy
+front: WAF policy building blocks
+back: 'WAF profile (settings) attached to a WAF policy. Policy tabs: Settings (mode, paranoia, failure mode), Learning, Allowlist, Positive Security, Application Rules (application signatures), Signatures (pre CRS, CRS, post CRS). One policy per virtual service. Paranoia: low (default), medium, high, extreme.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-waf-guide.html

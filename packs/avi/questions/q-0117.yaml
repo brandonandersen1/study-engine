@@ -1,0 +1,13 @@
+id: avi-q-0117
+type: mcq
+domain: gslb
+competency: gslb-objects
+prompt: What does a GSLB service contain?
+choices:
+- The DNS zone file and the NS records for the parent domain delegation
+- One or more FQDNs plus GSLB pools of members, with algorithms and health monitors
+- A list of Service Engines and the VIPs that they each advertise with BGP
+- The Controller cluster IPs of every site taking part in the federation
+answer: 1
+explanation: A GSLB service maps an FQDN to GSLB pools (groups), each with members such as Avi virtual services or third party IPs.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-gslb-guide.html

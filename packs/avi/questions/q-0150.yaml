@@ -1,0 +1,13 @@
+id: avi-q-0150
+type: mcq
+domain: ssl-tls
+competency: ocsp
+prompt: What does OCSP stapling do?
+choices:
+- The SE caches TLS sessions so that returning clients skip the handshake
+- The Controller renews certificates from the CA before they expire
+- The SE sends the CA signed status in the handshake
+- The SE checks every client certificate against a local CRL file every minute
+answer: 2
+explanation: Stapling speeds up handshakes and improves privacy by delivering the CA's signed status response with the certificate.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

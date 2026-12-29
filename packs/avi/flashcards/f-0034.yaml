@@ -1,0 +1,6 @@
+id: avi-f-0034
+domain: upgrade
+competency: install
+front: Controller day zero
+back: Deploy the OVA with a management IP, open the UI, set admin password, DNS, NTP, backup passphrase and email, then create the cloud (vCenter or NSX). For HA, add two more nodes and a cluster IP.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-installation-guide.html

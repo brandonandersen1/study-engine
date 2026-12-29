@@ -1,0 +1,13 @@
+id: avi-q-0125
+type: mcq
+domain: gslb
+competency: gslb-persistence
+prompt: Which persistence keeps a user on the same GSLB site across DNS lookups for HTTP apps?
+choices:
+- TLS session persistence
+- GSLB site cookie persistence
+- App cookie persistence on the leader
+- Client IP persistence on each local pool
+answer: 1
+explanation: Site cookie persistence uses a cookie to send a returning user to the same site, even if DNS points them elsewhere.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-gslb-guide.html

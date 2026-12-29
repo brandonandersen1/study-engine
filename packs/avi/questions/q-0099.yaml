@@ -1,0 +1,13 @@
+id: avi-q-0099
+type: mcq
+domain: analytics
+competency: logs
+prompt: What is the difference between significant logs and non significant logs?
+choices:
+- Significant logs record problems; others record normal requests
+- Significant logs are L7 only; non significant logs are L4 only in Avi
+- Significant logs come from the Controller; non significant logs come from SEs
+- Significant logs are kept forever; non significant logs are never stored
+answer: 0
+explanation: By default Avi logs significant events (errors, slow responses, policy hits). Non significant (full) logs can be enabled for a period for troubleshooting.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

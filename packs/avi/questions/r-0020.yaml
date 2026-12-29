@@ -1,0 +1,9 @@
+id: avi-r-0020
+type: recite
+domain: automation
+competency: api
+prompt: Write the API request line that gets the pool named web-pool.
+accept:
+- ^GET /api/pool\?name=web-pool$
+explanation: 'Accepted answer: GET /api/pool?name=web-pool'
+docs: https://developer.broadcom.com/xapis/vmware-avi-load-balancer/latest/

@@ -1,0 +1,13 @@
+id: avi-q-0146
+type: mcq
+domain: ssl-tls
+competency: pki
+prompt: What is a PKI profile used for?
+choices:
+- Choosing TLS versions and cipher suites for the client facing side
+- Storing the private keys of every certificate on the Controller
+- Generating new self signed certificates on a schedule for each VS
+- Validating client or server certificates against CAs and CRLs
+answer: 3
+explanation: PKI profiles hold CA certificates and CRL settings so SEs can verify client certificates (mutual TLS) or server certificates.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

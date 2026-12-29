@@ -1,0 +1,9 @@
+id: cka-r-0466
+type: recite
+domain: arch
+competency: kubectl
+prompt: 'List pods in the current namespace with two columns: NAME (the pod name) and NODE (the node it runs on).'
+accept:
+- ^(kubectl|k) get (pods?|po)(?=\s|$)(?=.*\s(-o|--output)[= ]?custom-columns=NAME:\.metadata\.name,NODE:\.spec\.nodeName(\s|$)).*$
+explanation: 'Accepted answer: kubectl get pods -o custom-columns=NAME:.metadata.name,NODE:.spec.nodeName'
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

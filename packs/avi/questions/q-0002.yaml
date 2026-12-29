@@ -1,0 +1,13 @@
+id: avi-q-0002
+type: mcq
+domain: intro
+competency: platform
+prompt: Which component actually forwards and load balances client traffic?
+choices:
+- The analytics engine on the Controller
+- The Controller cluster leader node
+- The Service Engines
+- The vCenter or NSX Manager it integrates with
+answer: 2
+explanation: Service Engines (SEs) are the data plane. The Controller never sits in the traffic path, so a Controller outage does not stop traffic already flowing through SEs.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

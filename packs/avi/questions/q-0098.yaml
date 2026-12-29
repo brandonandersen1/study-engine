@@ -1,0 +1,13 @@
+id: avi-q-0098
+type: mcq
+domain: analytics
+competency: health-score
+prompt: Which profile lets you tune health score thresholds such as the satisfactory response time and anomaly penalty?
+choices:
+- Network profile
+- SE group properties
+- Analytics profile
+- Application profile
+answer: 2
+explanation: The analytics profile sets thresholds for client experience (satisfied or tolerated latency), anomaly penalties, resource penalties and security penalties.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

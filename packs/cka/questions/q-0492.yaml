@@ -1,0 +1,13 @@
+id: cka-q-0492
+type: mcq
+domain: arch
+competency: kubectl
+prompt: You do not know the path to the field you need. What is the fastest way to find it during the exam?
+choices:
+- Search the kube-apiserver logs for the field name
+- Run kubectl get on one object with -o json and read the structure
+- Open the etcd database with etcdctl get
+- Guess a path and keep retrying until jsonpath stops printing errors
+answer: 1
+explanation: Dump one object as JSON (or YAML) and follow the keys down. kubectl explain pod.status also shows field names and types.
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

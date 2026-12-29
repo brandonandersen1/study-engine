@@ -1,0 +1,6 @@
+id: avi-f-0022
+domain: gslb
+competency: gslb-objects
+front: GSLB object model
+back: GSLB service = FQDN(s) + GSLB pools (priority between pools) + members (Avi virtual services or IPs) + member algorithm (round robin, consistent hash, geo, topology) + health monitors + optional site cookie persistence. Answered by DNS virtual services at active sites.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-gslb-guide.html

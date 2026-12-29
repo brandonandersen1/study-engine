@@ -1,0 +1,13 @@
+id: avi-q-0032
+type: mcq
+domain: service-engines
+competency: se-ha
+prompt: In Legacy HA, what does the Distribute Load option do?
+choices:
+- Adds a third SE to the pair so that load is shared across three nodes
+- Makes some virtual services active on each SE so both SEs carry traffic
+- Spreads each virtual service across both SEs with ECMP at the same time
+- Sends health checks from both SEs while only one SE carries traffic
+answer: 1
+explanation: By default the active virtual services sit on one SE. Distribute Load places some on each SE; Auto-redistribute Load makes failback automatic.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

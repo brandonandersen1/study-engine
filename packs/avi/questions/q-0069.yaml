@@ -1,0 +1,13 @@
+id: avi-q-0069
+type: mcq
+domain: lb-components
+competency: persistence
+prompt: What is the default persistence setting on a new pool?
+choices:
+- No persistence
+- Client IP persistence
+- TLS session persistence
+- HTTP cookie persistence
+answer: 0
+explanation: Pools have no persistence by default. You attach an application persistence profile when an app needs session stickiness.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

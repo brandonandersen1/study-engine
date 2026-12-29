@@ -1,0 +1,13 @@
+id: avi-q-0007
+type: mcq
+domain: intro
+competency: platform
+prompt: Where do you go to see a virtual service's health score, metrics and logs?
+choices:
+- The virtual service analytics pages in the Controller UI
+- A separate analytics appliance you deploy
+- The vCenter performance charts for the SE VMs
+- Each Service Engine's local web page
+answer: 0
+explanation: Analytics are built in. Service Engines stream metrics and logs to the Controller, which shows them per virtual service, pool and SE.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

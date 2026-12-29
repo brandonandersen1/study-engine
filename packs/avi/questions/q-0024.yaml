@@ -1,0 +1,13 @@
+id: avi-q-0024
+type: mcq
+domain: controller
+competency: licensing
+prompt: Which statement about Avi licensing editions is accurate?
+choices:
+- Editions only change support response time, not feature access
+- Every feature is available in every edition at no extra cost
+- Some features are allowed only in Enterprise class editions
+- Licensing is set per Service Engine and cannot change after deploy
+answer: 2
+explanation: The API reference marks many fields with the editions that allow them, such as Enterprise and Enterprise with Cloud Services. Check the edition before you plan a feature.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-licensing-guide.html

@@ -1,0 +1,13 @@
+id: avi-q-0019
+type: mcq
+domain: controller
+competency: sizing
+prompt: Why should you avoid changing CPU or memory on one Controller node without rebooting or matching the others?
+choices:
+- The license count is tied to each node's vCPU and becomes invalid
+- The UI only runs on the node with the most memory in the cluster
+- Service Engines only connect to nodes with matching CPU counts
+- Mismatched nodes can lose cluster quorum and cause failures
+answer: 3
+explanation: Controller nodes should be homogeneous. On the fly resource changes without reboots can break the cluster.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

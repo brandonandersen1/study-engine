@@ -1,0 +1,9 @@
+id: cka-r-0468
+type: recite
+domain: arch
+competency: kubectl
+prompt: Print the names of all contexts in your kubeconfig using jsonpath.
+accept:
+- ^(kubectl|k) config view(?=.*\s(-o|--output)[= ]?jsonpath=('\{\.contexts\[\*\]\.name\}'|"\{\.contexts\[\*\]\.name\}"|\{\.contexts\[\*\]\.name\})(\s|$)).*$
+explanation: 'Accepted answer: kubectl config view -o jsonpath=''{.contexts[*].name}'''
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

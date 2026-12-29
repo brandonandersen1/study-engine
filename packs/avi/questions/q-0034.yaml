@@ -1,0 +1,13 @@
+id: avi-q-0034
+type: mcq
+domain: service-engines
+competency: se-ha
+prompt: In the Avi CLI, the HA mode HA_MODE_SHARED corresponds to which UI option?
+choices:
+- Elastic HA Active/Active
+- Elastic HA with distributed placement
+- Legacy HA Active/Standby
+- Elastic HA N+M
+answer: 3
+explanation: HA_MODE_SHARED is N+M, HA_MODE_SHARED_PAIR is Active/Active, and HA_MODE_LEGACY_ACTIVE_STANDBY is legacy HA.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

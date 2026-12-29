@@ -1,0 +1,13 @@
+id: avi-q-0084
+type: mcq
+domain: lb-components
+competency: pool-groups
+prompt: You want 90% of traffic on the current release and 10% on a new release. What do you use?
+choices:
+- Two virtual services with the same VIP
+- A pool group with two pools at ratios 9 and 1
+- A GSLB service with two sites
+- One pool with a 10% health monitor
+answer: 1
+explanation: Pool group members at the same priority share traffic by ratio, which makes canary releases simple.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

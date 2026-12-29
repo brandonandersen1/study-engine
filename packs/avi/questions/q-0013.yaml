@@ -1,0 +1,13 @@
+id: avi-q-0013
+type: mcq
+domain: controller
+competency: cluster
+prompt: What happens to the Controller cluster IP when the leader fails?
+choices:
+- It stays down until an admin reassigns it by hand
+- It is deleted and must be recreated from the cluster settings
+- It moves to a Service Engine so that the UI stays reachable
+- It moves to the new leader, which starts advertising it
+answer: 3
+explanation: The cluster IP is a shared management address that follows the leader. The new leader begins ARPing for it.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

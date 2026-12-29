@@ -1,0 +1,13 @@
+id: avi-q-0112
+type: mcq
+domain: gslb
+competency: gslb-sites
+prompt: Which site becomes the GSLB leader?
+choices:
+- Any passive site chosen by election
+- The site with the lowest latency to clients
+- The Avi site where GSLB is first configured
+- The site with the most Service Engines
+answer: 2
+explanation: The site on which the admin first defines the GSLB configuration is the leader. Other Avi sites join as followers.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-gslb-guide.html

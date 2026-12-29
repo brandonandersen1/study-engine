@@ -1,0 +1,9 @@
+id: avi-r-0001
+type: recite
+domain: controller
+competency: cli
+prompt: On the Controller's bash prompt, what do you type to enter the Avi shell (the Avi CLI)?
+accept:
+- ^shell$
+explanation: 'Accepted answer: shell (then log in with an Avi admin user)'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

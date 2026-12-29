@@ -1,0 +1,13 @@
+id: avi-q-0187
+type: mcq
+domain: automation
+competency: api
+prompt: With session based API authentication, what must a client send on POST, PUT and DELETE calls after logging in?
+choices:
+- The SE management IP as the Host header of each API request
+- The admin password in a query parameter on every single request
+- The X-CSRFToken header with the csrftoken value, plus a Referer header
+- A new POST /login request before every call that changes config
+answer: 2
+explanation: POST /login returns sessionid and csrftoken cookies. Write calls must include X-CSRFToken (and Referer) for CSRF protection.
+docs: https://developer.broadcom.com/xapis/vmware-avi-load-balancer/latest/

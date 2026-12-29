@@ -1,0 +1,13 @@
+id: avi-q-0109
+type: mcq
+domain: analytics
+competency: logs
+prompt: Why might a request not appear in the logs at all?
+choices:
+- Logs only appear after the virtual service has been restarted
+- The log was too large for the SE to forward to the Controller
+- It was a normal transaction and only significant logs are enabled
+- Avi never logs successful requests under any settings
+answer: 2
+explanation: Without non significant logging, successful normal transactions are summarized in metrics but not kept as individual logs.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

@@ -1,0 +1,9 @@
+id: avi-r-0005
+type: recite
+domain: service-engines
+competency: se-ops
+prompt: From the Avi shell, open a shell on the Service Engine named se-1.
+accept:
+- ^attach serviceengine se-1$
+explanation: 'Accepted answer: attach serviceengine se-1'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

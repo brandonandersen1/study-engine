@@ -1,0 +1,6 @@
+id: cka-f-0418
+domain: arch
+competency: kubectl
+front: jsonpath building blocks
+back: '{.items[*].metadata.name} every item. {.items[0]} first, {.items[-1:]} last. {.items[?(@.status.phase=="Running")]} filter. {range .items[*]}...{"\n"}{end} one line per item. {.data.tls\.crt} escape dots in keys. Wrap the template in single quotes.'
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

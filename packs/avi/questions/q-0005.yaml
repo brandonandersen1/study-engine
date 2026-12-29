@@ -1,0 +1,13 @@
+id: avi-q-0005
+type: mcq
+domain: intro
+competency: platform
+prompt: Which object represents the IP address and port that clients connect to?
+choices:
+- Health monitor
+- Service Engine group
+- Virtual service
+- Pool
+answer: 2
+explanation: 'A virtual service (VS) is the client facing listener: a VIP (VsVip object) plus one or more service ports, with profiles and policies attached. It sends traffic to a pool of servers.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

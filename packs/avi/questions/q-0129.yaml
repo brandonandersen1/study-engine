@@ -1,0 +1,13 @@
+id: avi-q-0129
+type: mcq
+domain: kubernetes
+competency: ako
+prompt: Where do the Service Engines run in an AKO deployment?
+choices:
+- As a sidecar next to each application pod
+- Inside the AKO pod
+- As pods on every worker node
+- Outside the cluster
+answer: 3
+explanation: SEs are deployed by the Avi cloud (such as vCenter or NSX) outside the cluster. AKO only configures the Controller.
+docs: https://github.com/vmware/load-balancer-and-ingress-services-for-kubernetes

@@ -1,0 +1,9 @@
+id: avi-r-0017
+type: recite
+domain: waf
+competency: waf-policy
+prompt: In the Avi shell, show the WAF policy named web-waf (for example to check the auto_update_crs flag).
+accept:
+- ^show wafpolicy web-waf$
+explanation: 'Accepted answer: show wafpolicy web-waf'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-waf-guide.html

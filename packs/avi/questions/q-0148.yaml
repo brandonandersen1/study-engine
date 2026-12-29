@@ -1,0 +1,13 @@
+id: avi-q-0148
+type: mcq
+domain: ssl-tls
+competency: hsts
+prompt: What does enabling HSTS on the HTTP application profile do?
+choices:
+- Encrypts traffic between the SE and the pool servers again
+- Redirects every HTTP request to HTTPS on the SE automatically
+- Blocks clients that do not support TLS 1.3 from connecting
+- Tells browsers to use only HTTPS for the site for a set time
+answer: 3
+explanation: HSTS adds the Strict-Transport-Security header. HTTP to HTTPS redirect is a separate option.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

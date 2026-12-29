@@ -1,0 +1,13 @@
+id: avi-q-0052
+type: mcq
+domain: clouds
+competency: cloud-types
+prompt: What does an IPAM profile in a cloud do?
+choices:
+- Maps client IPs to geographic locations for GSLB routing
+- Reserves the management IPs for the three Controller nodes
+- Assigns IP addresses to pool servers when they boot up
+- Allocates VIP addresses automatically from configured networks
+answer: 3
+explanation: An IPAM profile (Avi internal or a third party such as Infoblox) hands out VIPs so new virtual services do not need a manually picked address.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

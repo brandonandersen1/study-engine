@@ -1,0 +1,17 @@
+id: avi-q-0004
+type: multi
+domain: intro
+competency: platform
+prompt: Which functions belong to the Avi Controller? (Select all that apply.)
+choices:
+- Terminating client TLS sessions for virtual services
+- Collecting metrics and logs for analytics
+- Creating and placing Service Engines through cloud integrations
+- Storing configuration and pushing it to Service Engines
+- Forwarding packets between clients and pool servers
+answer:
+- 1
+- 2
+- 3
+explanation: 'The Controller is the management and control plane: configuration, orchestration, placement and analytics. TLS termination and forwarding happen on Service Engines.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

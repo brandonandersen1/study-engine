@@ -1,0 +1,17 @@
+id: avi-q-0051
+type: multi
+domain: clouds
+competency: cloud-types
+prompt: Which credentials or connections does an NSX cloud need? (Select all that apply.)
+choices:
+- A dedicated physical NIC for each Service Engine
+- vCenter credentials for the compute managers
+- NSX Manager credentials
+- The ESXi root password on every host
+- A management network for SE to Controller traffic
+answer:
+- 1
+- 2
+- 4
+explanation: The NSX cloud talks to NSX Manager for networking and to the vCenter compute managers to deploy SE VMs. SEs need management connectivity to the Controller.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-installation-guide.html

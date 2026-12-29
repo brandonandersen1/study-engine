@@ -1,0 +1,13 @@
+id: avi-q-0039
+type: mcq
+domain: service-engines
+competency: se-sizing
+prompt: Which setting most directly raises the throughput a single SE can handle?
+choices:
+- More vCPUs per SE
+- More virtual services per SE
+- More disk per SE
+- More memory per SE
+answer: 0
+explanation: SE throughput scales with vCPU (data path cores). Memory matters for connections and features like caching, and disk mostly for logs.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

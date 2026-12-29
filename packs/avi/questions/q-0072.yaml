@@ -1,0 +1,17 @@
+id: avi-q-0072
+type: multi
+domain: lb-components
+competency: persistence
+prompt: Which are Avi application persistence types? (Select all that apply.)
+choices:
+- SNMP community string
+- Destination MAC address
+- HTTP cookie
+- Client IP address
+- Custom HTTP header
+answer:
+- 2
+- 3
+- 4
+explanation: Avi supports HTTP cookie, app cookie, client IP, custom HTTP header and TLS persistence, plus GSLB site cookie persistence.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

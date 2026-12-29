@@ -1,0 +1,10 @@
+id: cka-r-0459
+type: recite
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: Search the kubelet's logs for CNI errors and show the last 10 matching lines.
+accept:
+- ^(sudo )?journalctl (-u kubelet|--unit[= ]kubelet)( --no-pager)? ?\| ?grep -i cni ?\| ?tail( -n)? -?10$
+- ^(sudo )?journalctl (-u kubelet|--unit[= ]kubelet)( --no-pager)? ?\| ?grep -i cni ?\| ?tail$
+explanation: 'Accepted answer: journalctl -u kubelet | grep -i cni | tail -10'
+docs: https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/

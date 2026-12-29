@@ -1,0 +1,13 @@
+id: avi-q-0070
+type: mcq
+domain: lb-components
+competency: persistence
+prompt: Which persistence type has the SE insert its own cookie into the response?
+choices:
+- App cookie persistence
+- Custom HTTP header persistence
+- HTTP cookie persistence
+- Client IP persistence
+answer: 2
+explanation: HTTP cookie persistence inserts an Avi cookie with an encrypted server reference. App cookie persistence uses a cookie the application already sets.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

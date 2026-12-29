@@ -1,0 +1,6 @@
+id: avi-f-0017
+domain: lb-components
+competency: pool-groups
+front: Pool group uses
+back: 'Priority: backup pool takes over when the higher priority pool has no healthy servers. Ratio: canary or blue/green splits such as 9 to 1. A virtual service can point at a pool group instead of a pool.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

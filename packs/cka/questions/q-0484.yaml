@@ -1,0 +1,13 @@
+id: cka-q-0484
+type: mcq
+domain: networking
+competency: ingress
+prompt: Which requirement is the clearest sign that you need an Ingress rather than just a Service?
+choices:
+- Give one app a port that is open on every node so outside users can reach it
+- Make the database reachable from other namespaces using its fully qualified name
+- Route shop.example.com/cart and /pay to two Services via one entry point
+- Let the frontend pods reach the backend pods by DNS name inside the cluster
+answer: 2
+explanation: An Ingress adds HTTP routing by host and path, often with TLS, in front of several Services through one controller. In cluster access is a ClusterIP Service, and a single app on a node port is a NodePort Service.
+docs: https://kubernetes.io/docs/concepts/services-networking/ingress/

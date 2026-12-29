@@ -1,0 +1,13 @@
+id: avi-q-0166
+type: mcq
+domain: waf
+competency: waf-modes
+prompt: What does mode delegation allow?
+choices:
+- Individual rules or groups to use a different mode than the policy
+- Tenants to override the WAF policy of the admin tenant
+- Kubernetes users to change the WAF mode through AKO only
+- The WAF to hand off inspection to an external WAF appliance
+answer: 0
+explanation: With delegation, a policy in detection can run selected rules in enforcement (partial detection), for a gradual rollout.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-waf-guide.html

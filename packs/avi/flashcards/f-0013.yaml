@@ -1,0 +1,6 @@
+id: avi-f-0013
+domain: lb-components
+competency: algorithms
+front: Avi load balancing algorithms
+back: 'Least connections (default), round robin, fastest response, consistent hash (key: source IP, URI, header and more), least load, fewer servers, fewer tasks, core affinity. Server ratio weights the choice.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

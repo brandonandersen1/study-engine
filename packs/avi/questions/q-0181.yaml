@@ -1,0 +1,13 @@
+id: avi-q-0181
+type: mcq
+domain: upgrade
+competency: backup-restore
+prompt: Where can scheduled Controller configuration backups be stored?
+choices:
+- Only on Service Engine disks
+- Only on the pool servers
+- Only inside vCenter snapshots
+- Controller and remote server
+answer: 3
+explanation: The backup scheduler keeps local copies and can push backups to a remote location with SCP or SFTP.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

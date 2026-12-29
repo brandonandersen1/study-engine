@@ -1,0 +1,13 @@
+id: cka-q-0475
+type: mcq
+domain: troubleshooting
+competency: pod-troubleshooting
+prompt: 'App pods are Pending with: 1 node(s) had untolerated taint {node.kubernetes.io/not-ready: }. What is the right next step?'
+choices:
+- Fix why the node is NotReady; the taint then clears on its own
+- Remove the taint with kubectl taint so the scheduler can place the pods
+- Raise the pods' CPU requests so the scheduler picks a different node
+- Add a toleration for node.kubernetes.io/not-ready to the app's pod spec
+answer: 0
+explanation: 'The node lifecycle controller adds the not-ready taint because the node reports NotReady. It''s a symptom: removing it or tolerating it would put pods on a broken node. Run kubectl get nodes and troubleshoot the node.'
+docs: https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/#taint-nodes-by-condition

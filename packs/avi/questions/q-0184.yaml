@@ -1,0 +1,13 @@
+id: avi-q-0184
+type: mcq
+domain: automation
+competency: api
+prompt: Which statement about the Avi REST API is true?
+choices:
+- The API only covers virtual services and pools, not infrastructure
+- The API is read only; changes must be made in the UI or the CLI
+- Everything you can do in the UI or CLI is available through the REST API
+- The API is served by each Service Engine, not by the Controller
+answer: 2
+explanation: The UI and CLI are themselves API clients. Use --api-detail in the CLI to see the call behind a command.
+docs: https://developer.broadcom.com/xapis/vmware-avi-load-balancer/latest/

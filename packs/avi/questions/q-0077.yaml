@@ -1,0 +1,13 @@
+id: avi-q-0077
+type: mcq
+domain: lb-components
+competency: health
+prompt: What does an external health monitor let you do?
+choices:
+- Ask vCenter whether the server VM is powered on
+- Run a custom script from the SE to decide server health
+- Check servers from the Controller instead of SEs
+- Use a monitor on another load balancer
+answer: 1
+explanation: External monitors run a script (such as a shell or Python script) for checks that built in monitors cannot do.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

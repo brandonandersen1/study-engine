@@ -1,0 +1,13 @@
+id: avi-q-0138
+type: mcq
+domain: kubernetes
+competency: vks
+prompt: In vSphere Kubernetes Service (VKS), how does AKO get deployed?
+choices:
+- It runs on the NSX Edge nodes that serve the Supervisor networks
+- Automatically with the Supervisor, then it registers
+- It is built into the Avi Controller, so nothing runs in the cluster
+- Every developer installs it by hand in each guest cluster from Helm
+answer: 1
+explanation: With VKS, AKO integrates with the Supervisor, registers with the Avi Controller over its REST API, and configures virtual services as clusters come online.
+docs: https://github.com/vmware/load-balancer-and-ingress-services-for-kubernetes

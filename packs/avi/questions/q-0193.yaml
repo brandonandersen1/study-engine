@@ -1,0 +1,13 @@
+id: avi-q-0193
+type: mcq
+domain: automation
+competency: api
+prompt: Which CLI option shows the API request behind a single command?
+choices:
+- --api-detail
+- --verbose-api
+- --json
+- --debug
+answer: 0
+explanation: Append --api-detail to any Avi shell command to print the REST call, which helps you write automation.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

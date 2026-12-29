@@ -1,0 +1,9 @@
+id: avi-r-0019
+type: recite
+domain: automation
+competency: api
+prompt: Write the HTTP header that pins your API client to version 32.1.1.
+accept:
+- '^X-Avi-Version: ?32\.1\.1$'
+explanation: 'Accepted answer: X-Avi-Version: 32.1.1'
+docs: https://developer.broadcom.com/xapis/vmware-avi-load-balancer/latest/

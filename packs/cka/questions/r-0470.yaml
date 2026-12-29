@@ -1,0 +1,9 @@
+id: cka-r-0470
+type: recite
+domain: arch
+competency: kubectl
+prompt: List all PVs sorted by capacity, showing only NAME and CAPACITY columns.
+accept:
+- ^(kubectl|k) get pv(?=\s)(?=.*\s--sort-by[= ]'?\{?\.spec\.capacity\.storage\}?'?(\s|$))(?=.*\s(-o|--output)[= ]?custom-columns=NAME:\.metadata\.name,CAPACITY:\.spec\.capacity\.storage(\s|$)).*$
+explanation: 'Accepted answer: kubectl get pv --sort-by=.spec.capacity.storage -o custom-columns=NAME:.metadata.name,CAPACITY:.spec.capacity.storage'
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

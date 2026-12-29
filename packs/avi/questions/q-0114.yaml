@@ -1,0 +1,13 @@
+id: avi-q-0114
+type: mcq
+domain: gslb
+competency: gslb-sites
+prompt: What is the difference between an active and a passive follower site?
+choices:
+- Active sites get the GSLB config and can run GSLB DNS; passive sites cannot
+- Active sites have three Controller nodes; passive sites have a single Controller
+- Active sites host the apps; passive sites only answer DNS queries for the leader
+- Active sites run in AWS or Azure; passive sites always run on premises in vSphere
+answer: 0
+explanation: A passive follower does not run GSLB DNS and does not get the GSLB config. Its virtual services can still be GSLB members, monitored from active sites.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-gslb-guide.html

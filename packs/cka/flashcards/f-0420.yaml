@@ -1,0 +1,6 @@
+id: cka-f-0420
+domain: arch
+competency: kubectl
+front: Find a field path fast
+back: kubectl get <kind> <name> -o json (or -o yaml) and follow the keys down. kubectl explain pod.spec.containers shows fields and types. Test your template on one object first, then add .items[*] for the whole list.
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

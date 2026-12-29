@@ -1,0 +1,13 @@
+id: avi-q-0014
+type: mcq
+domain: controller
+competency: cluster
+prompt: What is required to use a Controller cluster IP?
+choices:
+- A load balancer in front of the three Controller nodes
+- A dedicated Service Engine group for management traffic
+- Controller nodes spread across three different subnets
+- All three Controller nodes in the same subnet
+answer: 3
+explanation: The cluster IP floats between nodes with ARP, so the nodes must share a subnet. Nodes in separate subnets can still form a cluster but cannot use a cluster IP.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

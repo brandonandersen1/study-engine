@@ -1,0 +1,6 @@
+id: avi-f-0010
+domain: clouds
+competency: cloud-types
+front: Cloud types to know
+back: 'vCenter (write access: Controller deploys SEs; no access: you deploy). NSX cloud: Controller talks to NSX Manager plus vCenter, places SEs on NSX segments, standard for VCF. No Orchestrator: manual SEs anywhere. Public clouds (AWS, Azure, GCP) and Linux Server also exist. A cloud holds SE groups, networks, IPAM and DNS profiles, and VRFs.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-installation-guide.html

@@ -1,0 +1,13 @@
+id: avi-q-0091
+type: mcq
+domain: lb-components
+competency: profiles
+prompt: Which feature lets the SE reuse server side connections for many client requests?
+choices:
+- TCP fast path in the network profile
+- Consistent hash on the pool
+- Connection multiplexing
+- Client IP persistence on the pool
+answer: 2
+explanation: Multiplexing pools server connections to cut connection setup on servers. It needs an L7 HTTP profile with TCP proxy.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

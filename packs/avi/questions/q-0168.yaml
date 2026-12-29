@@ -1,0 +1,13 @@
+id: avi-q-0168
+type: mcq
+domain: waf
+competency: waf-policy
+prompt: What is the default WAF failure mode?
+choices:
+- Fail over to a backup policy
+- 'Fail closed: traffic is blocked if the WAF cannot inspect it'
+- 'Fail open: traffic passes if the WAF cannot inspect it'
+- Redirect to an error page
+answer: 2
+explanation: The default failure mode is open so an inspection problem does not cause an outage. Fail closed is available for strict needs.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-waf-guide.html

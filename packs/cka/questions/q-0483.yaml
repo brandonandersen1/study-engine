@@ -1,0 +1,13 @@
+id: cka-q-0483
+type: mcq
+domain: networking
+competency: service-types
+prompt: 'A task says: expose the webapp so users outside the cluster can reach it on port 30081. No host name or URL path is mentioned. What do you create?'
+choices:
+- A hostPort of 30081 in the Deployment plus an Ingress controller
+- A NodePort Service with nodePort 30081 selecting the webapp pods
+- A ClusterIP Service on port 30081, then curl it from your laptop
+- An Ingress for the webapp, since outside access always needs one
+answer: 1
+explanation: External access alone does not need an Ingress. A NodePort Service opens the same port (30000 to 32767) on every node and forwards to the selected pods. Reach for an Ingress when the task routes HTTP by host name or path.
+docs: https://kubernetes.io/docs/concepts/services-networking/service/

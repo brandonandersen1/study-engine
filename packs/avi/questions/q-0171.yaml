@@ -1,0 +1,13 @@
+id: avi-q-0171
+type: mcq
+domain: waf
+competency: security
+prompt: Which object blocks or allows clients by IP address, IP group or geo at L3/L4?
+choices:
+- A network security policy
+- The pool's health monitor
+- The WAF positive security group
+- The SSL profile
+answer: 0
+explanation: Network security policies act on connections (IP, port, IP groups, geo, IP reputation) before L7 processing.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

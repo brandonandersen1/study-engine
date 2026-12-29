@@ -1,0 +1,10 @@
+id: avi-r-0015
+type: recite
+domain: kubernetes
+competency: ako
+prompt: View the logs of the AKO pod (ako-0) in the avi-system namespace.
+accept:
+- ^(kubectl|k) logs (pod/)?ako-0(?=.*\s(-n|--namespace)[= ]?avi-system(\s|$)).*$
+- ^(kubectl|k) (-n|--namespace)[= ]?avi-system logs (pod/)?ako-0.*$
+explanation: 'Accepted answer: kubectl logs ako-0 -n avi-system'
+docs: https://github.com/vmware/load-balancer-and-ingress-services-for-kubernetes

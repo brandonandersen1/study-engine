@@ -1,0 +1,13 @@
+id: avi-q-0037
+type: mcq
+domain: service-engines
+competency: se-group
+prompt: A virtual service needs more capacity than one SE can give. What does Avi do?
+choices:
+- Splits the pool into two virtual services with separate VIPs
+- Scales the virtual service out to more SEs in the same SE group
+- Moves the virtual service to a larger SE group in a different cloud
+- Adds vCPUs to the running SE without any interruption to traffic
+answer: 1
+explanation: Scale out places the VS on additional SEs. A primary SE owns the VIP and distributes flows to secondary SEs, or BGP ECMP can spread traffic across SEs.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

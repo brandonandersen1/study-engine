@@ -1,0 +1,13 @@
+id: avi-q-0179
+type: mcq
+domain: upgrade
+competency: upgrade-flow
+prompt: What is the purpose of the rollback option after an upgrade?
+choices:
+- Restore a configuration backup taken more than a year ago
+- Downgrade only the pool servers to their earlier release
+- Undo the last configuration change on a single virtual service
+- Return to the previous version if the new one causes problems
+answer: 3
+explanation: Avi keeps the previous version so you can roll the Controller or SE groups back after an upgrade.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

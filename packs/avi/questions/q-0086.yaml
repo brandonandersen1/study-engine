@@ -1,0 +1,13 @@
+id: avi-q-0086
+type: mcq
+domain: lb-components
+competency: vs
+prompt: What is a VsVip object?
+choices:
+- A Service Engine that owns the VIP in legacy active/standby mode
+- A virtual service that only redirects HTTP traffic to HTTPS on port 443
+- The VIP definition that one or more virtual services use
+- A shared Controller IP used by GSLB sites to talk to each other
+answer: 2
+explanation: The VsVip holds the IP addresses. Several virtual services can share one VsVip, for example port 80 and 443 services on the same address.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

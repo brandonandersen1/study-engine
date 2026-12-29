@@ -1,0 +1,13 @@
+id: avi-q-0082
+type: mcq
+domain: lb-components
+competency: profiles
+prompt: Which application profile setting adds the client's IP to requests sent to servers?
+choices:
+- HTTP/2 enable
+- Connection multiplexing
+- Request body buffering
+- X-Forwarded-For
+answer: 3
+explanation: Since SEs SNAT traffic, servers see the SE IP. Inserting X-Forwarded-For passes the original client IP in a header.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

@@ -1,0 +1,6 @@
+id: avi-f-0023
+domain: gslb
+competency: gslb-dns
+front: GSLB DNS setup
+back: Create a DNS virtual service on a dedicated SE group at each active site that hosts DNS, add it to the site's GSLB settings, then delegate the GSLB subdomain from your parent DNS to those DNS VIPs.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-gslb-guide.html

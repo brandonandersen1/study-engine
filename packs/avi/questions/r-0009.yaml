@@ -1,0 +1,9 @@
+id: avi-r-0009
+type: recite
+domain: lb-components
+competency: vs
+prompt: In the Avi shell, show the virtual service named web-vs.
+accept:
+- ^show virtualservice web-vs$
+explanation: 'Accepted answer: show virtualservice web-vs'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

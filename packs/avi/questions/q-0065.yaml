@@ -1,0 +1,13 @@
+id: avi-q-0065
+type: mcq
+domain: lb-components
+competency: algorithms
+prompt: Which algorithm is best when you need the same client to land on the same server without persistence state, for example for a cache?
+choices:
+- Round robin
+- Consistent hash
+- Least connections
+- Fewest servers
+answer: 1
+explanation: Consistent hash maps a key (such as source IP, URI or a header) to a server, and keeps most mappings stable when servers are added or removed.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

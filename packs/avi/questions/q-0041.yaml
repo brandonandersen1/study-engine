@@ -1,0 +1,13 @@
+id: avi-q-0041
+type: mcq
+domain: service-engines
+competency: se-net
+prompt: What are the two kinds of SE network interfaces?
+choices:
+- One interface that carries both management and data traffic only
+- Two management interfaces in active/standby and no data interfaces
+- One management interface plus data interfaces for VIPs and servers
+- Data interfaces only; SEs are managed through the vCenter console
+answer: 2
+explanation: Each SE has a management NIC to reach the Controller and one or more data NICs (vNICs) that connect to VIP and server networks.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

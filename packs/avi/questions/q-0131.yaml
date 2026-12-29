@@ -1,0 +1,13 @@
+id: avi-q-0131
+type: mcq
+domain: kubernetes
+competency: ako
+prompt: A Kubernetes Service of type LoadBalancer is created. What does AKO build in Avi?
+choices:
+- An L4 virtual service
+- A new SE group for the namespace
+- An L7 virtual service with an SNI parent and child
+- A GSLB service for the cluster
+answer: 0
+explanation: LoadBalancer Services become Layer 4 virtual services. Ingresses and Routes become L7 virtual services.
+docs: https://github.com/vmware/load-balancer-and-ingress-services-for-kubernetes

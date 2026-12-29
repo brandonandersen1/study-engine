@@ -1,0 +1,13 @@
+id: avi-q-0045
+type: mcq
+domain: service-engines
+competency: se-ops
+prompt: Where are Service Engine process logs found on the SE?
+choices:
+- /opt/avi/log
+- /opt/vmware/se/log
+- /etc/avi/logs
+- /var/log/avi-se
+answer: 0
+explanation: Both Controller and SE keep Avi process logs under /opt/avi/log. The SE Linux CLI has no show commands; use the Controller's Avi shell for object state.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

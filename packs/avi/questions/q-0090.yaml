@@ -1,0 +1,13 @@
+id: avi-q-0090
+type: mcq
+domain: lb-components
+competency: vs
+prompt: Which object do you attach to a virtual service to make several service ports share the same VIP?
+choices:
+- A separate SE group for each port
+- Multiple service ports on the VS
+- A second VsVip for each additional port you need
+- A pool group with one pool per port
+answer: 1
+explanation: One virtual service can listen on several service ports; each can be set for SSL. A common pattern is 443 with SSL plus 80 that redirects to HTTPS.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

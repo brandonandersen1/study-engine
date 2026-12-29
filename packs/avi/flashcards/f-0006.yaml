@@ -1,0 +1,6 @@
+id: avi-f-0006
+domain: service-engines
+competency: se-ha
+front: Avi SE HA modes at a glance
+back: 'Elastic N+M (default, HA_MODE_SHARED): VS on 1 SE, buffer M SEs of spare capacity, compact placement, most efficient. Elastic Active/Active (HA_MODE_SHARED_PAIR): each VS on 2+ SEs (Minimum Scale per VS = 2). Legacy Active/Standby: exactly 2 SEs, appliance style, fastest failover, Distribute Load optional, floating IP optional.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

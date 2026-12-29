@@ -1,0 +1,13 @@
+id: avi-q-0021
+type: mcq
+domain: controller
+competency: tenancy
+prompt: What does a tenant provide in Avi?
+choices:
+- Isolated config objects with scoped admin roles
+- A license pool that caps throughput per application
+- A separate Controller cluster for each business unit
+- A dedicated cloud connector for each vCenter instance
+answer: 0
+explanation: Tenants separate configuration such as virtual services and pools. Users get roles per tenant. SE groups can be shared from the admin tenant or kept per tenant depending on settings.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

@@ -1,0 +1,13 @@
+id: avi-q-0120
+type: mcq
+domain: gslb
+competency: gslb-algorithms
+prompt: When are topology policies on the DNS virtual service used?
+choices:
+- For every GSLB service hosted by that DNS virtual service
+- Only for GSLB services that use the topology based algorithm
+- Only when the leader is down
+- Only for passive sites
+answer: 1
+explanation: Topology policies are consulted only for GSLB services set to the topology algorithm; other algorithms ignore them.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-gslb-guide.html

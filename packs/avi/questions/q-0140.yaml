@@ -1,0 +1,13 @@
+id: avi-q-0140
+type: mcq
+domain: ssl-tls
+competency: ssl-termination
+prompt: Where is TLS terminated for an HTTPS virtual service in Avi?
+choices:
+- On the Controller
+- On vCenter
+- On the Service Engine
+- On the pool servers only
+answer: 2
+explanation: SEs terminate TLS using the certificate on the virtual service, then can send traffic to servers in clear text or re-encrypted.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

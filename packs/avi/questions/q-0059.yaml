@@ -1,0 +1,13 @@
+id: avi-q-0059
+type: mcq
+domain: clouds
+competency: cloud-types
+prompt: What does write access mode require that no access mode does not?
+choices:
+- A separate Controller cluster dedicated to each vSphere cluster
+- vCenter credentials with permissions to deploy and modify VMs and networks
+- A manually deployed SE OVA in every data network you plan to use
+- An NSX Manager connection, even in vSphere only environments
+answer: 1
+explanation: Write access needs a vCenter user with the right privileges so the Controller can create SE VMs and plug their NICs.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-installation-guide.html

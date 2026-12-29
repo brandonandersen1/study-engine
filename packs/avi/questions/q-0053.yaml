@@ -1,0 +1,13 @@
+id: avi-q-0053
+type: mcq
+domain: clouds
+competency: cloud-types
+prompt: What does a DNS profile attached to a cloud do?
+choices:
+- Registers virtual service FQDNs in DNS when the virtual service is created
+- Forwards Controller DNS lookups to the vCenter name servers
+- Answers GSLB queries for every site in the federation automatically
+- Resolves pool server names into IPs each time a request arrives
+answer: 0
+explanation: With a DNS profile, giving a virtual service an FQDN creates the DNS record automatically, either in Avi DNS or in a third party DNS.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

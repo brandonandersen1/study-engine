@@ -1,0 +1,13 @@
+id: avi-q-0136
+type: mcq
+domain: kubernetes
+competency: ako
+prompt: Which AKO custom resource lets you place a cluster's virtual services on a particular SE group and VIP network?
+choices:
+- GlobalDeploymentPolicy
+- AviInfraSetting
+- HostRule
+- HTTPRule
+answer: 1
+explanation: AviInfraSetting, referenced from an IngressClass or Gateway, selects SE group, VIP networks and other infrastructure settings.
+docs: https://github.com/vmware/load-balancer-and-ingress-services-for-kubernetes

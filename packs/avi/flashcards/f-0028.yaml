@@ -1,0 +1,6 @@
+id: avi-f-0028
+domain: ssl-tls
+competency: hsts
+front: HTTPS hardening settings
+back: 'Application profile: HTTP to HTTPS redirect (needs port 80 on the VS), HSTS header, secure cookies. SSL profile: modern TLS versions and ciphers to avoid a security penalty. Certificates: dual RSA and ECC, OCSP stapling, expiry alerts.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

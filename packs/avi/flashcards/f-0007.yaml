@@ -1,0 +1,6 @@
+id: avi-f-0007
+domain: service-engines
+competency: se-group
+front: What lives in a Service Engine group
+back: SE size (vCPU, memory, disk), HA mode, buffer SEs, max SEs, virtual services per SE, placement (compact or distributed), host and datastore scope, scale out limits. All SEs in a group share these settings; a virtual service is placed on one group.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

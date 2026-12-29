@@ -1,0 +1,13 @@
+id: avi-q-0147
+type: mcq
+domain: ssl-tls
+competency: pki
+prompt: You need clients to present a certificate before reaching the app. What do you configure?
+choices:
+- HSTS on the application profile
+- An IP reputation policy
+- Client cert validation with a PKI profile
+- A second SSL profile on the pool with stricter ciphers
+answer: 2
+explanation: Mutual TLS uses client certificate validation set to require, with a PKI profile that trusts the issuing CA.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

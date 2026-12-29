@@ -1,0 +1,13 @@
+id: avi-q-0083
+type: mcq
+domain: lb-components
+competency: pool-groups
+prompt: What is a pool group?
+choices:
+- A group of SEs dedicated to running pools for one tenant
+- A health monitor that checks several pools in one probe
+- A set of pools with priorities and ratios, used like a pool
+- A set of virtual services that share one VIP address and port
+answer: 2
+explanation: Pool groups enable priority based failover (backup pools), blue/green or canary splits with ratios, and A/B testing.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

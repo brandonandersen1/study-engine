@@ -1,0 +1,13 @@
+id: avi-q-0192
+type: mcq
+domain: automation
+competency: api
+prompt: Where can you browse the Avi API on a Controller?
+choices:
+- In the vCenter MOB
+- On each Service Engine's management IP
+- Swagger docs on the Controller
+- Only in a PDF shipped with the OVA
+answer: 2
+explanation: The Controller hosts interactive API docs. The same reference is published on developer.broadcom.com.
+docs: https://developer.broadcom.com/xapis/vmware-avi-load-balancer/latest/

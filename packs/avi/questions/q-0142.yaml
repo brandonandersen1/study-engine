@@ -1,0 +1,13 @@
+id: avi-q-0142
+type: mcq
+domain: ssl-tls
+competency: ssl-profiles
+prompt: What does an SSL/TLS profile control?
+choices:
+- Which pool servers can receive encrypted traffic from SEs
+- Which certificate is presented to each client SNI name
+- Allowed TLS versions, cipher suites and related session settings
+- How long the Controller keeps logs of SSL handshakes
+answer: 2
+explanation: The SSL/TLS profile sets protocol versions and ciphers. Certificates are separate objects attached to the virtual service.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

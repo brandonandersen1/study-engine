@@ -1,0 +1,13 @@
+id: avi-q-0123
+type: mcq
+domain: gslb
+competency: gslb-dns
+prompt: How do clients reach the Avi GSLB DNS for a domain such as gslb.example.com?
+choices:
+- Avi rewrites every DNS response on the internet for that domain
+- The pool servers forward DNS requests to the nearest Service Engine
+- Clients must set their resolvers to the leader Controller's cluster IP
+- The parent DNS delegates that subdomain to the Avi DNS virtual service IPs
+answer: 3
+explanation: You delegate the GSLB subdomain (NS records) from your corporate DNS to the Avi DNS virtual services at the active sites.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-gslb-guide.html

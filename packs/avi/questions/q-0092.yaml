@@ -1,0 +1,13 @@
+id: avi-q-0092
+type: mcq
+domain: analytics
+competency: health-score
+prompt: How is a virtual service's health score calculated?
+choices:
+- Performance score minus resources, anomaly and security penalties
+- Number of healthy pool servers divided by total servers times 100
+- Average CPU of its SEs subtracted from 100 for the time window
+- Count of significant log entries in the last hour subtracted from 100
+answer: 0
+explanation: 'The final health score is a positive performance score with three penalties subtracted: resources, anomaly and security.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

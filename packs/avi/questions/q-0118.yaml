@@ -1,0 +1,13 @@
+id: avi-q-0118
+type: mcq
+domain: gslb
+competency: gslb-objects
+prompt: Within a GSLB service, how is the pool chosen when you use priority?
+choices:
+- The pool closest to the client always answers first, then priority
+- The highest priority pool with healthy members answers; others act as backup
+- All pools answer in turn regardless of priority or member health
+- The lowest priority pool answers first so that backups stay warm
+answer: 1
+explanation: Priority lets you build active/standby across sites. Within a pool, a member algorithm such as round robin or geo picks the member.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-gslb-guide.html

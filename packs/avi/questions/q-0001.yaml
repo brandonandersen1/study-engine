@@ -1,0 +1,13 @@
+id: avi-q-0001
+type: mcq
+domain: intro
+competency: platform
+prompt: What is the core architectural idea behind Avi Load Balancer?
+choices:
+- A DNS based balancer that never proxies any application traffic itself
+- A pair of hardware appliances that share configuration through a sync cable
+- A central Controller separate from distributed Service Engines
+- One virtual appliance per application that handles both management and traffic
+answer: 2
+explanation: 'Avi is software defined: the Controller holds configuration, analytics and orchestration, while Service Engines carry the traffic and can be added or removed elastically.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

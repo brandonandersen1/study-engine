@@ -1,0 +1,13 @@
+id: avi-q-0139
+type: mcq
+domain: kubernetes
+competency: ako
+prompt: AKO is running but no virtual services appear in Avi for new Ingresses. What is the first thing to check?
+choices:
+- The pool's persistence profile
+- The GSLB leader site
+- The AKO pod logs
+- The SE group HA mode
+answer: 2
+explanation: kubectl logs ako-0 -n avi-system shows whether AKO can reach the Controller, has the right cloud and network, and why objects are rejected.
+docs: https://github.com/vmware/load-balancer-and-ingress-services-for-kubernetes

@@ -1,0 +1,13 @@
+id: cka-q-0476
+type: mcq
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: A new cluster's only node is NotReady, the CoreDNS pods are stuck in ContainerCreating, and /etc/cni/net.d holds only a hidden keep file. What is the root cause?
+choices:
+- CoreDNS crashed and is holding the node in the NotReady state
+- kube-proxy hasn't written the iptables rules for CoreDNS yet
+- The kubelet's config file is missing its clientCAFile setting
+- No CNI plugin is installed, so pods get no network
+answer: 3
+explanation: Without a network plugin the kubelet reports NetworkPluginNotReady, the node stays NotReady, and pods that need a pod IP (like CoreDNS) can't get one. journalctl -u kubelet | grep -i cni shows cni plugin not initialized. Install a CNI.
+docs: https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/

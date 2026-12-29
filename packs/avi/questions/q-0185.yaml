@@ -1,0 +1,13 @@
+id: avi-q-0185
+type: mcq
+domain: automation
+competency: api
+prompt: Which header tells the Controller which API version behavior your client expects?
+choices:
+- X-Avi-Tenant
+- X-Avi-Version
+- X-CSRFToken
+- Accept-Version
+answer: 1
+explanation: X-Avi-Version pins request and response formats to a release, so scripts keep working after upgrades.
+docs: https://developer.broadcom.com/xapis/vmware-avi-load-balancer/latest/

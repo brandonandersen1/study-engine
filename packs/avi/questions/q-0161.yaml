@@ -1,0 +1,13 @@
+id: avi-q-0161
+type: mcq
+domain: waf
+competency: waf-crs
+prompt: When you update the CRS version, what happens to newly added rules?
+choices:
+- They start in enforcement mode so new attacks are blocked right away
+- They start in detection mode so the update is safe in production
+- They are disabled until each one is enabled by hand by the admin
+- They replace the custom rules that were created for the application
+answer: 1
+explanation: New CRS rules come in detection mode; move them to enforcement (or Use Policy Mode) once you are sure they do not hit legitimate traffic.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-waf-guide.html

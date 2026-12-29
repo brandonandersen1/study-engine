@@ -1,0 +1,13 @@
+id: avi-q-0008
+type: mcq
+domain: intro
+competency: platform
+prompt: Which statement about multi cloud support is correct?
+choices:
+- Clouds are a licensing tier and do not affect how SEs are deployed
+- Each cloud type needs its own separate Controller cluster to manage it
+- One Controller can manage several clouds, for example vCenter and NSX
+- A Controller can only manage the cloud it was first configured for
+answer: 2
+explanation: A cloud object describes one infrastructure integration. A single Controller cluster can hold multiple clouds and deploy SEs into each.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-installation-guide.html

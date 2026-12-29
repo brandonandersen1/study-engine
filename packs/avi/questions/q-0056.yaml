@@ -1,0 +1,13 @@
+id: avi-q-0056
+type: mcq
+domain: clouds
+competency: cloud-types
+prompt: In a vCenter cloud, what is the data network used for?
+choices:
+- Reaching NTP and DNS for the Controller
+- Connecting the Controller nodes for cluster sync
+- Connecting SE data NICs to VIP and server networks
+- Carrying vMotion traffic for the Service Engine VMs
+answer: 2
+explanation: Data networks are port groups (or segments) that SEs use for VIPs and server traffic. Management networks connect SEs to the Controller.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-installation-guide.html

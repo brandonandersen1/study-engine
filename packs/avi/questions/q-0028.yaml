@@ -1,0 +1,13 @@
+id: avi-q-0028
+type: mcq
+domain: service-engines
+competency: se-ha
+prompt: In Elastic HA N+M, how is N determined?
+choices:
+- It always equals the number of hosts in the vSphere cluster for the cloud
+- The Controller calculates it from the virtual services per Service Engine setting
+- It is a fixed value you type into the Service Engine group placement tab
+- It equals the number of pool servers divided by the SE vCPU count
+answer: 1
+explanation: N changes over time as virtual services are added or removed. M is the fixed spare capacity you configure.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

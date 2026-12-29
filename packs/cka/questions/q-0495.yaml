@@ -1,0 +1,13 @@
+id: cka-q-0495
+type: mcq
+domain: arch
+competency: kubectl
+prompt: Which command lists pods with two columns, NAME and NODE?
+choices:
+- kubectl get pods -o custom-columns='NAME:{.metadata.name},NODE:{.spec.nodeName}'
+- kubectl get pods -o custom-columns=NAME:.metadata.name,NODE:.spec.nodeName
+- kubectl get pods -o jsonpath=NAME:.metadata.name,NODE:.spec.nodeName
+- kubectl get pods --columns=NAME,NODE
+answer: 1
+explanation: custom-columns takes HEADER:path pairs separated by commas. Paths are relative to each item and need no braces or .items.
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

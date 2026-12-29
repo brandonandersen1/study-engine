@@ -1,0 +1,13 @@
+id: avi-q-0097
+type: mcq
+domain: analytics
+competency: health-score
+prompt: Traffic is far outside the statistical norm for this time of day. Which penalty applies?
+choices:
+- Resources penalty
+- Performance penalty
+- Anomaly penalty
+- Security penalty
+answer: 2
+explanation: Anomaly detection learns seasonality. Traffic outside the norm is not necessarily bad but signals risk, so it adds an anomaly penalty.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

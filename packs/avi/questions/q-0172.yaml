@@ -1,0 +1,13 @@
+id: avi-q-0172
+type: mcq
+domain: waf
+competency: security
+prompt: A virtual service is under a SYN flood. How does Avi protect it?
+choices:
+- The SE answers with SYN cookies and DDoS protection
+- The Controller blocks the attackers' IPs on the upstream router
+- The virtual service moves to a different VIP until the attack ends
+- Avi forwards the SYN packets to the pool servers to handle
+answer: 0
+explanation: As a full proxy the SE absorbs L4 attacks; DDoS events also add a security penalty to the health score.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

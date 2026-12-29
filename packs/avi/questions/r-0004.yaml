@@ -1,0 +1,9 @@
+id: avi-r-0004
+type: recite
+domain: controller
+competency: backup
+prompt: In the Avi shell, export the full configuration to a file named backup.json.
+accept:
+- ^export configuration file backup\.json$
+explanation: 'Accepted answer: export configuration file backup.json'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

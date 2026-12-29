@@ -1,0 +1,9 @@
+id: avi-r-0006
+type: recite
+domain: service-engines
+competency: se-group
+prompt: In the Avi shell, start editing the Service Engine group named Default-Group (for example to change ha_mode).
+accept:
+- ^configure serviceenginegroup Default-Group$
+explanation: 'Accepted answer: configure serviceenginegroup Default-Group'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

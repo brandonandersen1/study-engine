@@ -1,0 +1,9 @@
+id: cka-r-0467
+type: recite
+domain: arch
+competency: kubectl
+prompt: Print the tls.crt value from Secret web-tls (base64 is fine; escape the dot in the key).
+accept:
+- ^(kubectl|k) get (secrets? web-tls|secrets?/web-tls)(?=.*\s(-o|--output)[= ]?jsonpath=('\{\.data\.tls\\\.crt\}'|"\{\.data\.tls\\\.crt\}")(\s|$)).*$
+explanation: 'Accepted answer: kubectl get secret web-tls -o jsonpath=''{.data.tls\.crt}'''
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

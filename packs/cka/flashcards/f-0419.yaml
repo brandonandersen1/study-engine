@@ -1,0 +1,6 @@
+id: cka-f-0419
+domain: arch
+competency: kubectl
+front: jsonpath vs custom-columns vs sort-by
+back: 'jsonpath: free form text, needs {} and .items for lists. custom-columns: table with headers, HEADER:.path pairs, paths per item, no braces. --sort-by=.path per item, braces optional. Combine sort-by with any output.'
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

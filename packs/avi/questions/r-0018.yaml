@@ -1,0 +1,9 @@
+id: avi-r-0018
+type: recite
+domain: automation
+competency: api
+prompt: Write the request line to log in to the Avi API with a session (method and path).
+accept:
+- ^POST /login$
+explanation: 'Accepted answer: POST /login'
+docs: https://developer.broadcom.com/xapis/vmware-avi-load-balancer/latest/

@@ -1,0 +1,13 @@
+id: avi-q-0089
+type: mcq
+domain: lb-components
+competency: policies
+prompt: Where do you use a DataScript?
+choices:
+- To deploy Service Engines in clouds without write access
+- To schedule configuration backups on the Controller every night
+- To translate Kubernetes ingress objects into virtual services
+- When a policy cannot express custom logic, Lua scripts on the SE handle it
+answer: 3
+explanation: DataScripts are Lua based scripts that run on SEs at events such as request or response, for logic beyond built in policies.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-datascript-guide.html

@@ -1,0 +1,13 @@
+id: avi-q-0158
+type: mcq
+domain: waf
+competency: waf-policy
+prompt: What is the default WAF policy in Avi and the recommended way to customize it?
+choices:
+- OWASP-Strict; import a copy from the OWASP website for each application
+- There is no default; you must build every rule set by hand from scratch
+- Default-WAF; edit it directly so every virtual service gets the changes
+- System-WAF-Policy; create a new policy (a clone) instead of editing it
+answer: 3
+explanation: System-WAF-Policy contains the Avi CRS signatures and is the starting point. Creating a policy clones it so the default stays clean.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-waf-guide.html

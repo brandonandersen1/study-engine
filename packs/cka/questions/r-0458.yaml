@@ -1,0 +1,10 @@
+id: cka-r-0458
+type: recite
+domain: troubleshooting
+competency: node-troubleshooting
+prompt: Check whether any common CNI plugin pods (flannel, calico, weave or cilium) are running in the cluster.
+accept:
+- ^(kubectl|k) get (pods?|po) (-A|--all-namespaces) ?\| ?grep -E[ =]?['\"]?(flannel|calico|weave|cilium)(\|(flannel|calico|weave|cilium)){1,3}['\"]?$
+- ^(kubectl|k) get (pods?|po) (-A|--all-namespaces) ?\| ?(e)?grep( -i)? (-E )?['\"]?(flannel|calico|weave|cilium)(\|(flannel|calico|weave|cilium)){1,3}['\"]?$
+explanation: 'Accepted answer: kubectl get pods -A | grep -E "flannel|calico|weave|cilium"'
+docs: https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/

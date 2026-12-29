@@ -1,0 +1,13 @@
+id: avi-q-0010
+type: mcq
+domain: controller
+competency: cluster
+prompt: In a three node Controller cluster, how many nodes must be up for the cluster to stay operational?
+choices:
+- At least 1, as long as it is the leader
+- All 3
+- At least 1 follower plus the cluster IP
+- At least 2
+answer: 3
+explanation: A three node cluster needs a quorum (majority). With two nodes down, the cluster stops working until one comes back.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

@@ -1,0 +1,13 @@
+id: cka-q-0480
+type: mcq
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: 'kube-proxy''s --config flag points at /var/lib/kube-proxy/kubeconfig.conf and it fails with: no kind "Config" is registered for version "v1". What is wrong?'
+choices:
+- The apiVersion inside kubeconfig.conf must be changed to kubeproxy.config.k8s.io/v1
+- kubeconfig.conf is outdated and must be regenerated with kubeadm certs renew
+- kubeconfig.conf only holds API connection details; --config needs config.conf
+- kube-proxy needs the --kubeconfig flag removed before --config will be accepted
+answer: 2
+explanation: config.conf is kind KubeProxyConfiguration, which is what --config expects. kubeconfig.conf is kind Config, a kubeconfig that config.conf itself points to under clientConnection.kubeconfig.
+docs: https://kubernetes.io/docs/reference/command-line-tools-reference/kube-proxy/

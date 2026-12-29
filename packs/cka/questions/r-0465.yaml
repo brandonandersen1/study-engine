@@ -1,0 +1,9 @@
+id: cka-r-0465
+type: recite
+domain: arch
+competency: kubectl
+prompt: Print the names of only the Running pods in the current namespace using a jsonpath filter.
+accept:
+- ^(kubectl|k) get (pods?|po)(?=\s|$)(?=.*\s(-o|--output)[= ]?jsonpath=('\{\.items\[\?\(@\.status\.phase=="Running"\)\]\.metadata\.name\}')(\s|$)).*$
+explanation: 'Accepted answer: kubectl get pods -o jsonpath=''{.items[?(@.status.phase=="Running")].metadata.name}'''
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

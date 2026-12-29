@@ -1,0 +1,13 @@
+id: avi-q-0162
+type: mcq
+domain: waf
+competency: waf-paranoia
+prompt: What does a higher WAF paranoia level do?
+choices:
+- Switches the policy from detection mode to enforcement mode
+- Enables stricter rules, catching more attacks but raising false positives
+- Turns on learning mode so positive security rules are created
+- Lowers SE CPU use by skipping rules on requests that look safe
+answer: 1
+explanation: Paranoia levels (low, medium, high, extreme; default low) select rules by tag. Higher levels suit high risk apps with time to tune.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-waf-guide.html

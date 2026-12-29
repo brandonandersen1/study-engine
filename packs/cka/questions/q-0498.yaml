@@ -1,0 +1,13 @@
+id: cka-q-0498
+type: mcq
+domain: arch
+competency: kubectl
+prompt: Which command prints the names of all contexts in your kubeconfig?
+choices:
+- kubectl get contexts -o jsonpath='{.items[*].name}'
+- kubectl get contexts -A -o jsonpath='{.items[*].metadata.name}'
+- kubectl config view -o jsonpath='{.contexts[*].name}'
+- kubectl config view -o jsonpath='{.users[*].name}'
+answer: 2
+explanation: kubectl config view prints the kubeconfig. Contexts are under .contexts, each with a name. kubectl config get-contexts -o name gives the same list.
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

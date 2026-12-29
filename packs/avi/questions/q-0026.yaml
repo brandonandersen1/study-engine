@@ -1,0 +1,13 @@
+id: avi-q-0026
+type: mcq
+domain: service-engines
+competency: se-ha
+prompt: What is the default high availability mode for a Service Engine group?
+choices:
+- Legacy HA Active/Standby
+- Elastic HA N+0 with no buffer
+- Elastic HA N+M
+- Elastic HA Active/Active
+answer: 2
+explanation: N+M is the default elastic HA mode. Each virtual service starts on a single SE, and M buffer SEs worth of spare capacity absorb failures.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

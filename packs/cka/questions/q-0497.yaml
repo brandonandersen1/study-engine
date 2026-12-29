@@ -1,0 +1,13 @@
+id: cka-q-0497
+type: mcq
+domain: arch
+competency: kubectl
+prompt: Which jsonpath prints the name of the last pod in the list?
+choices:
+- '{.items[$].metadata.name}'
+- '{.items[-1:].metadata.name}'
+- '{.items[*].metadata.name[-1]}'
+- '{.items[last].metadata.name}'
+answer: 1
+explanation: jsonpath supports slices. [-1:] is the last item, [0] the first, and [0:2] the first two.
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

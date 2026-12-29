@@ -1,0 +1,13 @@
+id: avi-q-0009
+type: mcq
+domain: controller
+competency: cluster
+prompt: How many nodes can an Avi Controller cluster have?
+choices:
+- Any odd number from 1 to 7
+- 1, 2 or 3
+- 1 (standalone) or 3
+- Exactly 3; standalone is not supported
+answer: 2
+explanation: A Controller cluster is either a single standalone node or three nodes for high availability. Two node clusters are not supported.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

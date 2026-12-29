@@ -1,0 +1,13 @@
+id: avi-q-0121
+type: mcq
+domain: gslb
+competency: gslb-health
+prompt: How is the health of members at a passive site determined?
+choices:
+- It is not monitored
+- By health monitors run from active sites
+- By the passive site's Controller, which reports to the leader
+- By the client's resolver
+answer: 1
+explanation: Passive sites do not monitor other sites. Active sites run data plane health checks against members, including those at passive and third party sites.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-gslb-guide.html

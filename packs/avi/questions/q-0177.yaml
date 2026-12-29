@@ -1,0 +1,13 @@
+id: avi-q-0177
+type: mcq
+domain: upgrade
+competency: upgrade-flow
+prompt: What should you do before starting an upgrade?
+choices:
+- Disable all health monitors
+- Switch every SE group to legacy HA
+- Delete all virtual services to avoid placement errors
+- Take a configuration backup and run the pre upgrade checks
+answer: 3
+explanation: A fresh backup (with its passphrase) protects the config, and pre checks catch problems such as disk space or cluster health before the upgrade starts.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

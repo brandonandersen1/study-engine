@@ -1,0 +1,13 @@
+id: avi-q-0058
+type: mcq
+domain: clouds
+competency: networking
+prompt: A new virtual service is stuck because SEs cannot reach the pool servers on another subnet. Where do you add the route?
+choices:
+- A static route on the Controller's management interface
+- The pool's health monitor settings
+- A static route in the cloud's VRF context
+- The vCenter distributed switch
+answer: 2
+explanation: SE data plane routing comes from the VRF context. The Controller's own routes do not affect SE traffic.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

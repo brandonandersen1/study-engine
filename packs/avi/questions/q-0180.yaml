@@ -1,0 +1,13 @@
+id: avi-q-0180
+type: mcq
+domain: upgrade
+competency: upgrade-flow
+prompt: What is the difference between a patch and a major upgrade?
+choices:
+- A patch requires a new OVA deployment; a major upgrade runs in place
+- A patch adds fixes to the base version; a major one changes it
+- A patch only updates SEs; a major upgrade only updates the Controller
+- A patch needs a new license; a major upgrade keeps the old license
+answer: 1
+explanation: Patches carry fixes for the same base release. Cluster nodes must also match on base and patch version.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

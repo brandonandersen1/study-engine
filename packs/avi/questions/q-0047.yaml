@@ -1,0 +1,13 @@
+id: avi-q-0047
+type: mcq
+domain: clouds
+competency: cloud-types
+prompt: In Avi, what is a cloud?
+choices:
+- A tenant that groups virtual services owned by one application team
+- A public cloud region that Avi uses to host the Controller cluster nodes
+- An object that describes one infrastructure integration where SEs are deployed
+- A GSLB site that answers DNS queries for one geographic area
+answer: 2
+explanation: A cloud tells the Controller how to reach and use an environment, such as vCenter, NSX, a public cloud, or no orchestrator. SE groups and networks belong to a cloud.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-installation-guide.html

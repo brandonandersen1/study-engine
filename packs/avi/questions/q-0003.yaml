@@ -1,0 +1,13 @@
+id: avi-q-0003
+type: mcq
+domain: intro
+competency: platform
+prompt: If the whole Controller cluster goes down, what happens to traffic on existing virtual services?
+choices:
+- All virtual services stop until a Controller leader is elected again
+- Service Engines keep forwarding it with their last known configuration
+- Traffic fails over to the standby Controller node, which forwards it
+- Service Engines reboot and wait for the Controller to push config
+answer: 1
+explanation: 'The data plane is headless resilient: SEs keep serving with the configuration they already have. You lose changes, analytics updates and automatic recovery actions until the Controller is back.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

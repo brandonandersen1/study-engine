@@ -1,0 +1,6 @@
+id: avi-f-0003
+domain: controller
+competency: cluster
+front: Controller cluster rules to remember
+back: 1 or 3 nodes. Quorum = 2 of 3 up. 2 down = cluster down (SEs keep forwarding). Leader orchestrates; config works from any node except cluster settings. Cluster IP follows the leader and needs all nodes in one subnet. RTT between nodes under 20 ms. Same version, same sizing, followers factory fresh when joining.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

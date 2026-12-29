@@ -1,0 +1,13 @@
+id: avi-q-0189
+type: mcq
+domain: automation
+competency: sdk
+prompt: Which Ansible collection automates Avi?
+choices:
+- ansible.netcommon.avi
+- vmware.alb
+- vmware.vmware_rest
+- community.avi
+answer: 1
+explanation: The vmware.alb collection has modules for Avi objects such as virtual services and pools. It uses the Avi Python SDK.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/automation-guide.html

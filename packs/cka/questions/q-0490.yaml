@@ -1,0 +1,13 @@
+id: cka-q-0490
+type: mcq
+domain: arch
+competency: kubectl
+prompt: Which jsonpath prints only the names of pods whose phase is Running?
+choices:
+- '{.items[*].metadata.name?(@.status.phase=="Running")}'
+- '{.items[?status.phase=Running].metadata.name}'
+- '{.items[*].status.phase=="Running".metadata.name}'
+- '{.items[?(@.status.phase=="Running")].metadata.name}'
+answer: 3
+explanation: A filter is [?(@.field=="value")]. @ is the current item. Put the filter on the list, then select the field you want from the items that match.
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

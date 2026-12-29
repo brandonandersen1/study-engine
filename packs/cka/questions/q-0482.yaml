@@ -1,0 +1,13 @@
+id: cka-q-0482
+type: mcq
+domain: networking
+competency: service-types
+prompt: In a two tier app, the web pods connect to mysql-service:3306. Nothing outside the cluster should reach the database. What Service type fits mysql-service?
+choices:
+- NodePort, so the web pods can reach it on a node port
+- ClusterIP, the default, reachable only inside the cluster
+- An Ingress with a rule for port 3306 on the database host
+- LoadBalancer, so the web pods get a stable external address
+answer: 1
+explanation: Pod to pod traffic inside the cluster only needs a ClusterIP Service. The web pods resolve mysql-service through CoreDNS and kube-proxy routes to the endpoints. NodePort and LoadBalancer would expose the database for no reason, and Ingress is for HTTP, not MySQL.
+docs: https://kubernetes.io/docs/concepts/services-networking/service/

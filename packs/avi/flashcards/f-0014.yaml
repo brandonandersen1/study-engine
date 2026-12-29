@@ -1,0 +1,6 @@
+id: avi-f-0014
+domain: lb-components
+competency: persistence
+front: Avi persistence types
+back: None by default. HTTP cookie (Avi inserts a cookie), app cookie (uses the app's cookie such as JSESSIONID), client IP, custom HTTP header, TLS. GSLB has site cookie persistence. Avoid client IP when many users share one IP behind a proxy.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

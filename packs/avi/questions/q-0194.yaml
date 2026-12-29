@@ -1,0 +1,17 @@
+id: avi-q-0194
+type: multi
+domain: automation
+competency: sdk
+prompt: Which are supported ways to automate Avi? (Select all that apply.)
+choices:
+- Editing the SE's local config files
+- vCenter host profiles
+- Ansible and Terraform
+- REST API
+- Python SDK
+answer:
+- 2
+- 3
+- 4
+explanation: 'Avi is API first: REST API, SDKs (Python, Go), Ansible, Terraform, and Kubernetes operators.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/automation-guide.html

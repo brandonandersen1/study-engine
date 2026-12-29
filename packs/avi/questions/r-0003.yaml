@@ -1,0 +1,9 @@
+id: avi-r-0003
+type: recite
+domain: controller
+competency: cli
+prompt: In the Avi shell, switch your session into the tenant named dev.
+accept:
+- ^switchto tenant dev$
+explanation: 'Accepted answer: switchto tenant dev'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

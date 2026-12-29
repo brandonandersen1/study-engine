@@ -1,0 +1,13 @@
+id: avi-q-0049
+type: mcq
+domain: clouds
+competency: cloud-types
+prompt: Which cloud type do you use when the Controller has no access to the orchestrator and you deploy SEs yourself?
+choices:
+- No Orchestrator cloud
+- NSX cloud
+- Linux Server cloud with auto deploy
+- vCenter cloud in write access mode
+answer: 0
+explanation: With No Orchestrator (no access), the admin deploys SEs manually and the Controller only configures them. It works anywhere but loses automatic SE lifecycle.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-installation-guide.html

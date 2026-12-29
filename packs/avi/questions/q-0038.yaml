@@ -1,0 +1,13 @@
+id: avi-q-0038
+type: mcq
+domain: service-engines
+competency: se-group
+prompt: In native scale out (without BGP), which SE answers ARP for the VIP?
+choices:
+- Every SE answers ARP and the switch picks one at random
+- The Controller answers ARP and passes traffic to the SEs
+- The secondary SE with the lowest CPU use at that moment
+- The primary SE, which forwards some flows to secondary SEs
+answer: 3
+explanation: With L2 scale out the primary owns the VIP and redirects a share of new flows to secondaries, which reply directly to clients. BGP ECMP removes the primary bottleneck.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

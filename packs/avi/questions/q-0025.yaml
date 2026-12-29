@@ -1,0 +1,13 @@
+id: avi-q-0025
+type: mcq
+domain: controller
+competency: backup
+prompt: Why does a Controller configuration backup ask for a passphrase?
+choices:
+- To sign the backup so that only the same version can import it
+- To unlock the scheduler so that backups run at the set times
+- To compress the backup so that it fits on the Controller disk
+- To encrypt sensitive fields such as keys and passwords in the backup
+answer: 3
+explanation: Sensitive fields like private keys and credentials are encrypted with the passphrase. You need the same passphrase to restore them.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

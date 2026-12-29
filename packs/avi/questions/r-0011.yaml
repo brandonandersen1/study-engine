@@ -1,0 +1,9 @@
+id: avi-r-0011
+type: recite
+domain: lb-components
+competency: vs
+prompt: In the Avi shell, start creating or editing the pool named web-pool.
+accept:
+- ^configure pool web-pool$
+explanation: 'Accepted answer: configure pool web-pool'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

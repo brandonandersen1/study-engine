@@ -1,0 +1,13 @@
+id: avi-q-0054
+type: mcq
+domain: clouds
+competency: vcf
+prompt: Why is Avi described as plug and play with VMware Cloud Foundation?
+choices:
+- It is the same product as the NSX native load balancer with a new name
+- It ships inside every ESXi host image and needs no Controller deployment
+- It replaces NSX networking in VCF so that segments are no longer needed
+- It integrates with VCF's vCenter and NSX as a VCF service
+answer: 3
+explanation: Avi is the load balancer for VCF. It uses NSX cloud integration with VCF's NSX and vCenter, and VKS uses it for Kubernetes services.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-installation-guide.html

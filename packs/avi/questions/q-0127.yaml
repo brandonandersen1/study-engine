@@ -1,0 +1,13 @@
+id: avi-q-0127
+type: mcq
+domain: gslb
+competency: gslb-sites
+prompt: How do you change the GSLB leader to another site?
+choices:
+- Make an active follower the leader from that site's GSLB settings
+- Delete the GSLB configuration and rebuild it on the new site
+- The leader moves automatically to the site with the lowest latency
+- Promote the passive site with the most members to leader
+answer: 0
+explanation: Leader change is an admin action and only works for an active follower that already has the config.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-gslb-guide.html

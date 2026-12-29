@@ -1,0 +1,13 @@
+id: avi-q-0087
+type: mcq
+domain: lb-components
+competency: vs
+prompt: Several HTTPS apps must share one VIP and port, each with its own certificate. What do you build?
+choices:
+- An SNI parent virtual service with child virtual services
+- A pool group with one pool per app
+- A GSLB service per app
+- One virtual service per app with the same VIP and port
+answer: 0
+explanation: 'Virtual hosting: the parent owns the VIP and port and terminates TLS, using SNI to pick the child virtual service and certificate. Enhanced virtual hosting (EVH) can use the host header too.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

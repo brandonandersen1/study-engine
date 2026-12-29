@@ -1,0 +1,6 @@
+id: cka-f-0416
+domain: troubleshooting
+competency: component-troubleshooting
+front: How do the kube-proxy DaemonSet and ConfigMap fit together?
+back: 'The DaemonSet is the how: image, flags, volumes, one pod per node. The ConfigMap is the what: settings text, keys config.conf and kubeconfig.conf. The ConfigMap is mounted at /var/lib/kube-proxy inside the pod, so each key becomes a file, and --config must name one of those files. Fix flags with kubectl -n kube-system edit ds kube-proxy, settings with edit cm kube-proxy, then restart the pods. CoreDNS works the same way (Deployment plus the coredns ConfigMap holding the Corefile).'
+docs: https://kubernetes.io/docs/concepts/configuration/configmap/

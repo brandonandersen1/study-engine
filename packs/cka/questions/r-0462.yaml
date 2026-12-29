@@ -1,0 +1,9 @@
+id: cka-r-0462
+type: recite
+domain: arch
+competency: kubectl
+prompt: Print the names of all pods in all namespaces using jsonpath (all on one line is fine).
+accept:
+- ^(kubectl|k) get (pods?|po)(?=\s|$)(?=.*\s(?:-A|--all-namespaces)(?:\s|$))(?=.*\s(-o|--output)[= ]?jsonpath=('\{\.items\[\*\]\.metadata\.name\}'|"\{\.items\[\*\]\.metadata\.name\}"|\{\.items\[\*\]\.metadata\.name\})(\s|$)).*$
+explanation: 'Accepted answer: kubectl get pods -A -o jsonpath=''{.items[*].metadata.name}'''
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

@@ -1,0 +1,13 @@
+id: avi-q-0105
+type: mcq
+domain: analytics
+competency: troubleshoot
+prompt: Pool servers are down and the SE cannot reach their subnet. What should you check first?
+choices:
+- The analytics profile thresholds
+- VRF routes and SE data NICs
+- The Controller's NTP settings
+- The SSL profile ciphers
+answer: 1
+explanation: Health checks come from SEs, so SEs need routes and network reach to the servers.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

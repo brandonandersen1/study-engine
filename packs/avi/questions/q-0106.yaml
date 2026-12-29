@@ -1,0 +1,17 @@
+id: avi-q-0106
+type: multi
+domain: analytics
+competency: troubleshoot
+prompt: Which tools help when a virtual service misbehaves? (Select all that apply.)
+choices:
+- Packet capture on the virtual service
+- Client logs with timing
+- Rebooting the Controller leader
+- Events and alerts for config and state changes
+- Deleting and recreating the pool
+answer:
+- 0
+- 1
+- 3
+explanation: Start with logs, health score breakdowns and events, then use packet capture for deep issues.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

@@ -1,0 +1,13 @@
+id: avi-q-0178
+type: mcq
+domain: upgrade
+competency: upgrade-flow
+prompt: How are SEs in an SE group upgraded to avoid traffic loss?
+choices:
+- By deleting the group and creating a new one on the new version
+- In a rolling way, moving virtual services off each SE before it upgrades
+- All at once, accepting a short outage for every virtual service
+- By pausing traffic at the Controller until every SE is upgraded
+answer: 1
+explanation: Rolling upgrades take SEs one at a time (or in batches). Virtual services migrate or scale to other SEs, so HA design matters.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

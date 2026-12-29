@@ -1,0 +1,13 @@
+id: avi-q-0164
+type: mcq
+domain: waf
+competency: waf-psm
+prompt: What is the positive security model in Avi WAF?
+choices:
+- Signatures that match known attack patterns such as SQL injection
+- A rate limit that caps requests per second for each client IP
+- A list of countries whose clients are allowed to reach the app
+- Rules that define allowed behavior, often built by the learning engine
+answer: 3
+explanation: Positive security allows known good input (for example parameter types and lengths). It protects against attacks that have no signature yet.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-waf-guide.html

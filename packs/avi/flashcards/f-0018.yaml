@@ -1,0 +1,6 @@
+id: avi-f-0018
+domain: analytics
+competency: health-score
+front: Health score formula and colors
+back: 'Health = performance score minus resources penalty minus anomaly penalty minus security penalty. Green 85 to 100, yellow 65 to 84, orange 1 to 64, red = down. Resources: SE or server CPU, memory, disk. Anomaly: traffic outside the seasonal norm. Security: weak SSL or DDoS.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

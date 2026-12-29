@@ -1,0 +1,13 @@
+id: cka-q-0496
+type: mcq
+domain: arch
+competency: kubectl
+prompt: What does --sort-by expect?
+choices:
+- The literal word asc or desc after the resource type
+- A full template that starts with {.items[*]} and braces
+- A column header from the default table output, such as AGE or STATUS
+- A per item path, such as .metadata.creationTimestamp
+answer: 3
+explanation: --sort-by takes a path evaluated per item. Braces are optional; .items is implied. Numbers and quantities such as capacity sort correctly.
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

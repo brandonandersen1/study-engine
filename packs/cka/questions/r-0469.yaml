@@ -1,0 +1,9 @@
+id: cka-r-0469
+type: recite
+domain: arch
+competency: kubectl
+prompt: Save the OS image of every node to /opt/outputs/os.txt using jsonpath.
+accept:
+- ^(kubectl|k) get(?=[^>]*\s(nodes?|no)(\s|$))(?=[^>]*\s(-o|--output)[= ]?jsonpath=('\{\.items\[\*\]\.status\.nodeInfo\.osImage\}'|"\{\.items\[\*\]\.status\.nodeInfo\.osImage\}"|\{\.items\[\*\]\.status\.nodeInfo\.osImage\})(\s|$))[^>]*> ?/opt/outputs/os\.txt$
+explanation: 'Accepted answer: kubectl get nodes -o jsonpath=''{.items[*].status.nodeInfo.osImage}'' > /opt/outputs/os.txt'
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

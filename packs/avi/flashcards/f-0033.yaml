@@ -1,0 +1,6 @@
+id: avi-f-0033
+domain: upgrade
+competency: upgrade-flow
+front: Avi upgrade checklist
+back: Backup with passphrase, read the release notes and compatibility, run pre checks, upgrade the Controller cluster, then upgrade SE groups (rolling) in planned windows, verify health scores, keep rollback available. Patches apply to the current base version.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

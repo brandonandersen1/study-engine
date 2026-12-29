@@ -1,0 +1,13 @@
+id: avi-q-0108
+type: mcq
+domain: analytics
+competency: alerts
+prompt: How do you send Avi alerts to an external system?
+choices:
+- Install an agent on each SE that forwards the alerts by email
+- Point the SE management NIC to the monitoring system's IP
+- Attach an alert action to the alert config
+- Turn on non significant logs for every virtual service
+answer: 2
+explanation: Alert actions define the notification targets; alert configs decide when to fire.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

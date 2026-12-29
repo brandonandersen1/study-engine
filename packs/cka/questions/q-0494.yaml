@@ -1,0 +1,13 @@
+id: cka-q-0494
+type: mcq
+domain: arch
+competency: kubectl
+prompt: Why do you wrap a jsonpath template in single quotes on the command line?
+choices:
+- So kubectl returns JSON instead of a plain text value
+- Because single quotes make jsonpath case insensitive
+- So the shell does not expand characters like $, * or the braces
+- Because kubectl rejects any jsonpath template written in double quotes
+answer: 2
+explanation: Single quotes pass the template to kubectl untouched. They also let you use double quotes inside for filters and {"\n"}.
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

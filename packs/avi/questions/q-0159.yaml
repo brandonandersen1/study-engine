@@ -1,0 +1,13 @@
+id: avi-q-0159
+type: mcq
+domain: waf
+competency: waf-policy
+prompt: How many WAF policies can be attached to one virtual service?
+choices:
+- Up to two, one for detection and one for enforcement
+- One
+- Unlimited
+- Up to eight
+answer: 1
+explanation: Each virtual service has one WAF policy. Mixed behavior comes from per rule modes and mode delegation.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-waf-guide.html

@@ -1,0 +1,13 @@
+id: avi-q-0076
+type: mcq
+domain: lb-components
+competency: health
+prompt: A pool server answers ping but the app returns HTTP 500. With only a ping monitor, what does Avi show?
+choices:
+- The server as up, because ping succeeds
+- The server as down, because ping checks the app too
+- The pool as degraded with a security penalty
+- The server as disabled by the admin
+answer: 0
+explanation: Monitor depth matters. A ping or TCP monitor cannot see application errors; an HTTP monitor with expected codes can (and passive monitoring will notice real errors).
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

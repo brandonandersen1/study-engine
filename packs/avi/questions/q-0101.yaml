@@ -1,0 +1,13 @@
+id: avi-q-0101
+type: mcq
+domain: analytics
+competency: logs
+prompt: Where are virtual service logs stored and indexed?
+choices:
+- On the Controller
+- Only on each SE's local disk
+- On the pool servers
+- In vCenter events
+answer: 0
+explanation: SEs stream logs to the Controller, which indexes them so you can search and filter in the UI.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

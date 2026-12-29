@@ -1,0 +1,6 @@
+id: avi-f-0011
+domain: clouds
+competency: cloud-types
+front: IPAM vs DNS profile
+back: 'IPAM profile: picks a free VIP from a configured network. DNS profile: creates the DNS record for the virtual service FQDN. Both are attached to the cloud so new virtual services get an address and a name automatically.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

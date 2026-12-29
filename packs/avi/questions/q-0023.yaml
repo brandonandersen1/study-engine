@@ -1,0 +1,13 @@
+id: avi-q-0023
+type: mcq
+domain: controller
+competency: licensing
+prompt: Where do you look up Avi editions, license tiers and how capacity is counted?
+choices:
+- The Avi Licensing Guide
+- The DataScript Guide
+- The GSLB Guide
+- The Kubernetes operator release notes
+answer: 0
+explanation: Licensing (editions, tiers and capacity units) has its own guide in TechDocs and is part of the Controller Architecture section of the exam.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-licensing-guide.html

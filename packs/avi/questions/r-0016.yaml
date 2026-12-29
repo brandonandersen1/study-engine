@@ -1,0 +1,9 @@
+id: avi-r-0016
+type: recite
+domain: ssl-tls
+competency: certs
+prompt: In the Avi shell, show the SSL key and certificate object named web-cert.
+accept:
+- ^show sslkeyandcertificate web-cert$
+explanation: 'Accepted answer: show sslkeyandcertificate web-cert'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

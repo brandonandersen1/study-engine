@@ -1,0 +1,10 @@
+id: cka-r-0461
+type: recite
+domain: arch
+competency: kubectl
+prompt: Get the list of nodes in JSON format and save it to /opt/outputs/nodes.json.
+accept:
+- ^(kubectl|k) get(?=[^>|]*\s(nodes?|no)(\s|$))(?=[^>|]*\s(-o|--output)[= ]?json(\s|$))[^>|]*> ?/opt/outputs/nodes\.json$
+- ^(kubectl|k) get(?=[^>|]*\s(nodes?|no)(\s|$))(?=[^>|]*\s(-o|--output)[= ]?json(\s|$))[^>|]*\| ?tee /opt/outputs/nodes\.json$
+explanation: 'Accepted answer: kubectl get nodes -o json > /opt/outputs/nodes.json (piping to tee also works). Use a single > so the file holds only this output, and -o json, not jsonpath, for the full object list.'
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

@@ -1,0 +1,6 @@
+id: avi-f-0036
+domain: automation
+competency: sdk
+front: Avi automation tools
+back: 'Python SDK: avisdk (ApiSession). Ansible: vmware.alb collection. Terraform: vmware/avi provider. Go SDK. Kubernetes: AKO and AMKO. All use the same REST API.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/automation-guide.html

@@ -1,0 +1,13 @@
+id: avi-q-0036
+type: mcq
+domain: service-engines
+competency: se-group
+prompt: By default, how does N+M place virtual services across SEs?
+choices:
+- Random placement on any SE
+- One virtual service per SE
+- 'Distributed: spread across all SEs first'
+- 'Compact: fill existing SEs before using new ones'
+answer: 3
+explanation: Compact placement is the default for N+M and legacy HA. Distributed placement spreads virtual services for performance at the cost of more SEs.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

@@ -1,0 +1,13 @@
+id: avi-q-0055
+type: mcq
+domain: clouds
+competency: vcf
+prompt: Which cloud type is normally used for Avi in a VCF workload domain that runs NSX overlay networking?
+choices:
+- Linux Server cloud
+- OpenStack cloud
+- NSX cloud
+- No Orchestrator cloud
+answer: 2
+explanation: 'VCF domains use NSX, so the NSX cloud gives the deepest automation: SE deployment, segment attachment and Tier-1 routing.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-installation-guide.html

@@ -1,0 +1,6 @@
+id: avi-f-0027
+domain: ssl-tls
+competency: ssl-termination
+front: TLS options in Avi
+back: 'Offload: SE terminates, plain to servers. Re-encrypt: SE terminates, then SSL on the pool sends TLS to servers (optionally verify server certs with a PKI profile). Passthrough: L4 virtual service, servers terminate. Certificates attach to the virtual service; SSL/TLS profile sets versions and ciphers.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

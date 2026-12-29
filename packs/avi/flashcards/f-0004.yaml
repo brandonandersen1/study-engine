@@ -1,0 +1,6 @@
+id: avi-f-0004
+domain: controller
+competency: cluster
+front: 'Standalone to three node cluster: steps'
+back: 'Deploy two new Controller VMs with matching version and size, run only initial setup, then on the incumbent edit the cluster: set the cluster IP and add the two node IPs. The incumbent becomes leader, invites the others, and the cluster warm reboots in a few minutes.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

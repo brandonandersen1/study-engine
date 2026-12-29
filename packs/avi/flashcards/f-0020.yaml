@@ -1,0 +1,6 @@
+id: avi-f-0020
+domain: analytics
+competency: troubleshoot
+front: 'Pool servers marked down: checklist'
+back: 1. Monitor type and expected codes match the app (a 301 fails a 2xx only check). 2. SE can route to the servers (VRF context routes, data NIC on the right network). 3. Server firewalls allow the SE IPs. 4. Check the pool server detail and the monitor failure reason in events.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

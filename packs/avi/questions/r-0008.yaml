@@ -1,0 +1,9 @@
+id: avi-r-0008
+type: recite
+domain: clouds
+competency: networking
+prompt: In the Avi shell, start editing the VRF context named global (to add a static route).
+accept:
+- ^configure vrfcontext global$
+explanation: 'Accepted answer: configure vrfcontext global'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

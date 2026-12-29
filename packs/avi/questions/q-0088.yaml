@@ -1,0 +1,17 @@
+id: avi-q-0088
+type: multi
+domain: lb-components
+competency: policies
+prompt: Which can an HTTP request policy do? (Select all that apply.)
+choices:
+- Change the Service Engine group's HA mode
+- Add a server to the Controller cluster
+- Redirect a request to another URL
+- Rewrite a header before sending it to the server
+- Switch the request to a different pool
+answer:
+- 2
+- 3
+- 4
+explanation: HTTP policies match on request attributes and take actions such as redirect, content switch to a pool, header rewrite, or close the connection.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

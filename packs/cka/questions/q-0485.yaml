@@ -1,0 +1,13 @@
+id: cka-q-0485
+type: mcq
+domain: troubleshooting
+competency: network-troubleshooting
+prompt: An Ingress rule for /video exists, but requests to it return 503. The Ingress controller pods are Running. What do you check first?
+choices:
+- The node's /etc/cni/net.d, because Ingress rules are applied by the CNI
+- 'The backend Service: its selector, port and kubectl get endpoints'
+- The Ingress controller image, because 503 always means a bad version
+- The kube-proxy ConfigMap, since Ingress traffic skips the Services
+answer: 1
+explanation: 'Every Ingress rule points at a Service. A 503 from the controller usually means that Service has no ready endpoints: a wrong selector, wrong port name or number, or pods that are not Ready. kubectl describe ingress also shows the backends it resolved.'
+docs: https://kubernetes.io/docs/concepts/services-networking/ingress/

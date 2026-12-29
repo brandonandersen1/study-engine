@@ -1,0 +1,13 @@
+id: avi-q-0071
+type: mcq
+domain: lb-components
+competency: persistence
+prompt: Clients are behind a large proxy that hides their IPs. Why is client IP persistence a poor choice?
+choices:
+- The proxy strips cookies, which client IP persistence needs to work
+- Client IP persistence only works for UDP based applications
+- Many users share one IP, so they all stick to the same server
+- Client IP persistence is not allowed on L7 virtual services in Avi
+answer: 2
+explanation: When many clients appear as one IP, client IP persistence piles them onto one server. Cookie based persistence spreads them correctly.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

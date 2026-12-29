@@ -1,0 +1,13 @@
+id: avi-q-0020
+type: mcq
+domain: controller
+competency: auth
+prompt: Which remote authentication options can the Controller use for admin login?
+choices:
+- Only local users; remote auth is configured on vCenter
+- RADIUS only
+- LDAP, TACACS+ and SAML through auth profiles
+- Kerberos only, through vCenter SSO
+answer: 2
+explanation: Auth profiles support LDAP, TACACS+ and SAML, with auth mapping profiles that map groups to roles and tenants.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

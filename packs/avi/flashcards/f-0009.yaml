@@ -1,0 +1,6 @@
+id: avi-f-0009
+domain: service-engines
+competency: se-ops
+front: Three CLI places in Avi
+back: '1. Controller Linux bash (logs in /opt/avi/log). 2. Avi shell on the Controller: type shell, log in, then show, configure, switchto, export. Type bash to leave. 3. SE Linux CLI by SSH or attach serviceengine name: SE logs only, no show commands.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

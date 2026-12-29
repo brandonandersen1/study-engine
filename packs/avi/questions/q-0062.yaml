@@ -1,0 +1,13 @@
+id: avi-q-0062
+type: mcq
+domain: clouds
+competency: networking
+prompt: Which statement about SE management and data networks is correct?
+choices:
+- Both must be the same network so that the Controller can see the traffic
+- Only data networks are needed, because SEs report to the Controller in band
+- Management is SE to Controller; data carries VIP and server traffic
+- Data networks carry SE to Controller traffic; management carries VIPs
+answer: 2
+explanation: Keep management separate from data. SEs need management connectivity to the Controller cluster to receive config and send analytics.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-installation-guide.html

@@ -1,0 +1,13 @@
+id: avi-q-0153
+type: mcq
+domain: ssl-tls
+competency: certs
+prompt: A certificate is about to expire. How does Avi warn you?
+choices:
+- It silently swaps in a self signed certificate on the expiry date
+- It raises an expiry event and alert ahead of the expiration date
+- It disables the virtual service a week before the expiration date
+- It emails the CA automatically to request a replacement certificate
+answer: 1
+explanation: Certificate expiry alerts give you time to renew. Automated renewal can be set up with certificate management profiles (for example ACME).
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

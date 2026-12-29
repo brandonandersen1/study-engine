@@ -1,0 +1,6 @@
+id: avi-f-0016
+domain: lb-components
+competency: profiles
+front: Profiles on a virtual service
+back: 'Network profile = L4 (TCP proxy, TCP fast path, UDP fast path). Application profile = L7 behavior (HTTP: X-Forwarded-For, redirect to HTTPS, HSTS, compression, caching; also DNS, L4, SSL types). SSL/TLS profile = versions and ciphers. Analytics profile = health and log thresholds.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

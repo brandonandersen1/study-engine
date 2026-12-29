@@ -1,0 +1,13 @@
+id: avi-q-0022
+type: mcq
+domain: controller
+competency: tenancy
+prompt: Which role grants full control of all objects in a tenant?
+choices:
+- Application-Operator
+- WAF-Admin
+- Tenant-Admin
+- Security-Admin
+answer: 2
+explanation: Tenant-Admin has write access to everything in the tenant. System-Admin covers the whole system, while operator and specialty roles limit what users can change.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

@@ -1,0 +1,9 @@
+id: avi-r-0002
+type: recite
+domain: controller
+competency: cli
+prompt: You are in the Avi shell. What do you type to go back to the Controller's Linux bash prompt?
+accept:
+- ^bash$
+explanation: 'Accepted answer: bash'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

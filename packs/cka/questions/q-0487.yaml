@@ -1,0 +1,13 @@
+id: cka-q-0487
+type: mcq
+domain: arch
+competency: kubectl
+prompt: 'A task says: get the list of nodes in JSON format and store it in /opt/outputs/nodes.json. Which command does that?'
+choices:
+- kubectl get nodes -o jsonpath='{.items[*].metadata.name}' > /opt/outputs/nodes.json
+- kubectl describe nodes -o json > /opt/outputs/nodes.json
+- kubectl get nodes -o json > /opt/outputs/nodes.json
+- kubectl get nodes -o wide > /opt/outputs/nodes.json
+answer: 2
+explanation: -o json prints the full node list as a JSON List object, and > writes it to the file. -o wide is a table, describe has no -o flag, and jsonpath prints only the names, not JSON.
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

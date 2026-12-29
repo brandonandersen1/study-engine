@@ -1,0 +1,13 @@
+id: avi-q-0081
+type: mcq
+domain: lb-components
+competency: profiles
+prompt: An L7 HTTP application profile needs which network profile?
+choices:
+- No network profile
+- A TCP proxy profile
+- A TCP fast path profile
+- A UDP fast path profile
+answer: 1
+explanation: L7 processing needs the SE to terminate TCP, so HTTP application profiles go with TCP proxy.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

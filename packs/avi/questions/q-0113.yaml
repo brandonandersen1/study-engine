@@ -1,0 +1,13 @@
+id: avi-q-0113
+type: mcq
+domain: gslb
+competency: gslb-sites
+prompt: Where must federated GSLB objects such as GSLB services be configured?
+choices:
+- On the leader site, which replicates them to active followers
+- On a passive site, which owns the DNS zone
+- On each site separately, matching names by hand
+- On any active follower, which forwards them to the leader
+answer: 0
+explanation: All GSLB configuration is done on the leader. It applies changes locally, checks the result, then replicates to active follower sites.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-gslb-guide.html

@@ -1,0 +1,13 @@
+id: avi-q-0122
+type: mcq
+domain: gslb
+competency: gslb-dns
+prompt: What is a recommended practice for GSLB DNS virtual services?
+choices:
+- Run a single DNS virtual service only at the leader site
+- Host them on the Controller nodes instead of Service Engines
+- Put them on the same SE group as the busiest web application
+- Run them on a dedicated SE group at each active site that hosts DNS
+answer: 3
+explanation: DNS is mission critical. A dedicated SE group per DNS hosting site keeps it isolated, and several active sites give DNS redundancy.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-gslb-guide.html

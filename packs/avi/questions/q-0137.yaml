@@ -1,0 +1,13 @@
+id: avi-q-0137
+type: mcq
+domain: kubernetes
+competency: amko
+prompt: What does the Avi Multi-Cluster Kubernetes Operator (AMKO) add?
+choices:
+- A second AKO for high availability in the same cluster
+- Upgrades of Kubernetes nodes
+- Ingress for clusters without any CNI
+- GSLB for apps across several Kubernetes clusters
+answer: 3
+explanation: AMKO works with AKO to create GSLB services for apps deployed in multiple clusters and regions.
+docs: https://github.com/vmware/load-balancer-and-ingress-services-for-kubernetes

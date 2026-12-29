@@ -1,0 +1,13 @@
+id: avi-q-0042
+type: mcq
+domain: service-engines
+competency: se-net
+prompt: What is the difference between one arm and two arm SE deployments?
+choices:
+- One arm uses BGP for the VIP; two arm always uses ARP on a floating address
+- One arm has a single SE per group; two arm always has an SE pair in HA mode
+- One arm handles only L4 traffic; two arm is required for L7 virtual services
+- One arm uses the same data network for VIPs and servers; two arm uses separate ones
+answer: 3
+explanation: In one arm mode the VIP and the servers are reached through the same data interface. Two arm places the VIP and the servers on different networks.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

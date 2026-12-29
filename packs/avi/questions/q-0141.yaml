@@ -1,0 +1,13 @@
+id: avi-q-0141
+type: mcq
+domain: ssl-tls
+competency: ssl-termination
+prompt: How do you re-encrypt traffic from the SE to the pool servers?
+choices:
+- Add a second certificate to the virtual service
+- Use a TCP fast path network profile
+- Enable SSL on the pool with an SSL profile
+- Turn on HSTS in the application profile
+answer: 2
+explanation: Setting SSL on the pool makes the SE open TLS connections to servers. You can also validate server certificates with a PKI profile.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

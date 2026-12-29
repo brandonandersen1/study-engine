@@ -1,0 +1,13 @@
+id: avi-q-0011
+type: mcq
+domain: controller
+competency: cluster
+prompt: Two of three Controller nodes fail. What is the state of the Controller cluster?
+choices:
+- Read only, but still pushing configuration to Service Engines
+- Fully operational because the remaining node becomes the leader
+- Non operational until at least one more node comes back
+- Degraded but still accepts configuration changes from admins
+answer: 2
+explanation: Without quorum the cluster goes down. Service Engines keep forwarding traffic, but there is no control plane.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

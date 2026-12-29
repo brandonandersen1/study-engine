@@ -1,0 +1,13 @@
+id: avi-q-0160
+type: mcq
+domain: waf
+competency: waf-crs
+prompt: What is the Avi CRS?
+choices:
+- A list of TLS ciphers that Avi considers secure enough for WAF
+- Avi's tuned version of the OWASP Core Rule Set
+- A machine learning model that builds allow rules from app traffic
+- A list of client IP addresses known to belong to botnets and scanners
+answer: 1
+explanation: Avi CRS is the default signature protection, tuned for performance and accuracy in Avi's model.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-waf-guide.html

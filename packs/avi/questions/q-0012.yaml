@@ -1,0 +1,13 @@
+id: avi-q-0012
+type: mcq
+domain: controller
+competency: cluster
+prompt: What role does the leader node play in a Controller cluster?
+choices:
+- It is the only node allowed to serve the UI, API and CLI to admins
+- It holds the only copy of the configuration database for the cluster
+- It is the only node that receives metrics from Service Engines
+- It orchestrates process startup and shutdown across the cluster members
+answer: 3
+explanation: One node is elected leader and coordinates the cluster. Nearly all configuration can be made from any node; cluster settings themselves are the exception.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

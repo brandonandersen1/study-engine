@@ -1,0 +1,13 @@
+id: avi-q-0188
+type: mcq
+domain: automation
+competency: api
+prompt: Which API call returns the virtual service named web-vs?
+choices:
+- POST /api/virtualservice/find?web-vs
+- GET /api/vs/web-vs/config
+- GET /virtualservice/web-vs
+- GET /api/virtualservice?name=web-vs
+answer: 3
+explanation: Collections live under /api/<object>. Filter by name with ?name=. Add fields or include_name to shape output.
+docs: https://developer.broadcom.com/xapis/vmware-avi-load-balancer/latest/

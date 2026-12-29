@@ -1,0 +1,10 @@
+id: cka-r-0460
+type: recite
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: Open the kube-proxy DaemonSet in kube-system for editing.
+accept:
+- ^(kubectl|k) edit (daemonsets?|ds)[ /]kube-proxy(?=.*\s(?:(-n|--namespace)[= ]?kube-system)(?:\s|$)).*$
+- ^(kubectl|k) (-n|--namespace)[= ]?kube-system edit (daemonsets?|ds)[ /]kube-proxy$
+explanation: 'Accepted answer: kubectl -n kube-system edit ds kube-proxy'
+docs: https://kubernetes.io/docs/reference/command-line-tools-reference/kube-proxy/

@@ -1,0 +1,13 @@
+id: avi-q-0085
+type: mcq
+domain: lb-components
+competency: pool-groups
+prompt: In a pool group, how do priorities work?
+choices:
+- The lowest priority pool takes traffic first and the others are idle
+- All pools always get equal traffic and priority only affects the logs
+- The highest priority healthy pool gets traffic; others are backups
+- Priority sets the health monitor interval for each pool in the group
+answer: 2
+explanation: Pools with higher priority are used first. When they fail, traffic moves to the next priority, which gives backup pool behavior.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

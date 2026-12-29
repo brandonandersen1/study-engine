@@ -1,0 +1,45 @@
+id: avi
+name: Avi Load Balancer Admin (6V0-24.26)
+order: 2
+version: 2026.12.1
+format: mcq
+durationMinutes: 90
+passingScore: 70
+# Section list from the November 2026 exam guide. The guide gives no section weights, so these are estimates.
+domains:
+  - id: intro
+    name: Introduction to Avi
+    weight: 4
+  - id: controller
+    name: Controller Architecture
+    weight: 10
+  - id: service-engines
+    name: Service Engine Architecture
+    weight: 12
+  - id: clouds
+    name: Clouds and VCF
+    weight: 9
+  - id: lb-components
+    name: Load Balancing Components
+    weight: 14
+  - id: analytics
+    name: Analytics and Troubleshooting
+    weight: 10
+  - id: gslb
+    name: Global Site Load Balancing (GSLB)
+    weight: 8
+  - id: kubernetes
+    name: Kubernetes
+    weight: 7
+  - id: ssl-tls
+    name: SSL and TLS
+    weight: 8
+  - id: waf
+    name: WAF and API Protection
+    weight: 8
+  - id: upgrade
+    name: Installing, Backing Up and Upgrading Avi
+    weight: 5
+  - id: automation
+    name: Automating Avi
+    weight: 5

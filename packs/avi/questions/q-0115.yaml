@@ -1,0 +1,13 @@
+id: avi-q-0115
+type: mcq
+domain: gslb
+competency: gslb-sites
+prompt: Which sites can be promoted to GSLB leader if the leader is lost?
+choices:
+- Any follower, active or passive
+- Only active follower sites
+- Only third party sites
+- Only passive sites
+answer: 1
+explanation: Passive sites do not have the GSLB configuration, so only active followers can take over as leader.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-gslb-guide.html

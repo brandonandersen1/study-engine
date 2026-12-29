@@ -1,0 +1,13 @@
+id: avi-q-0043
+type: mcq
+domain: service-engines
+competency: se-net
+prompt: By default, what source IP do back end servers see for proxied traffic?
+choices:
+- The VIP address of the virtual service that took the request
+- The Controller cluster IP, which acts as the gateway for pools
+- The Service Engine's IP, because SEs source NAT by default
+- The original client IP, because SEs are always transparent
+answer: 2
+explanation: Avi is a full proxy and uses SNAT by default, so return traffic comes back through the SE. Use X-Forwarded-For or preserve client IP features if servers need the client address.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

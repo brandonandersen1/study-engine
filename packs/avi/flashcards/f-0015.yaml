@@ -1,0 +1,6 @@
+id: avi-f-0015
+domain: lb-components
+competency: health
+front: Active vs passive health monitoring
+back: 'Active: SEs send probes (ping, TCP, UDP, HTTP, HTTPS, DNS, external script and more). Passive: SEs watch real traffic for errors and timeouts. Use an HTTP or HTTPS monitor with expected codes to catch app errors that ping and TCP miss.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

@@ -1,0 +1,10 @@
+id: avi-r-0014
+type: recite
+domain: kubernetes
+competency: ako
+prompt: Show the AKO pod in the avi-system namespace.
+accept:
+- ^(kubectl|k) get pods?(?=.*\s(-n|--namespace)[= ]?avi-system(\s|$)).*$
+- ^(kubectl|k) (-n|--namespace)[= ]?avi-system get pods?$
+explanation: 'Accepted answer: kubectl get pods -n avi-system'
+docs: https://github.com/vmware/load-balancer-and-ingress-services-for-kubernetes

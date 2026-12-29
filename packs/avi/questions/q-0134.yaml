@@ -1,0 +1,13 @@
+id: avi-q-0134
+type: mcq
+domain: kubernetes
+competency: ako
+prompt: With serviceType ClusterIP in AKO, what are the pool members?
+choices:
+- Pod IPs, which SEs must be able to route to
+- Node IPs and NodePorts
+- The Kubernetes API server address
+- The Service's ClusterIP
+answer: 0
+explanation: ClusterIP mode sends traffic straight to pods. SEs need routes to pod CIDRs (AKO can program static routes) or a CNI that makes pods routable. NodePort mode uses node IPs and NodePorts instead.
+docs: https://github.com/vmware/load-balancer-and-ingress-services-for-kubernetes

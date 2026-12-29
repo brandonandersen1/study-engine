@@ -1,0 +1,13 @@
+id: avi-q-0102
+type: mcq
+domain: analytics
+competency: logs
+prompt: In a client log, what does the end to end timing break down?
+choices:
+- Client RTT, server RTT, app time, transfer
+- DNS, IPAM and cloud connector timing
+- SE CPU, memory, disk and NIC usage at the time
+- Controller API, database and UI processing time
+answer: 0
+explanation: Each log shows where time went, which lets you tell if latency is on the client network, the server network or the app.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

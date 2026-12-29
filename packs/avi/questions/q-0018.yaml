@@ -1,0 +1,13 @@
+id: avi-q-0018
+type: mcq
+domain: controller
+competency: sizing
+prompt: What drives the size of a Controller node?
+choices:
+- Total throughput passing through the Service Engines
+- Number of admins logged in to the UI at once
+- Number of pool servers behind each virtual service
+- Object counts, SE counts and analytics
+answer: 3
+explanation: 'Controller size covers control plane scale: objects, SEs and metrics and logs. Throughput is a Service Engine sizing question.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-installation-guide.html

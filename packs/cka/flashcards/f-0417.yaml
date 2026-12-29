@@ -1,0 +1,6 @@
+id: cka-f-0417
+domain: networking
+competency: service-types
+front: Which way of exposing an app fits which need?
+back: 'Inside the cluster only: ClusterIP (the default). Outside on a port on every node: NodePort (30000 to 32767). Outside on a real external IP: LoadBalancer (cloud or MetalLB). Many apps routed by host name or URL path through one entry point, often with TLS: Ingress or Gateway API, which still points at Services. Clue for Ingress: the task mentions a host name, a path, or an IngressClass.'
+docs: https://kubernetes.io/docs/concepts/services-networking/service/

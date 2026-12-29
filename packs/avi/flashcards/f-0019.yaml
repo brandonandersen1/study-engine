@@ -1,0 +1,6 @@
+id: avi-f-0019
+domain: analytics
+competency: logs
+front: Reading an Avi client log
+back: Each log shows client RTT, server RTT, app response time and data transfer time, plus the server picked, response code, and which policies or WAF rules matched. Significant logs by default; enable non significant logs for a set time to see every request.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

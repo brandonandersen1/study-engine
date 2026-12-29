@@ -1,0 +1,13 @@
+id: avi-q-0173
+type: mcq
+domain: waf
+competency: api-protection
+prompt: How does Avi WAF help protect APIs?
+choices:
+- It replaces API authentication by issuing tokens to each client
+- It blocks all POST requests and allows only GET requests to APIs
+- It rewrites every API call to use GraphQL before it reaches servers
+- It inspects JSON and XML bodies and API parameters
+answer: 3
+explanation: The WAF parses JSON and XML payloads for signature checks and positive security, so APIs get the same protection as web forms.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-waf-guide.html

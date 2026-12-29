@@ -1,0 +1,13 @@
+id: cka-q-0481
+type: mcq
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: To fix a flag on kube-proxy, where do you make the change?
+choices:
+- /var/lib/kubelet/config.yaml on each node, where kube-proxy reads its flags
+- /etc/kubernetes/manifests/kube-proxy.yaml, like the other control plane pods
+- The kube-proxy pod itself, with kubectl edit pod, so the kubelet restarts it
+- The kube-proxy DaemonSet, with kubectl -n kube-system edit ds kube-proxy
+answer: 3
+explanation: Unlike the API server, scheduler and controller manager (static pods), kube-proxy runs as a DaemonSet. Edit the DaemonSet and it replaces the pods on every node. Its settings also live in the kube-proxy ConfigMap.
+docs: https://kubernetes.io/docs/reference/command-line-tools-reference/kube-proxy/

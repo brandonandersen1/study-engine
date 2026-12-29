@@ -1,0 +1,13 @@
+id: avi-q-0074
+type: mcq
+domain: lb-components
+competency: health
+prompt: What does a passive health monitor do?
+choices:
+- Pings the Controller to confirm each SE is still healthy and up
+- Checks the vCenter VM state of each pool server before using it
+- Sends synthetic requests to each server on a schedule from the SE
+- Watches real client traffic and marks servers down on errors or timeouts
+answer: 3
+explanation: Passive monitoring uses live traffic results. Active monitors send probes. Avi uses passive monitoring together with any active monitors you add.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

@@ -1,0 +1,13 @@
+id: avi-q-0135
+type: mcq
+domain: kubernetes
+competency: ako
+prompt: Which AKO custom resource changes settings on a virtual service for a specific FQDN, such as a WAF policy or TLS certificate?
+choices:
+- GSLBConfig
+- HostRule
+- HTTPRule
+- AviInfraSetting
+answer: 1
+explanation: HostRule tunes the virtual service for an FQDN. HTTPRule tunes paths (pool settings such as algorithm or health monitor), and AviInfraSetting picks SE groups and networks.
+docs: https://github.com/vmware/load-balancer-and-ingress-services-for-kubernetes

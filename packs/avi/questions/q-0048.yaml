@@ -1,0 +1,13 @@
+id: avi-q-0048
+type: mcq
+domain: clouds
+competency: cloud-types
+prompt: In a vCenter cloud with write access, who creates the Service Engine VMs?
+choices:
+- SDDC Manager, as part of every workload domain deployment
+- The vSphere admin, from the SE OVA, before any VS is created
+- The Controller, automatically, through vCenter
+- The first virtual service, which clones a template on demand
+answer: 2
+explanation: With write access the Controller uses vCenter credentials to deploy, configure and delete SE VMs and attach their NICs as needed.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-installation-guide.html

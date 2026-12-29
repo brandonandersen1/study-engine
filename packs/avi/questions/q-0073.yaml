@@ -1,0 +1,13 @@
+id: avi-q-0073
+type: mcq
+domain: lb-components
+competency: persistence
+prompt: Which persistence type relies on a cookie that the application server itself sets, such as JSESSIONID?
+choices:
+- App cookie persistence
+- Client IP persistence
+- TLS persistence
+- HTTP cookie persistence
+answer: 0
+explanation: App cookie persistence reads the server's own session cookie and maps it to the server that issued it.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

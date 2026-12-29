@@ -1,0 +1,15 @@
+id: cka-q-0499
+type: multi
+domain: arch
+competency: kubectl
+prompt: Which commands print every container image used by pods in all namespaces? (Select all that apply.)
+choices:
+- kubectl get pods -A -o jsonpath='{.spec.containers[*].image}'
+- kubectl describe pods -A -o jsonpath='{.items[*].image}'
+- kubectl get pods -A -o custom-columns=IMAGE:.spec.containers[*].image
+- kubectl get pods -A -o jsonpath='{.items[*].spec.containers[*].image}'
+answer:
+- 2
+- 3
+explanation: Both walk every pod and every container. The option without .items looks at the List object, which has no spec, and describe has no -o flag.
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

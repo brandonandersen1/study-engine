@@ -1,0 +1,13 @@
+id: avi-q-0100
+type: mcq
+domain: analytics
+competency: logs
+prompt: You need to see every request for a virtual service while troubleshooting. What do you enable?
+choices:
+- A packet capture on every pool server
+- A new analytics profile with no thresholds
+- Non significant (full client) logs for a set duration
+- Debug mode on the Controller leader node
+answer: 2
+explanation: Enabling non significant logs for a limited time captures all transactions without storing them permanently.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

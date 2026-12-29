@@ -1,0 +1,10 @@
+id: cka-r-0464
+type: recite
+domain: arch
+competency: kubectl
+prompt: Print every node's name and CPU capacity, one node per line (use range, with a tab or space between the two values).
+accept:
+- ^(kubectl|k) get (nodes?|no)(?=.*\s(-o|--output)[= ]?jsonpath=('\{range\ \.items\[\*\]\}\{\.metadata\.name\}\{"\\t"\}\{\.status\.capacity\.cpu\}\{"\\n"\}\{end\}')(\s|$)).*$
+- ^(kubectl|k) get (nodes?|no)(?=.*\s(-o|--output)[= ]?jsonpath=('\{range\ \.items\[\*\]\}\{\.metadata\.name\}\{"\ "\}\{\.status\.capacity\.cpu\}\{"\\n"\}\{end\}')(\s|$)).*$
+explanation: 'Accepted answer: kubectl get nodes -o jsonpath=''{range .items[*]}{.metadata.name}{"\t"}{.status.capacity.cpu}{"\n"}{end}'''
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

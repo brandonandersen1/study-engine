@@ -1,0 +1,6 @@
+id: avi-f-0030
+domain: waf
+competency: waf-modes
+front: WAF rollout steps
+back: 1. Attach a new WAF policy (cloned from System-WAF-Policy) in detection mode. 2. Watch logs and fix false positives (exceptions, allowlist). 3. Optionally use mode delegation to enforce some rules first. 4. Switch the policy to enforcement. New CRS rules arrive in detection.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-waf-guide.html

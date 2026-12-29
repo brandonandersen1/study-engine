@@ -1,0 +1,13 @@
+id: avi-q-0155
+type: mcq
+domain: ssl-tls
+competency: ssl-termination
+prompt: With SSL offload on the SE, what extra visibility do you gain?
+choices:
+- Packet captures on the client devices
+- Nothing; offload only saves server CPU
+- Visibility into pool server CPU and memory use
+- L7 analytics, policies and WAF
+answer: 3
+explanation: Once the SE decrypts, it can log URLs, apply HTTP policies, run WAF and measure app response time.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

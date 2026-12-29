@@ -1,0 +1,13 @@
+id: avi-q-0063
+type: mcq
+domain: clouds
+competency: cloud-types
+prompt: What is the effect of setting a default SE group per cloud?
+choices:
+- It sets the HA mode for every SE group in the cloud to N+M permanently
+- New virtual services in that cloud are placed on it unless you pick another group
+- It disables manual placement for all virtual services in that cloud
+- Every SE in the cloud is forced into that group and others are deleted
+answer: 1
+explanation: Each cloud has a Default-Group SE group. Virtual services use it unless you choose a different SE group.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

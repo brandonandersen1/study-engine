@@ -1,0 +1,13 @@
+id: cka-q-0489
+type: mcq
+domain: arch
+competency: kubectl
+prompt: You want one pod name per line instead of all names on one line. Which template does that?
+choices:
+- '{.items[*].metadata.name}{"\n"}'
+- '{.items[*].metadata.name\n}'
+- '{.items[*].metadata.name}{range}{"\n"}{end}'
+- '{range .items[*]}{.metadata.name}{"\n"}{end}'
+answer: 3
+explanation: range ... end loops over each item, and {"\n"} prints a newline after each name. Without range, [*] prints every value space separated on one line.
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

@@ -1,0 +1,13 @@
+id: avi-q-0080
+type: mcq
+domain: lb-components
+competency: profiles
+prompt: What is the difference between a TCP proxy and a TCP fast path network profile?
+choices:
+- TCP proxy is only for L4 virtual services; fast path is for L7
+- TCP proxy uses DSR; fast path always uses source NAT on the SE
+- TCP proxy is for UDP traffic; fast path is for TCP traffic only
+- TCP proxy terminates the TCP connection on the SE; fast path does not
+answer: 3
+explanation: TCP proxy gives full proxy features (separate client and server TCP, L7 visibility). Fast path forwards packets with minimal processing for higher performance at L4.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

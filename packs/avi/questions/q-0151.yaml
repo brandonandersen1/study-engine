@@ -1,0 +1,13 @@
+id: avi-q-0151
+type: mcq
+domain: ssl-tls
+competency: ssl-perf
+prompt: What most affects how many new TLS handshakes per second an SE can do?
+choices:
+- SE disk size and log retention
+- GSLB algorithm
+- Number of pool servers
+- SE vCPUs and the key type
+answer: 3
+explanation: TLS handshakes are CPU heavy. More vCPUs and ECC keys raise transactions per second.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

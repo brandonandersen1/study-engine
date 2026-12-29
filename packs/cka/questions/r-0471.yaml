@@ -1,0 +1,9 @@
+id: cka-r-0471
+type: recite
+domain: storage
+competency: pv
+prompt: Sort all PersistentVolumes by capacity (smallest first) and save the default kubectl get pv table output to /opt/outputs/storage-capacity-sorted.txt.
+accept:
+- ^(kubectl|k) get(?=[^>]*\s(pv|persistentvolumes?)(\s|$))(?=[^>]*\s--sort-by[= ]'?\{?\.?spec\.capacity\.storage\}?'?(\s|$))(?![^>]*\s(-o|--output)[= ]?\S)[^>]*> ?/opt/outputs/storage-capacity-sorted\.txt$
+explanation: 'Accepted answer: kubectl get pv --sort-by=.spec.capacity.storage > /opt/outputs/storage-capacity-sorted.txt. --sort-by is ascending, so smallest comes first, and leaving out -o keeps the default table with all columns.'
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

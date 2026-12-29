@@ -1,0 +1,13 @@
+id: cka-q-0479
+type: mcq
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: A ConfigMap with keys config.conf and kubeconfig.conf is mounted as a volume at /var/lib/kube-proxy in a pod. Where do those files exist?
+choices:
+- In /etc/kubernetes on the control plane node, next to the static manifests
+- Inside the pod's container at /var/lib/kube-proxy, one file per key
+- On the node's disk at /var/lib/kube-proxy, where the kubelet copies them
+- In etcd only; the container reads them through the API on every start
+answer: 1
+explanation: A ConfigMap volume creates the files inside the container. Looking in /var/lib/kube-proxy on the host shows nothing useful. Check them with kubectl get cm kube-proxy -n kube-system -o yaml or kubectl exec into the pod.
+docs: https://kubernetes.io/docs/concepts/configuration/configmap/#using-configmaps-as-files-from-a-pod

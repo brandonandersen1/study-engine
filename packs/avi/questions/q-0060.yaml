@@ -1,0 +1,13 @@
+id: avi-q-0060
+type: mcq
+domain: clouds
+competency: cloud-types
+prompt: You need a VIP in a network that the Controller knows nothing about in a no access cloud. What must you do?
+choices:
+- Deploy and connect SEs to that network yourself
+- Nothing; the Controller discovers it from the pool servers
+- Create a GSLB site for the network
+- Add the network to vCenter, and Avi plugs a NIC automatically
+answer: 0
+explanation: In a no access cloud the Controller cannot attach NICs. You place SEs on the needed networks, and the Controller then configures the data plane.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-installation-guide.html

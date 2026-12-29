@@ -1,14 +1,14 @@
 # CKA blueprint coverage
 
-Source: CNCF CKA curriculum (github.com/cncf/curriculum, cka/README.md). Counts include questions, recite drills and flashcards. Total: 442 items.
+Source: CNCF CKA curriculum (github.com/cncf/curriculum, cka/README.md). Counts include questions, recite drills and flashcards. Total: 488 items.
 
 | Domain | Exam weight | Items | Share of pack |
 | --- | --- | --- | --- |
-| Troubleshooting | 30% | 131 | 29% |
-| Cluster Architecture | 25% | 111 | 25% |
-| Services and Networking | 20% | 116 | 26% |
-| Workloads and Scheduling | 15% | 58 | 13% |
-| Storage | 10% | 26 | 5% |
+| Troubleshooting | 30% | 144 | 30% |
+| Cluster Architecture | 25% | 137 | 28% |
+| Services and Networking | 20% | 121 | 25% |
+| Workloads and Scheduling | 15% | 58 | 12% |
+| Storage | 10% | 28 | 6% |
 
 ## Cluster Architecture, Installation and Configuration (25%)
 
@@ -22,7 +22,7 @@ Source: CNCF CKA curriculum (github.com/cncf/curriculum, cka/README.md). Counts 
 | Helm and Kustomize | 27 |
 | Extension interfaces (CNI, CSI, CRI) | 9 |
 | CRDs and operators | 7 |
-| General (architecture, kubectl, security contexts) | 18 |
+| General (architecture, kubectl, jsonpath, security contexts) | 44 |
 
 ## Workloads and Scheduling (15%)
 
@@ -40,9 +40,9 @@ Source: CNCF CKA curriculum (github.com/cncf/curriculum, cka/README.md). Counts 
 | --- | --- |
 | Connectivity between pods | 19 |
 | Network Policies | 15 |
-| Service types and endpoints | 24 |
+| Service types and endpoints | 27 |
 | Gateway API | 21 |
-| Ingress controllers and resources | 11 |
+| Ingress controllers and resources | 13 |
 | CoreDNS | 26 |
 
 ## Storage (10%)
@@ -51,15 +51,15 @@ Source: CNCF CKA curriculum (github.com/cncf/curriculum, cka/README.md). Counts 
 | --- | --- |
 | Storage classes and dynamic provisioning | 10 |
 | Volume types, access modes, reclaim policies | 11 |
-| Persistent volumes and claims | 5 |
+| Persistent volumes and claims | 7 |
 
 ## Troubleshooting (30%)
 
 | Competency | Items |
 | --- | --- |
 | Clusters and nodes | 28 |
-| Cluster components | 35 |
+| Cluster components | 45 |
 | Resource usage monitoring | 8 |
 | Container output streams | 8 |
-| Services and networking | 21 |
-| Pod failure states (supports all of the above) | 31 |
+| Services and networking | 23 |
+| Pod failure states (supports all of the above) | 32 |

@@ -1,0 +1,6 @@
+id: avi-f-0005
+domain: controller
+competency: auth
+front: Admin access building blocks
+back: Users get roles (System-Admin, Tenant-Admin, Application-Operator and others) per tenant. Remote auth uses an auth profile (LDAP, TACACS+ or SAML) plus an auth mapping profile that maps groups or attributes to tenants and roles.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

@@ -1,0 +1,6 @@
+id: avi-f-0012
+domain: clouds
+competency: networking
+front: Routing for SE data traffic
+back: 'Lives in the cloud''s VRF context: default gateway, static routes, BGP peers and ECMP. The Controller management routes are separate and do not affect how SEs reach servers or clients.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

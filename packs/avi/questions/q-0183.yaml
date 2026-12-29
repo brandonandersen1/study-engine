@@ -1,0 +1,13 @@
+id: avi-q-0183
+type: mcq
+domain: upgrade
+competency: upgrade-flow
+prompt: Why does SE group HA design matter during upgrades?
+choices:
+- The Controller upgrade fails if any SE group uses N+M mode
+- Virtual services need somewhere to run while each SE restarts
+- SE groups with buffer SEs are skipped by the upgrade process
+- Upgrades only work for SE groups in legacy active/standby mode
+answer: 1
+explanation: Active/Active or enough N+M buffer capacity lets virtual services keep running as SEs are upgraded one by one.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

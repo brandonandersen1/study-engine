@@ -1,0 +1,13 @@
+id: cka-q-0500
+type: mcq
+domain: storage
+competency: pv
+prompt: You run kubectl get pv --sort-by=.spec.capacity.storage. In what order are the PVs listed?
+choices:
+- Ascending, so smallest first; there is no flag to reverse it
+- In the order the PVs were created, since sizes are text
+- Descending, so largest first, unless you add the --asc flag
+- Ascending only for numbers; quantities like 1Gi sort as text
+answer: 0
+explanation: --sort-by always sorts ascending, and kubectl compares resource quantities by value, so 500Mi comes before 1Gi. For largest first you would reverse the lines yourself (for example with tac), which also moves the header to the bottom.
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

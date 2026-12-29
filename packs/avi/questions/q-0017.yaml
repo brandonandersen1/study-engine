@@ -1,0 +1,13 @@
+id: avi-q-0017
+type: mcq
+domain: controller
+competency: cluster
+prompt: You convert a standalone Controller to a three node cluster. Which node becomes the leader?
+choices:
+- The incumbent Controller
+- The node with the lowest management IP
+- A new node, so the incumbent can be upgraded
+- Whichever new node finished deployment first
+answer: 0
+explanation: The incumbent becomes the leader and invites the two new nodes, then the cluster performs a warm reboot that takes a few minutes.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

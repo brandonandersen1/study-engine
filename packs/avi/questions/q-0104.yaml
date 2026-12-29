@@ -1,0 +1,13 @@
+id: avi-q-0104
+type: mcq
+domain: analytics
+competency: troubleshoot
+prompt: A virtual service is down. Its pool servers are all marked down by an HTTP monitor expecting 200, but the app returns 301. What is the fix?
+choices:
+- Accept 3xx in the monitor or probe a path that returns 200
+- Increase the number of SEs in the group so the VS can scale
+- Switch the virtual service from TCP proxy to TCP fast path
+- Change the pool algorithm from least connections to round robin
+answer: 0
+explanation: The monitor's expectation must match the app. A redirect response fails a monitor that only accepts 2xx.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

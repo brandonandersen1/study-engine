@@ -1,0 +1,13 @@
+id: avi-q-0144
+type: mcq
+domain: ssl-tls
+competency: certs
+prompt: What can you do from the Avi certificate page?
+choices:
+- Only view certificates that vCenter pushes to the Controller
+- Only generate certificates; importing is done with the API
+- Import certs, make CSRs or self signed certs
+- Only import PFX files that were made on another load balancer
+answer: 2
+explanation: Avi manages certificates and keys centrally and raises alerts before certificates expire.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

@@ -1,0 +1,13 @@
+id: avi-q-0116
+type: mcq
+domain: gslb
+competency: gslb-sites
+prompt: What is an external (third party) GSLB site?
+choices:
+- A DNS server outside Avi that holds a copy of the GSLB zone
+- A site running another vendor's load balancer whose VIPs can be GSLB members
+- A follower site that has lost contact with the leader for some time
+- An Avi site that runs in a public cloud instead of on premises
+answer: 1
+explanation: Third party sites have no Avi Controller. Avi active sites health check their VIPs so they can be used as members.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-gslb-guide.html

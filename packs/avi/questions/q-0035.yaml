@@ -1,0 +1,13 @@
+id: avi-q-0035
+type: mcq
+domain: service-engines
+competency: se-group
+prompt: What does a Service Engine group define?
+choices:
+- The pool servers and health monitors that every virtual service will use
+- Shared settings for its SEs, such as HA mode, sizing, placement and scaling limits
+- The tenants and roles allowed to log in to the Controller UI and API
+- The DNS names and VIP ranges that every new virtual service will get
+answer: 1
+explanation: 'An SE group is a template plus a set of SEs: vCPU, memory, disk, HA mode, max SEs, virtual services per SE, buffer and placement rules. A virtual service is placed on one SE group.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

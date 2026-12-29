@@ -1,0 +1,17 @@
+id: avi-q-0170
+type: multi
+domain: waf
+competency: security
+prompt: Which application security features does Avi offer besides WAF signatures? (Select all that apply.)
+choices:
+- Endpoint agents on client PCs
+- Rate limiting
+- Antivirus scanning of server disks
+- IP reputation
+- Bot management
+answer:
+- 1
+- 3
+- 4
+explanation: Avi adds DDoS protection, rate limiting, IP reputation, geo blocking, bot detection and L3/L4 ACLs.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

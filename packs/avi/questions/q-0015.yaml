@@ -1,0 +1,13 @@
+id: avi-q-0015
+type: mcq
+domain: controller
+competency: cluster
+prompt: What is the requirement for network latency between Controller cluster nodes?
+choices:
+- Round trip time below 200 ms between nodes
+- No requirement as long as TCP 443 is open
+- Round trip time below 20 ms between nodes
+- Round trip time below 1 ms on a dedicated link
+answer: 2
+explanation: 'Controller nodes must be close together: the RTT between any two nodes must be under 20 milliseconds.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

@@ -1,0 +1,13 @@
+id: avi-q-0163
+type: mcq
+domain: waf
+competency: waf-paranoia
+prompt: Which pairing fits the WAF paranoia guidance?
+choices:
+- 'Public app: paranoia off'
+- 'Any app in detection mode: extreme paranoia'
+- 'Low risk app with no tuning time: extreme paranoia'
+- 'High risk app with time for tuning: higher paranoia'
+answer: 3
+explanation: Pick paranoia by application risk and the resources available to tune false positives.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-waf-guide.html

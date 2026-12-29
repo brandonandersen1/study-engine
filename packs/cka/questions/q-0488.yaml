@@ -1,0 +1,13 @@
+id: cka-q-0488
+type: mcq
+domain: arch
+competency: kubectl
+prompt: Which jsonpath prints the names of all pods returned by kubectl get pods?
+choices:
+- '{$.pods[*].name}'
+- '{.items[*].metadata.name}'
+- '{.items.metadata.name[*]}'
+- '{.metadata.name}'
+answer: 1
+explanation: kubectl get pods returns a List, so the pods are under .items. [*] walks every item. {.metadata.name} only works on a single object such as kubectl get pod web.
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

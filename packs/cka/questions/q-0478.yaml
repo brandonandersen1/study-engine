@@ -1,0 +1,13 @@
+id: cka-q-0478
+type: mcq
+domain: troubleshooting
+competency: component-troubleshooting
+prompt: 'kube-proxy is in CrashLoopBackOff. Its log says: open /var/lib/kube-proxy/configuration.conf: no such file or directory. The kube-proxy ConfigMap, mounted at /var/lib/kube-proxy, has keys config.conf and kubeconfig.conf. What is the simplest fix?'
+choices:
+- Edit the kube-proxy pod and change --config, since the pod owns the flag
+- Point --config at kubeconfig.conf, since it already exists in that folder
+- Edit the DaemonSet so --config points to /var/lib/kube-proxy/config.conf
+- Create configuration.conf in /var/lib/kube-proxy on the node's own disk
+answer: 2
+explanation: Each ConfigMap key becomes a file in the mount folder, so the file is config.conf. Fix the flag in the DaemonSet (or rename the key). Editing the pod won't stick, the host folder isn't what the pod sees, and kubeconfig.conf is a different kind of file.
+docs: https://kubernetes.io/docs/reference/command-line-tools-reference/kube-proxy/

@@ -1,0 +1,13 @@
+id: avi-q-0143
+type: mcq
+domain: ssl-tls
+competency: ssl-profiles
+prompt: Allowing an old protocol such as SSL 3.0 in the SSL profile affects which health score component?
+choices:
+- The anomaly penalty
+- The resources penalty
+- The performance score
+- The security penalty
+answer: 3
+explanation: Avi rates the SSL configuration; weak versions or ciphers add a security penalty to the virtual service health score.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

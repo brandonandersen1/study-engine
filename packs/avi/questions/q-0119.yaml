@@ -1,0 +1,13 @@
+id: avi-q-0119
+type: mcq
+domain: gslb
+competency: gslb-algorithms
+prompt: Which GSLB algorithm sends users to the closest site based on their location?
+choices:
+- Priority
+- Geolocation
+- Round robin
+- Consistent hash
+answer: 1
+explanation: Geo based balancing uses a geo database to map the client (or its resolver) to a location and picks the nearest member.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-gslb-guide.html

@@ -1,0 +1,13 @@
+id: avi-q-0040
+type: mcq
+domain: service-engines
+competency: se-sizing
+prompt: What is the recommended minimum SE sizing for running WAF?
+choices:
+- 1 vCPU and 1 GB of RAM
+- 8 vCPUs and 32 GB of RAM
+- 4 vCPUs and 2 GB of RAM
+- 2 vCPUs and at least 4 GB of RAM
+answer: 3
+explanation: Application security features such as WAF need more resources; the WAF guide recommends at least 2 vCPUs and 4 GB RAM per SE.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-waf-guide.html

@@ -1,0 +1,13 @@
+id: avi-q-0093
+type: mcq
+domain: analytics
+competency: health-score
+prompt: What color does Avi use for a health score from 85 to 100?
+choices:
+- Yellow
+- Blue
+- Orange
+- Green
+answer: 3
+explanation: Green is 85 to 100, yellow 65 to 84, orange 1 to 64, and red shows a down object.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

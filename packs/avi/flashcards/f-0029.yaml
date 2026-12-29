@@ -1,0 +1,6 @@
+id: avi-f-0029
+domain: ssl-tls
+competency: pki
+front: Mutual TLS in Avi
+back: PKI profile holds the trusted CA certs and CRL settings. Set client certificate validation to require in the HTTP application profile and attach the PKI profile. The SE rejects clients without a valid cert.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

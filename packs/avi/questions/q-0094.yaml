@@ -1,0 +1,13 @@
+id: avi-q-0094
+type: mcq
+domain: analytics
+competency: health-score
+prompt: A virtual service shows a health score of 70. What color is it?
+choices:
+- Green
+- Red
+- Orange
+- Yellow
+answer: 3
+explanation: Yellow covers 65 to 84.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

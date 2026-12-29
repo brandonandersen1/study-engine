@@ -1,0 +1,13 @@
+id: avi-q-0176
+type: mcq
+domain: upgrade
+competency: upgrade-flow
+prompt: In what order does an Avi upgrade normally happen?
+choices:
+- Service Engine groups first, then the Controller cluster
+- Pool servers, then SEs, then the Controller
+- All SEs and Controllers at the same moment
+- Controller cluster first, then Service Engine groups
+answer: 3
+explanation: The Controller is upgraded first. SE groups follow, and can be upgraded later in their own maintenance windows.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

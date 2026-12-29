@@ -1,0 +1,13 @@
+id: avi-q-0107
+type: mcq
+domain: analytics
+competency: alerts
+prompt: What is the relationship between events and alerts in Avi?
+choices:
+- Events are only for SEs and alerts are only for the Controller
+- Alerts are logs that are kept for longer than events are kept
+- Alerts are raised when configured conditions on events or metrics are met
+- Alerts and events are the same thing shown on two different tabs
+answer: 2
+explanation: Events record state and config changes. Alert configs watch for events or metric thresholds and trigger alert actions such as email, syslog, SNMP traps or webhooks.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

@@ -1,0 +1,13 @@
+id: cka-q-0477
+type: mcq
+domain: troubleshooting
+competency: network-troubleshooting
+prompt: You applied Flannel's manifest as is (pod network 10.244.0.0/16) on a cluster built with a 172.17.0.0/16 pod CIDR. The node turns Ready. What happens to the app?
+choices:
+- Pods may start, but traffic between them fails until the CIDRs match
+- The node stays NotReady until you delete and recreate the cluster
+- Everything works, because Flannel adopts the cluster's CIDR on its own
+- Flannel refuses to start and logs an error about the wrong CIDR
+answer: 0
+explanation: A Ready node only proves a CNI is configured. If Flannel's Network in net-conf.json doesn't match the cluster's pod CIDR, routing between pods breaks. Download the manifest and edit Network before applying.
+docs: https://github.com/flannel-io/flannel

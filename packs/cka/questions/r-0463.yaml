@@ -1,0 +1,9 @@
+id: cka-r-0463
+type: recite
+domain: arch
+competency: kubectl
+prompt: Print the image of every container in pod web.
+accept:
+- ^(kubectl|k) get (pods? web|pods?/web)(?=.*\s(-o|--output)[= ]?jsonpath=('\{\.spec\.containers\[\*\]\.image\}'|"\{\.spec\.containers\[\*\]\.image\}"|\{\.spec\.containers\[\*\]\.image\})(\s|$)).*$
+explanation: 'Accepted answer: kubectl get pod web -o jsonpath=''{.spec.containers[*].image}'''
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

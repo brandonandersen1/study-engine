@@ -1,0 +1,13 @@
+id: avi-q-0044
+type: mcq
+domain: service-engines
+competency: se-net
+prompt: How can an SE advertise a VIP with BGP?
+choices:
+- Through a static route on each pool server that points to the SE IP
+- Through the Controller, which peers with routers on behalf of all SEs
+- Through the vCenter cloud connector, which writes host routes to ESXi
+- Through a BGP peering profile in the VRF context, so SEs advertise VIP routes
+answer: 3
+explanation: BGP is configured on the VRF context with peers. SEs advertise VIPs as host routes, which also enables ECMP scale out across SEs.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

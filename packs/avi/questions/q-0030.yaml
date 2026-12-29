@@ -1,0 +1,13 @@
+id: avi-q-0030
+type: mcq
+domain: service-engines
+competency: se-ha
+prompt: Which HA mode is designed to mimic a pair of hardware appliances during a migration?
+choices:
+- Elastic HA Active/Active
+- Elastic HA N+M
+- GSLB active/passive sites
+- Legacy HA Active/Standby
+answer: 3
+explanation: Legacy Active/Standby uses exactly two SEs and emulates the classic appliance pair, which eases migration from hardware load balancers.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

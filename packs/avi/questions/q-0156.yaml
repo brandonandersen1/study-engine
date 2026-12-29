@@ -1,0 +1,13 @@
+id: avi-q-0156
+type: mcq
+domain: waf
+competency: waf-modes
+prompt: What are the two modes of a WAF policy?
+choices:
+- Passive and inline
+- Detection and enforcement
+- Learning and blocking
+- Monitor and redirect
+answer: 1
+explanation: Detection logs matches without blocking. Enforcement blocks matching requests and logs them as rejected.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-waf-guide.html

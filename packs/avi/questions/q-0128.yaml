@@ -1,0 +1,13 @@
+id: avi-q-0128
+type: mcq
+domain: kubernetes
+competency: ako
+prompt: What does the Avi Kubernetes Operator (AKO) do?
+choices:
+- Runs the Avi data plane inside each Kubernetes node as a DaemonSet of SEs
+- Replaces kube-proxy so that Services are handled by the Controller directly
+- Deploys a second Avi Controller inside the cluster to manage Kubernetes apps
+- Turns Kubernetes objects into Avi virtual services through the API
+answer: 3
+explanation: AKO is a pod in the cluster that translates Ingress, Routes, Gateway API and LoadBalancer Services into Avi objects. Service Engines stay outside the cluster.
+docs: https://github.com/vmware/load-balancer-and-ingress-services-for-kubernetes

@@ -1,0 +1,13 @@
+id: avi-q-0064
+type: mcq
+domain: lb-components
+competency: algorithms
+prompt: What is the default load balancing algorithm for an Avi pool?
+choices:
+- Consistent hash
+- Fastest response
+- Round robin
+- Least connections
+answer: 3
+explanation: Pools default to least connections, which sends new connections to the server with the fewest open connections.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

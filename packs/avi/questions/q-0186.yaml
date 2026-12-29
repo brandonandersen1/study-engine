@@ -1,0 +1,13 @@
+id: avi-q-0186
+type: mcq
+domain: automation
+competency: api
+prompt: Which header selects the tenant for an API call?
+choices:
+- X-Tenant-ID
+- X-Avi-Version
+- X-Avi-Tenant
+- Referer
+answer: 2
+explanation: X-Avi-Tenant scopes the request to a tenant; without it, calls use the default (admin) tenant.
+docs: https://developer.broadcom.com/xapis/vmware-avi-load-balancer/latest/

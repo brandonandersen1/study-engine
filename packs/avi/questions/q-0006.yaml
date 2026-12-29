@@ -1,0 +1,13 @@
+id: avi-q-0006
+type: mcq
+domain: intro
+competency: platform
+prompt: What is a pool in Avi?
+choices:
+- The set of Service Engines that host one virtual service at a time
+- The group of back end servers a virtual service sends traffic to
+- A range of VIP addresses reserved for new virtual services in a cloud
+- A group of Controller nodes that share configuration and quorum
+answer: 1
+explanation: A pool holds the back end servers plus the load balancing algorithm, persistence and health monitors. Service Engines live in Service Engine groups, not pools.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

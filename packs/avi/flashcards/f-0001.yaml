@@ -1,0 +1,6 @@
+id: avi-f-0001
+domain: intro
+competency: platform
+front: 'Avi object chain for a basic app: what connects to what?'
+back: Client hits the VsVip (the VIP). The virtual service listens on service ports and applies application, network and SSL profiles plus policies. It sends requests to a pool (servers, algorithm, persistence, health monitors), or to a pool group. The virtual service is placed on Service Engines from a Service Engine group in a cloud.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

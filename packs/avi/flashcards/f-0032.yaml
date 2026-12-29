@@ -1,0 +1,6 @@
+id: avi-f-0032
+domain: waf
+competency: security
+front: Avi security beyond WAF
+back: 'Network security policy (IP, IP group, geo, IP reputation ACLs), rate limiting, DDoS protection (SYN cookies, attack detection), bot management, HTTP security policies. Recommended SE sizing for WAF: 2 vCPUs and 4 GB RAM or more.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

@@ -1,0 +1,17 @@
+id: avi-q-0152
+type: multi
+domain: ssl-tls
+competency: ssl-termination
+prompt: Which are valid TLS designs with Avi? (Select all that apply.)
+choices:
+- Terminate on the SE and send plain HTTP to servers
+- Terminate on vCenter, which hands keys to the SEs
+- Pass TLS through at L4 so the servers terminate it
+- Terminate on the SE and re-encrypt to servers
+- Terminate on the Controller and forward to the SE
+answer:
+- 0
+- 2
+- 3
+explanation: SSL offload, SSL everywhere (re-encrypt) and L4 passthrough are all possible. The Controller never handles data traffic.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

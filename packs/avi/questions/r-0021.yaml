@@ -1,0 +1,9 @@
+id: avi-r-0021
+type: recite
+domain: automation
+competency: sdk
+prompt: Install the Avi Python SDK with pip.
+accept:
+- ^pip3? install avisdk$
+explanation: 'Accepted answer: pip install avisdk'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/automation-guide.html

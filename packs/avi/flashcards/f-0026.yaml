@@ -1,0 +1,6 @@
+id: avi-f-0026
+domain: kubernetes
+competency: ako
+front: AKO install and checks
+back: Helm install into avi-system with values for controller host, cloud name, clusterName (unique per cluster) and networks. Check with kubectl get pods -n avi-system and kubectl logs ako-0 -n avi-system. AKO runs as the ako StatefulSet, so the pod is ako-0.
+docs: https://github.com/vmware/load-balancer-and-ingress-services-for-kubernetes

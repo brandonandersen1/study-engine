@@ -1,0 +1,13 @@
+id: avi-q-0191
+type: mcq
+domain: automation
+competency: sdk
+prompt: Which Terraform provider manages Avi objects?
+choices:
+- vmware/nsxt
+- hashicorp/avi
+- avinetworks/vantage-cloud
+- vmware/avi
+answer: 3
+explanation: The vmware/avi provider maps Avi objects to Terraform resources so you can manage them as code.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/automation-guide.html

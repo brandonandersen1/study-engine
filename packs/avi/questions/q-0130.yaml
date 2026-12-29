@@ -1,0 +1,13 @@
+id: avi-q-0130
+type: mcq
+domain: kubernetes
+competency: ako
+prompt: How is AKO usually installed on a Kubernetes cluster?
+choices:
+- As an OVA deployed in vCenter next to the Controller
+- With a Helm chart into the avi-system namespace
+- With kubeadm as part of the control plane
+- From the Avi shell with configure ako
+answer: 1
+explanation: AKO is installed with Helm. Its values (Controller address, cloud, cluster name, network settings) go into a ConfigMap that AKO reads.
+docs: https://github.com/vmware/load-balancer-and-ingress-services-for-kubernetes

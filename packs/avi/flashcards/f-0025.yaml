@@ -1,0 +1,6 @@
+id: avi-f-0025
+domain: kubernetes
+competency: ako
+front: AKO custom resources
+back: 'HostRule: per FQDN settings (TLS cert, WAF policy, app profile). HTTPRule: per path pool settings (algorithm, health monitor, TLS re-encrypt). AviInfraSetting: SE group, VIP networks, via IngressClass or Gateway. AMKO adds GSLB across clusters.'
+docs: https://github.com/vmware/load-balancer-and-ingress-services-for-kubernetes

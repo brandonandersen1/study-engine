@@ -1,0 +1,13 @@
+id: avi-q-0057
+type: mcq
+domain: clouds
+competency: networking
+prompt: What is a VRF context in Avi used for?
+choices:
+- A GSLB setting that selects which site answers a DNS query first
+- A tenant level license that controls which features apps can use
+- A routing domain with SE routes and BGP settings
+- An SSL profile that pins specific ciphers to particular clients
+answer: 2
+explanation: VRF contexts isolate routing. Default routes, static routes and BGP peers for SE data traffic are defined in the VRF context of the cloud.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

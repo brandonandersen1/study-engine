@@ -1,0 +1,13 @@
+id: avi-q-0174
+type: mcq
+domain: upgrade
+competency: install
+prompt: How is the Avi Controller usually deployed in vSphere?
+choices:
+- From an ESXi VIB installed on every host
+- From the Controller OVA
+- From the NSX Manager marketplace only
+- As a container on the vCenter appliance
+answer: 1
+explanation: Deploy the OVA, give it a management IP, then log in to set the admin password, DNS, NTP, backup passphrase and the first cloud.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-installation-guide.html

@@ -1,0 +1,13 @@
+id: avi-q-0133
+type: mcq
+domain: kubernetes
+competency: ako
+prompt: Why must each AKO instance mapped to the same Avi cloud have a unique clusterName?
+choices:
+- AKO names and tags its Avi objects with it
+- The Controller uses it as the admin login for that cluster's API calls
+- It sets the Kubernetes cluster's own DNS domain for all its Services
+- It becomes the SE group's HA mode name for virtual service placement
+answer: 0
+explanation: AKO prefixes and tags objects with the cluster name. Two clusters with the same name would overwrite each other's objects.
+docs: https://github.com/vmware/load-balancer-and-ingress-services-for-kubernetes

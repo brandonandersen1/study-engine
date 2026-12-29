@@ -1,0 +1,13 @@
+id: avi-q-0157
+type: mcq
+domain: waf
+competency: waf-modes
+prompt: What is the recommended way to roll WAF out to an existing application?
+choices:
+- Run the WAF on a separate SE group with no connection to the live app
+- Start in detection, tune false positives, then switch to enforcement
+- Start in enforcement at extreme paranoia, then relax rules as users complain
+- Enable enforcement only on the pool servers that receive the most traffic
+answer: 1
+explanation: Detection mode lets you see what would be blocked. Once legitimate traffic is no longer flagged, move to enforcement.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-waf-guide.html

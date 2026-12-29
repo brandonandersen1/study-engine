@@ -1,0 +1,9 @@
+id: avi-r-0010
+type: recite
+domain: lb-components
+competency: health
+prompt: In the Avi shell, show detailed server state for the pool named web-pool.
+accept:
+- ^show pool web-pool server detail$
+explanation: 'Accepted answer: show pool web-pool server detail'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

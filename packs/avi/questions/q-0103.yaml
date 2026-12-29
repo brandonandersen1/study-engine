@@ -1,0 +1,13 @@
+id: avi-q-0103
+type: mcq
+domain: analytics
+competency: troubleshoot
+prompt: Users report slowness. The logs show high app response time and normal client and server RTT. Where is the problem?
+choices:
+- The SE data path
+- The server network
+- The client network
+- The application
+answer: 3
+explanation: Normal RTTs rule out the networks. High app response time means the server takes long to answer.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

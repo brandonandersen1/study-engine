@@ -1,0 +1,6 @@
+id: avi-f-0024
+domain: kubernetes
+competency: ako
+front: AKO translation table
+back: Service type LoadBalancer = L4 virtual service. Ingress or OpenShift Route = L7 virtual service on a shared SNI or EVH parent with a child per host. Gateway API objects are supported too. Pool members are pod IPs (ClusterIP mode) or node IPs and NodePorts (NodePort mode). SEs run outside the cluster.
+docs: https://github.com/vmware/load-balancer-and-ingress-services-for-kubernetes

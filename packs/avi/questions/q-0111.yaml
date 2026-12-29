@@ -1,0 +1,13 @@
+id: avi-q-0111
+type: mcq
+domain: gslb
+competency: gslb-arch
+prompt: How does Avi GSLB steer clients to a site?
+choices:
+- Through DNS answers from Avi DNS virtual services
+- By proxying every request through the leader site's SEs
+- By redirecting clients with HTTP 302 responses from the Controller
+- By advertising one anycast VIP from all sites with BGP
+answer: 0
+explanation: GSLB is DNS based. A DNS virtual service answers for a global FQDN with the IP of a healthy site chosen by the GSLB algorithm.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-gslb-guide.html

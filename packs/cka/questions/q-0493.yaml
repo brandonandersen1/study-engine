@@ -1,0 +1,13 @@
+id: cka-q-0493
+type: mcq
+domain: arch
+competency: kubectl
+prompt: A Secret has a key named tls.crt. Which jsonpath prints its value?
+choices:
+- '{.data.tls.crt}'
+- '{.data.tls\.crt}'
+- '{.data[tls.crt]}'
+- '{.data.''tls.crt''}'
+answer: 1
+explanation: Dots inside a key name must be escaped with a backslash, otherwise jsonpath reads tls and crt as two levels. The value is base64, so pipe it to base64 -d to read it.
+docs: https://kubernetes.io/docs/reference/kubectl/jsonpath/

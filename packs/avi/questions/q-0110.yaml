@@ -1,0 +1,13 @@
+id: avi-q-0110
+type: mcq
+domain: analytics
+competency: health-score
+prompt: Which part of the health score reflects clients getting errors or slow responses?
+choices:
+- The resources penalty
+- The anomaly penalty
+- The security penalty
+- The performance score
+answer: 3
+explanation: Performance (up to 100) drops when clients see errors or responses beyond the satisfactory latency thresholds in the analytics profile.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

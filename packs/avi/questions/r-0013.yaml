@@ -1,0 +1,9 @@
+id: avi-r-0013
+type: recite
+domain: analytics
+competency: troubleshoot
+prompt: In the Avi shell, show the REST API call behind every command for the rest of the session.
+accept:
+- ^terminal display_api_details$
+explanation: 'Accepted answer: terminal display_api_details'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

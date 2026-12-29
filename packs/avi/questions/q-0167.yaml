@@ -1,0 +1,13 @@
+id: avi-q-0167
+type: mcq
+domain: waf
+competency: waf-policy
+prompt: In what order does a WAF policy evaluate request processing?
+choices:
+- Allowlist, then positive security, then application rules, then signatures
+- Application rules, then signatures, then allowlist, then positive security
+- Signatures, then allowlist, then positive security, then application rules
+- Positive security, then signatures, then application rules, then allowlist
+answer: 0
+explanation: 'The WAF policy tabs reflect the flow: allowlist first, then positive security and application signatures, with CRS signatures as the final check.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-waf-guide.html

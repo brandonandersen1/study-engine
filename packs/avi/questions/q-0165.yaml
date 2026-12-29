@@ -1,0 +1,13 @@
+id: avi-q-0165
+type: mcq
+domain: waf
+competency: waf-psm
+prompt: How are positive security rules created?
+choices:
+- Only by downloading them from the OWASP project
+- By application learning, scanner import or manually
+- Automatically from vCenter tags
+- Only by Broadcom support
+answer: 1
+explanation: The learning engine samples traffic to learn normal parameters and builds the PSM group. You can also import or write rules.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-waf-guide.html

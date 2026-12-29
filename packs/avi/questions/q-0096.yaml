@@ -1,0 +1,13 @@
+id: avi-q-0096
+type: mcq
+domain: analytics
+competency: health-score
+prompt: An SE runs at high CPU for a five minute average. Which part of the health score goes up?
+choices:
+- The anomaly penalty
+- The resources penalty
+- The performance score
+- The security penalty
+answer: 1
+explanation: Constrained resources on SEs or servers (CPU, memory, disk) raise the resources penalty.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

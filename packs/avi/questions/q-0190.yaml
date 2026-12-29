@@ -1,0 +1,13 @@
+id: avi-q-0190
+type: mcq
+domain: automation
+competency: sdk
+prompt: What is the name of the Avi Python SDK package?
+choices:
+- pyavi
+- avi-python
+- vmware-alb-sdk
+- avisdk
+answer: 3
+explanation: pip install avisdk gives you ApiSession, a client that handles login, CSRF and versions.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/automation-guide.html

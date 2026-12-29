@@ -1,0 +1,13 @@
+id: avi-q-0132
+type: mcq
+domain: kubernetes
+competency: ako
+prompt: What do Ingress objects usually map to with AKO?
+choices:
+- Shared L7 parent virtual services
+- One dedicated SE group per Ingress object
+- Static routes on the Controller
+- L4 virtual services only
+answer: 0
+explanation: AKO shards Ingress hosts onto shared parent virtual services to save VIPs, with child virtual services for each host.
+docs: https://github.com/vmware/load-balancer-and-ingress-services-for-kubernetes

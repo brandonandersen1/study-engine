@@ -1,0 +1,13 @@
+id: avi-q-0079
+type: mcq
+domain: lb-components
+competency: profiles
+prompt: Which profile type controls HTTP features such as X-Forwarded-For, HTTP to HTTPS redirect and HSTS?
+choices:
+- Analytics profile
+- Application profile
+- SSL/TLS profile
+- Network profile
+answer: 1
+explanation: The application profile defines L7 behavior. The network profile defines L4 behavior (TCP proxy, TCP fast path, UDP).
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

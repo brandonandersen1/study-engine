@@ -1,0 +1,13 @@
+id: avi-q-0068
+type: mcq
+domain: lb-components
+competency: algorithms
+prompt: A server is twice as large as the others. How do you send it about twice the traffic?
+choices:
+- Put it in its own pool with a higher priority
+- Set a higher ratio on that pool server
+- Change the pool algorithm to fastest response
+- Add it to the pool twice with the same IP and port
+answer: 1
+explanation: Each server has a ratio (weight). Algorithms use it so higher ratio servers receive proportionally more traffic.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

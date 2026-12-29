@@ -1,0 +1,13 @@
+id: avi-q-0046
+type: mcq
+domain: service-engines
+competency: se-ops
+prompt: You SSH to a Service Engine. Which statement is true?
+choices:
+- You get the full Avi shell with every configure and show command
+- There are no Avi show commands there; you get the SE's Linux CLI
+- You are redirected to the Controller shell for the same session
+- You can only run the debug virtualservice packet capture command
+answer: 1
+explanation: The SE Linux CLI is for SE logs and OS level checks. Object state and configuration come from the Avi shell on the Controller.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

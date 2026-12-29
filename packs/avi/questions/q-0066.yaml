@@ -1,0 +1,13 @@
+id: avi-q-0066
+type: mcq
+domain: lb-components
+competency: algorithms
+prompt: Which algorithm sends traffic to the server that responds fastest?
+choices:
+- Least load
+- Fewest tasks
+- Core affinity
+- Fastest response
+answer: 3
+explanation: Fastest response uses observed response times. It suits pools with servers of different speeds.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

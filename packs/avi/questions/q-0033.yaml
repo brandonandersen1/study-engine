@@ -1,0 +1,17 @@
+id: avi-q-0033
+type: multi
+domain: service-engines
+competency: se-ha
+prompt: Rank the HA modes correctly. Which statements are true? (Select all that apply.)
+choices:
+- Legacy Active/Standby gives the fastest failover
+- N+M uses SE resources most efficiently
+- N+M failover is instant because every VS already runs on two SEs
+- Active/Active keeps a VS running on a second SE during a failure
+- Active/Active uses fewer SE resources than N+M for the same apps
+answer:
+- 0
+- 1
+- 3
+explanation: Legacy and Active/Active trade efficiency for speed because a standby or second copy already runs. N+M is efficient but a failed SE's virtual services must be placed on buffer capacity.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

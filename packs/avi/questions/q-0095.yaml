@@ -1,0 +1,13 @@
+id: avi-q-0095
+type: mcq
+domain: analytics
+competency: health-score
+prompt: What can cause a security penalty on a virtual service?
+choices:
+- Traffic far above the usual seasonal level
+- High SE CPU for a five minute average
+- A weak SSL configuration or an active DoS attack
+- A pool server that fails its HTTP health monitor
+answer: 2
+explanation: Security penalty covers SSL configuration risks (such as weak protocols or ciphers) and DDoS events. SE CPU is a resource penalty; unusual traffic is an anomaly penalty.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/monitoring-and-operability-guide.html

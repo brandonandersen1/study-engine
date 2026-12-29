@@ -1,0 +1,6 @@
+id: cka-f-0415
+domain: troubleshooting
+competency: node-troubleshooting
+front: Pods are Pending with a not-ready taint and CoreDNS is stuck in ContainerCreating. How do you trace it?
+back: 'Pending + not-ready taint means check kubectl get nodes (NotReady). CoreDNS in ContainerCreating means no pod network. Confirm: no CNI pods (kubectl get pods -A | grep -E "flannel|calico|cilium"), empty /etc/cni/net.d, and cni plugin not initialized in journalctl -u kubelet. Fix: install a CNI whose pod CIDR matches the cluster''s.'
+docs: https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/

@@ -1,0 +1,13 @@
+id: avi-q-0075
+type: mcq
+domain: lb-components
+competency: health
+prompt: Which active health monitor checks that a web server returns an expected status code?
+choices:
+- TCP monitor
+- HTTP monitor
+- Ping monitor
+- UDP monitor
+answer: 1
+explanation: HTTP and HTTPS monitors send a request and check the response code and optionally content. TCP only checks the port opens; ping only checks reachability.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

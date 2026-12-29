@@ -1,0 +1,17 @@
+id: avi-q-0016
+type: multi
+domain: controller
+competency: cluster
+prompt: You are adding two nodes to turn a standalone Controller into a three node cluster. Which statements are true? (Select all that apply.)
+choices:
+- The new follower nodes must have only factory default configuration
+- All nodes should have the same CPU, memory and disk sizing
+- Followers should run the same base and patch version as the leader
+- The incumbent standalone node becomes a follower and a new node leads
+- Followers must be restored from the leader's configuration backup first
+answer:
+- 0
+- 1
+- 2
+explanation: Deploy new nodes, do not configure them beyond the setup wizard, keep versions and sizing identical, then add them from the incumbent. The incumbent becomes the leader and the cluster warm reboots.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

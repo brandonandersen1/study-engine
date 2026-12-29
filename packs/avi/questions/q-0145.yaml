@@ -1,0 +1,13 @@
+id: avi-q-0145
+type: mcq
+domain: ssl-tls
+competency: certs
+prompt: Why attach both an RSA and an ECC certificate to one virtual service?
+choices:
+- Clients that support ECC get faster handshakes; others still get RSA
+- Avi requires two certificates on every HTTPS virtual service
+- The ECC certificate is used only for traffic to the pool servers
+- One certificate is for port 80 and the other is for port 443
+answer: 0
+explanation: Dual certificates let the SE pick ECC when the client supports it, keeping RSA for compatibility.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

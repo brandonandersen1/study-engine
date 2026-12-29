@@ -1,0 +1,6 @@
+id: avi-f-0035
+domain: automation
+competency: api
+front: Avi API essentials
+back: 'Base path /api/<object> (virtualservice, pool, serviceengine and more). Filter with ?name=. Session auth: POST /login, then send X-CSRFToken and Referer on writes. Headers: X-Avi-Version (pin behavior), X-Avi-Tenant (tenant scope). CLI --api-detail shows the call behind a command.'
+docs: https://developer.broadcom.com/xapis/vmware-avi-load-balancer/latest/

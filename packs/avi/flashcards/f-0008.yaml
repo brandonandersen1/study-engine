@@ -1,0 +1,6 @@
+id: avi-f-0008
+domain: service-engines
+competency: se-net
+front: How a request flows through an SE (default)
+back: Client to VIP on the SE data NIC. The SE terminates the connection (full proxy), applies policies, picks a pool server, and opens a new connection from its own IP (SNAT) to the server. The response returns to the SE and then to the client.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

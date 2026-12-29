@@ -1,0 +1,9 @@
+id: avi-r-0012
+type: recite
+domain: analytics
+competency: troubleshoot
+prompt: In the Avi shell, start the debug options for the virtual service web-vs (used for packet capture).
+accept:
+- ^debug virtualservice web-vs$
+explanation: 'Accepted answer: debug virtualservice web-vs'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-administration-guide.html

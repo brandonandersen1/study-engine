@@ -1,0 +1,13 @@
+id: avi-q-0149
+type: mcq
+domain: ssl-tls
+competency: hsts
+prompt: Users who type http:// should be sent to https://. What is the simplest way in Avi?
+choices:
+- Turn on HSTS only, which redirects users on their very first visit as well
+- Add port 80 and enable the HTTP to HTTPS redirect option
+- Create a second virtual service with a pool that only contains the HTTPS VIP
+- Change the SSL profile to allow plain HTTP on port 443 for older clients
+answer: 1
+explanation: With ports 80 and 443 on the virtual service, the HTTP to HTTPS redirect setting sends a redirect for plain HTTP requests.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-app-security-guide-32-1-ditamap.html

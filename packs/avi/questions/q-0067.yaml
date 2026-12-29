@@ -1,0 +1,13 @@
+id: avi-q-0067
+type: mcq
+domain: lb-components
+competency: algorithms
+prompt: Which algorithm simply rotates through servers in order?
+choices:
+- Round robin
+- Fastest response
+- Consistent hash
+- Least connections
+answer: 0
+explanation: Round robin ignores load. Use ratio (server weights) to send more traffic to bigger servers.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

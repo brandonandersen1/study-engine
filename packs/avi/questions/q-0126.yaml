@@ -1,0 +1,17 @@
+id: avi-q-0126
+type: multi
+domain: gslb
+competency: gslb-arch
+prompt: Which statements about Avi GSLB are true? (Select all that apply.)
+choices:
+- A passive site's virtual services can still be GSLB pool members
+- Active sites keep full mesh connectivity with each other
+- Passive sites can become leader if they have the most apps
+- All client traffic passes through the leader site's SEs
+- Each active site can host GSLB DNS for redundancy
+answer:
+- 0
+- 1
+- 4
+explanation: GSLB uses full mesh between active sites, DNS on several active sites, and members anywhere including passive and third party sites.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-gslb-guide.html

@@ -1,0 +1,13 @@
+id: avi-q-0061
+type: mcq
+domain: clouds
+competency: vcf
+prompt: Which VCF component offers Kubernetes clusters that use Avi for LoadBalancer services and ingress?
+choices:
+- vSphere Kubernetes Service (VKS)
+- VCF Operations for Logs
+- vSphere Lifecycle Manager images
+- SDDC Manager's lifecycle management
+answer: 0
+explanation: VKS clusters on a Supervisor use Avi. AKO can be deployed automatically into the Supervisor so Kubernetes services get Avi virtual services.
+docs: https://github.com/vmware/load-balancer-and-ingress-services-for-kubernetes

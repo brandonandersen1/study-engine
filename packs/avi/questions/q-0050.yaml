@@ -1,0 +1,13 @@
+id: avi-q-0050
+type: mcq
+domain: clouds
+competency: cloud-types
+prompt: What is a key benefit of an NSX cloud in Avi?
+choices:
+- NSX Manager becomes the Avi Controller and stores all the configuration
+- NSX Edge nodes run the Avi data plane, so no Service Engines are needed
+- The NSX distributed firewall replaces the need for any Avi health monitors
+- The Controller uses NSX Manager and vCenter to automate SE placement on NSX segments
+answer: 3
+explanation: An NSX cloud connects Avi to NSX Manager (and the vCenters behind it). The Controller plugs SE data NICs into NSX overlay segments and handles routing on Tier-1 gateways.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-installation-guide.html

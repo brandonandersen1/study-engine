@@ -1,0 +1,6 @@
+id: avi-f-0002
+domain: intro
+competency: platform
+front: Control plane vs data plane in Avi
+back: 'Control plane: the Controller (1 or 3 nodes). It holds config, talks to clouds such as vCenter and NSX, places virtual services, scales SEs and runs analytics. Data plane: Service Engines. They proxy and balance the traffic and keep working with their last config if the Controller is down.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

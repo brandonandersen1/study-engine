@@ -1,0 +1,13 @@
+id: avi-q-0027
+type: mcq
+domain: service-engines
+competency: se-ha
+prompt: In Elastic HA N+M, what does M stand for?
+choices:
+- The minimum number of SEs each virtual service is placed on at all times
+- The number of virtual services placed on each SE before scaling out
+- Spare capacity, in SEs, kept to absorb M SE failures without losing capacity
+- The maximum number of Service Engines the group may ever create in total
+answer: 2
+explanation: N is the minimum number of SEs needed to place the virtual services (based on virtual services per SE). M is the buffer, shown as Buffer Service Engines.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-configuration-guide.html

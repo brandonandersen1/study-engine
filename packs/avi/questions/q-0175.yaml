@@ -1,0 +1,13 @@
+id: avi-q-0175
+type: mcq
+domain: upgrade
+competency: install
+prompt: Which settings does the Controller's initial setup ask for?
+choices:
+- The SE group HA mode and the GSLB leader site for the deployment
+- License keys for each SE and the vCenter root password
+- Pool servers, virtual services and the WAF policy for the first app
+- Admin password, DNS and NTP servers, backup passphrase, and the first cloud
+answer: 3
+explanation: The wizard sets system basics. Apps and SE groups come after.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-installation-guide.html
