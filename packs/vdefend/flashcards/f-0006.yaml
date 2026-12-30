@@ -1,0 +1,6 @@
+id: vdefend-f-0006
+domain: dfw
+competency: dfw-categories
+front: DFW categories in order
+back: 'Ethernet (L2) then L3: Emergency (quarantine, urgent overrides), Infrastructure (DNS, NTP, AD, backup), Environment (zones like prod vs dev), Application (per app rules, default rule last). Top down, first match wins.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

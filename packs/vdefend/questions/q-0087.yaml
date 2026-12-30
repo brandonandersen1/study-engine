@@ -1,0 +1,17 @@
+id: vdefend-q-0087
+type: multi
+domain: ssp-intelligence
+competency: intelligence
+prompt: Which are benefits of planning segmentation with Security Intelligence? (Select all that apply.)
+choices:
+- Rules based on real observed traffic
+- Automatic patching of guest operating systems
+- No need to review rules before publishing
+- Faster creation of groups and rules
+- Visibility into unprotected flows
+answer:
+- 0
+- 3
+- 4
+explanation: It speeds up and de-risks segmentation, but rules still need human review.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

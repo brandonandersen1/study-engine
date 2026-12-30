@@ -1,0 +1,13 @@
+id: vdefend-q-0204
+type: mcq
+domain: ssp-intelligence
+competency: ssp
+prompt: Which statement describes SSP's role best?
+choices:
+- The Edge node routing engine
+- The kernel module enforcing DFW rules
+- A data lake and services platform for vDefend
+- A guest OS antivirus
+answer: 2
+explanation: SSP stores flows and events and hosts analytics services.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

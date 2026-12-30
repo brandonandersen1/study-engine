@@ -1,0 +1,13 @@
+id: vdefend-q-0099
+type: mcq
+domain: ssp-intelligence
+competency: ssp
+prompt: What happens to enforcement if SSP goes offline?
+choices:
+- All traffic is dropped until SSP returns
+- Enforcement continues; analytics pause
+- NSX Manager deletes rules that SSP recommended
+- All distributed firewall rules stop being enforced
+answer: 1
+explanation: SSP is an analytics and services platform, not the datapath.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

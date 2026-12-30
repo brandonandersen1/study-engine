@@ -1,0 +1,9 @@
+id: vdefend-r-0008
+type: recite
+domain: context-identity
+competency: context-profiles
+prompt: Type the name of the object you attach to a DFW rule to match App IDs and FQDNs.
+accept:
+- ^(context profile|Context Profile|Context profile)$
+explanation: 'Accepted answer: context profile'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

@@ -1,0 +1,13 @@
+id: vdefend-q-0173
+type: mcq
+domain: operations
+competency: automation
+prompt: Which API style lets you create groups, services and policies in one request?
+choices:
+- The hierarchical Policy API
+- The vCenter MOB
+- SNMP set commands
+- The legacy Manager API, one object per call
+answer: 0
+explanation: The hierarchical API takes a tree of objects in one PATCH, which suits automation and GitOps.
+docs: https://www.vmware.com/docs/beginners-guide-to-automation-with-vdefend-firewall

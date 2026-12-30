@@ -1,0 +1,13 @@
+id: vdefend-q-0036
+type: mcq
+domain: architecture
+competency: licensing
+prompt: In VCF 9, how do vDefend licenses usually reach NSX?
+choices:
+- vDefend needs no license in VCF 9 because it is included
+- Through VCF licensing, synced from Broadcom's console
+- They are typed into the SSP installer during deployment only
+- Each ESXi host needs a license file copied to its local disk
+answer: 1
+explanation: VCF 9 uses a central licensing flow. vDefend remains a separately licensed advanced service.
+docs: https://knowledge.broadcom.com/external/article/395111/counting-cores-for-vmware-vdefend-firewa.html

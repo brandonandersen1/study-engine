@@ -1,0 +1,13 @@
+id: vdefend-q-0043
+type: mcq
+domain: dfw
+competency: dfw-categories
+prompt: Which category holds per application rules such as web tier to app tier on port 8443?
+choices:
+- Application
+- Environment
+- Infrastructure
+- Ethernet
+answer: 0
+explanation: Application holds the most specific rules for each app. The default rule is the last rule of this category.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

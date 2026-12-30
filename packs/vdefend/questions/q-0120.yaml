@@ -1,0 +1,13 @@
+id: vdefend-q-0120
+type: mcq
+domain: gateway-baremetal-containers
+competency: gateway-fw
+prompt: Where does the gateway firewall run?
+choices:
+- On every VM's vNIC
+- On vCenter
+- On Tier-0 and Tier-1 gateways, realized on NSX Edge nodes
+- On the SSP
+answer: 2
+explanation: Gateway firewall protects north-south traffic and traffic between gateways at the Edge.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

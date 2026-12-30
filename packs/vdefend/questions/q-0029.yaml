@@ -1,0 +1,13 @@
+id: vdefend-q-0029
+type: mcq
+domain: architecture
+competency: fw-architecture
+prompt: What must happen to an ESXi cluster before DFW rules apply to its VMs?
+choices:
+- vCenter must be replaced
+- Every VM must get a new IP address
+- The cluster must be moved to the management domain
+- The hosts must be prepared for NSX
+answer: 3
+explanation: Host preparation installs the NSX kernel modules that enforce DFW rules.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

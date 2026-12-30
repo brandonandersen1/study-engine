@@ -1,0 +1,13 @@
+id: vdefend-q-0191
+type: mcq
+domain: operations
+competency: automation
+prompt: What should automation scripts do before changing production policy?
+choices:
+- Skip logging
+- Disable the DFW during the change
+- Test, review and apply idempotent changes
+- Delete all existing rules first
+answer: 2
+explanation: 'Treat policy changes like code deployments: test, review, then apply.'
+docs: https://www.vmware.com/docs/beginners-guide-to-automation-with-vdefend-firewall

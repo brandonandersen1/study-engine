@@ -1,0 +1,9 @@
+id: vdefend-r-0006
+type: recite
+domain: dfw
+competency: dfw-logging
+prompt: On an ESXi host, follow the DFW packet log live.
+accept:
+- ^tail -f /var/log/dfwpktlogs\.log$
+explanation: 'Accepted answer: tail -f /var/log/dfwpktlogs.log'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

@@ -1,0 +1,13 @@
+id: vdefend-q-0100
+type: mcq
+domain: ssp-intelligence
+competency: intelligence
+prompt: Which is a good first scope for building recommendations?
+choices:
+- Only the management domain
+- One well understood application at a time
+- Only VMs without tags
+- Every VM in the data center at once
+answer: 1
+explanation: Starting per app keeps recommendations reviewable and builds confidence before wider rollout.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

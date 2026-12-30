@@ -1,0 +1,13 @@
+id: vdefend-q-0169
+type: mcq
+domain: threat-prevention
+competency: idps
+prompt: Which statement about distributed IDPS and encrypted traffic is accurate?
+choices:
+- Encrypted traffic is always dropped
+- IDPS only inspects encrypted traffic
+- Encrypted payloads limit what it can inspect
+- Distributed IDPS decrypts all TLS traffic by default
+answer: 2
+explanation: IDPS can still use metadata and handshakes, but payload signatures need clear text.
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

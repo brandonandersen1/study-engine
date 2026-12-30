@@ -1,0 +1,13 @@
+id: vdefend-q-0119
+type: mcq
+domain: context-identity
+competency: context-profiles
+prompt: Recent vDefend releases greatly expanded which context capability?
+choices:
+- The number of vCenter roles
+- The number of Application IDs for Layer 7 visibility
+- The maximum VM memory
+- The number of supported VLANs
+answer: 1
+explanation: vDefend 9.1 added thousands of new App IDs for finer L7 control.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

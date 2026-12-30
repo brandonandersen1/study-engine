@@ -1,0 +1,13 @@
+id: vdefend-q-0106
+type: mcq
+domain: context-identity
+competency: context-profiles
+prompt: Why use an App ID instead of only a port in a rule?
+choices:
+- App IDs make the rule stateless and faster
+- It matches the app on any port
+- App IDs encrypt traffic
+- Ports cannot be used in DFW rules
+answer: 1
+explanation: Deep packet inspection identifies the protocol (for example SSH or SSL), so attackers cannot tunnel other traffic over an allowed port.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

@@ -1,0 +1,13 @@
+id: vdefend-q-0132
+type: mcq
+domain: gateway-baremetal-containers
+competency: containers
+prompt: Why is lateral protection important for containers?
+choices:
+- Containers cannot be reached over the network
+- Pods can talk freely by default
+- Containers never run with vulnerabilities
+- Kubernetes blocks all traffic by default
+answer: 1
+explanation: Kubernetes networking is flat by default; policy is needed to stop lateral movement.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

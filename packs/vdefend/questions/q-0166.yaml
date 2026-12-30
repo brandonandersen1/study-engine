@@ -1,0 +1,13 @@
+id: vdefend-q-0166
+type: mcq
+domain: threat-prevention
+competency: nta
+prompt: Which data source does NTA analyze?
+choices:
+- Disk snapshots
+- vCenter task history
+- Guest registry hives
+- Network flow data collected from enforcement points
+answer: 3
+explanation: NTA uses flow telemetry, which is why it runs on SSP with the other analytics.
+docs: https://www.vmware.com/docs/vmware-nsx-ndr-so

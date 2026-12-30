@@ -1,0 +1,13 @@
+id: vdefend-q-0207
+type: mcq
+domain: dfw
+competency: dfw-rules
+prompt: Which is the best way to quarantine an infected VM quickly?
+choices:
+- Delete the VM from vCenter immediately
+- Tag it and use an Emergency rule that drops traffic for that tag
+- Remove it from all groups by hand
+- Change its IP address
+answer: 1
+explanation: Tag based quarantine in Emergency wins over all lower categories and can be automated.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

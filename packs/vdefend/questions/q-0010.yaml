@@ -1,0 +1,13 @@
+id: vdefend-q-0010
+type: mcq
+domain: fundamentals
+competency: threat-landscape
+prompt: Why is virtual patching useful?
+choices:
+- It disables vulnerable services inside the guest automatically
+- It installs operating system patches through the hypervisor without reboots
+- IDPS signatures block exploit attempts before the software can be patched
+- It replaces vulnerable VMs with patched copies from a template
+answer: 2
+explanation: Distributed IDPS can block known exploits at the hypervisor, buying time until the actual software patch is rolled out.
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

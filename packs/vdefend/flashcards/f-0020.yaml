@@ -1,0 +1,6 @@
+id: vdefend-f-0020
+domain: threat-prevention
+competency: malware
+front: Malware prevention
+back: 'Distributed: Malware Prevention service VM on every host via service deployment; Windows VMs need the NSX File Introspection driver (custom VMware Tools install). Gateway: files on north-south traffic. Analysis: reputation and static locally, dynamic sandbox in cloud or on premises MPS. Apply with rules plus a malware prevention profile.'
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

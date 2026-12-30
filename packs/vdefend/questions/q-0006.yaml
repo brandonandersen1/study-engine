@@ -1,0 +1,13 @@
+id: vdefend-q-0006
+type: mcq
+domain: fundamentals
+competency: threat-landscape
+prompt: Which technique is a common way attackers move laterally?
+choices:
+- Replacing the ESXi host certificates through the vCenter UI
+- Using RDP, SMB or SSH with stolen credentials
+- Sending large numbers of ICMP echo requests to the default gateway only
+- Changing the DNS servers on the perimeter firewall from the internet
+answer: 1
+explanation: Lateral movement often rides legitimate admin protocols. Segmentation limits who can use them, and IDPS and NTA spot abuse.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

@@ -1,0 +1,17 @@
+id: vdefend-q-0063
+type: multi
+domain: dfw
+competency: dfw-groups
+prompt: Which can define dynamic group membership? (Select all that apply.)
+choices:
+- Operating system name
+- The color of the VM icon in vCenter
+- The ESXi host's BIOS version
+- VM name
+- VM tag
+answer:
+- 0
+- 3
+- 4
+explanation: Common criteria include tag, name, OS name, computer name and segment.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

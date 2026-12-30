@@ -1,0 +1,13 @@
+id: vdefend-q-0108
+type: mcq
+domain: context-identity
+competency: fqdn
+prompt: What is a common use of FQDN filtering on the DFW?
+choices:
+- Load balance traffic across web servers
+- Translate private IPs to public IPs
+- Limit servers to specific internet domains
+- Block internal DNS servers from answering queries
+answer: 2
+explanation: FQDN rules limit outbound access to named domains even when their IPs change.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

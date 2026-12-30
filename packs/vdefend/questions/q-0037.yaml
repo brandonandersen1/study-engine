@@ -1,0 +1,17 @@
+id: vdefend-q-0037
+type: multi
+domain: architecture
+competency: licensing
+prompt: Which capabilities need the Advanced Threat Prevention entitlement? (Select all that apply.)
+choices:
+- Basic L4 distributed firewall rules
+- Security groups based on VM tags
+- Malware prevention
+- Network detection and response
+- Distributed IDPS
+answer:
+- 2
+- 3
+- 4
+explanation: L4 firewalling and grouping are base vDefend Firewall features. Threat prevention features need ATP.
+docs: https://knowledge.broadcom.com/external/article/395111/counting-cores-for-vmware-vdefend-firewa.html

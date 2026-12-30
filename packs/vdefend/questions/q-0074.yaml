@@ -1,0 +1,13 @@
+id: vdefend-q-0074
+type: mcq
+domain: dfw
+competency: dfw-groups
+prompt: What is a common mistake with IP based groups?
+choices:
+- They are not stateful
+- They only work for Linux VMs
+- They cannot be used as rule sources
+- They go stale as IPs change
+answer: 3
+explanation: Prefer dynamic VM criteria for managed workloads; keep IP groups for external endpoints.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

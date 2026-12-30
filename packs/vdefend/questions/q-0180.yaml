@@ -1,0 +1,13 @@
+id: vdefend-q-0180
+type: mcq
+domain: operations
+competency: troubleshooting
+prompt: A rule shows in NSX Manager but does not seem to apply on a VM. What do you check on the host?
+choices:
+- The VM's display resolution
+- vsipioctl getrules on the vNIC
+- The host's BIOS settings
+- The SSP license
+answer: 1
+explanation: If the rule is missing on that filter, check Applied To scope and group membership realization.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

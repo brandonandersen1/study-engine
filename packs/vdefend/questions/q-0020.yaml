@@ -1,0 +1,13 @@
+id: vdefend-q-0020
+type: mcq
+domain: fundamentals
+competency: private-cloud-security
+prompt: Which teams benefit from software defined security policy?
+choices:
+- Only auditors, because rules are read only
+- Security and infrastructure teams alike
+- Only desktop support teams
+- Only network teams, because rules live on physical switches
+answer: 1
+explanation: Policy defined in software can be automated, reviewed and versioned like code, and applied consistently across the private cloud.
+docs: https://www.vmware.com/docs/beginners-guide-to-automation-with-vdefend-firewall

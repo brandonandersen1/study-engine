@@ -1,0 +1,13 @@
+id: vdefend-q-0183
+type: mcq
+domain: operations
+competency: federation
+prompt: What is the role of a Local Manager in NSX Federation?
+choices:
+- It only stores logs
+- It runs its site and gets global objects
+- It replaces the Global Manager when the network is busy
+- It is a backup copy of vCenter
+answer: 1
+explanation: Local Managers enforce global policy in their site and can still hold local objects.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

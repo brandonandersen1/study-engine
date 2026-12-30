@@ -1,0 +1,13 @@
+id: vdefend-q-0199
+type: mcq
+domain: threat-prevention
+competency: malware
+prompt: Which file types can distributed malware prevention examine?
+choices:
+- Only files over 1 GB
+- Only text files
+- Only files on NFS datastores
+- Many file categories on both Windows and Linux guests
+answer: 3
+explanation: Coverage expanded beyond Windows executables to many file categories on Windows and Linux.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

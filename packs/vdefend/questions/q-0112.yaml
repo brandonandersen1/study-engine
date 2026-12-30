@@ -1,0 +1,13 @@
+id: vdefend-q-0112
+type: mcq
+domain: context-identity
+competency: idfw
+prompt: What is a prerequisite for using AD groups in IDFW rules?
+choices:
+- Convert AD groups to IP sets by hand
+- Install an AD controller on each Edge
+- Add and sync the AD domain in NSX
+- Join every ESXi host to the domain
+answer: 2
+explanation: NSX needs an LDAP connection to the domain to resolve users and group membership.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

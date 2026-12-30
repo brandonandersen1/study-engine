@@ -1,0 +1,13 @@
+id: vdefend-q-0140
+type: mcq
+domain: gateway-baremetal-containers
+competency: containers
+prompt: Where are container pod rules visible for an admin managing both VMs and pods?
+choices:
+- Only on the SSP
+- Only in kubectl output on each cluster
+- In the NSX security policy UI, alongside VM rules
+- Only in vCenter
+answer: 2
+explanation: Central management gives one place to write and audit rules across VMs and containers.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

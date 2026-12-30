@@ -1,0 +1,13 @@
+id: vdefend-q-0061
+type: mcq
+domain: dfw
+competency: mgmt-domain
+prompt: What is the main caution when applying DFW to the VCF management domain?
+choices:
+- Rules there only apply after every host is rebooted
+- Management domain VMs must be removed from vCenter first
+- A bad rule can cut off management components
+- The DFW cannot be enabled in the management domain at all
+answer: 2
+explanation: Management components (vCenter, NSX Manager, SDDC Manager and others) are critical. Map their flows first, use logging, and test before enforcing drops.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

@@ -1,0 +1,13 @@
+id: vdefend-q-0163
+type: mcq
+domain: threat-prevention
+competency: idps
+prompt: An IDPS signature keeps firing on legitimate traffic for one application. What is the cleanest fix?
+choices:
+- Add a signature exception in that profile
+- Move the app to the exclusion list
+- Delete the application's group
+- Disable IDPS for the whole cluster
+answer: 0
+explanation: Profile level exceptions keep coverage for everything else.
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

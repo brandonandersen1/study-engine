@@ -1,0 +1,13 @@
+id: vdefend-q-0040
+type: mcq
+domain: dfw
+competency: dfw-categories
+prompt: Which DFW category is meant for rules like quarantining an infected VM right away?
+choices:
+- Environment
+- Emergency
+- Infrastructure
+- Application
+answer: 1
+explanation: Emergency is evaluated before other L3 categories, so a quarantine rule there wins over everything below it.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

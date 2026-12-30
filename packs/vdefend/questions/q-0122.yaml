@@ -1,0 +1,13 @@
+id: vdefend-q-0122
+type: mcq
+domain: gateway-baremetal-containers
+competency: gateway-fw
+prompt: Which advanced features are available on the gateway firewall?
+choices:
+- VM memory reservation
+- URL filtering, TLS inspection and gateway IDPS
+- Identity based rules on destinations only
+- vMotion encryption
+answer: 1
+explanation: Edge based security adds URL filtering, TLS decryption for inspection, and IDPS at the gateway.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

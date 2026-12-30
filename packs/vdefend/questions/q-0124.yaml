@@ -1,0 +1,13 @@
+id: vdefend-q-0124
+type: mcq
+domain: gateway-baremetal-containers
+competency: gateway-fw
+prompt: What is a Tier-1 gateway firewall commonly used for?
+choices:
+- Host preparation
+- IDFW user sync
+- Physical uplink routing to the internet
+- Isolating a tenant or application zone at its gateway
+answer: 3
+explanation: Tier-1 gateways front tenants or apps; their firewall filters traffic in and out of that zone.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

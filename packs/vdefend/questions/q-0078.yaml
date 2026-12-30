@@ -1,0 +1,13 @@
+id: vdefend-q-0078
+type: mcq
+domain: ssp-intelligence
+competency: ssp
+prompt: What is the difference between SSP connected and disconnected modes?
+choices:
+- Connected SSP runs on premises; disconnected SSP runs in a public cloud
+- Connected SSP needs NSX; disconnected SSP works without NSX Manager
+- Connected SSP enforces firewall rules; disconnected SSP only reports
+- Connected pulls threat feeds online; disconnected uses bundles
+answer: 3
+explanation: Disconnected (air gapped) mode receives threat feeds such as IDPS signatures and malware models through offline bundles uploaded by an admin.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

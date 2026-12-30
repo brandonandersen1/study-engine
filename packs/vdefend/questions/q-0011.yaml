@@ -1,0 +1,13 @@
+id: vdefend-q-0011
+type: mcq
+domain: fundamentals
+competency: private-cloud-security
+prompt: Where does the vDefend distributed firewall enforce policy?
+choices:
+- In the hypervisor, at each workload's vNIC
+- On a centralized firewall appliance in the core network
+- On the top of rack switches
+- Inside each guest OS with an agent
+answer: 0
+explanation: Enforcement in the ESXi kernel at the vNIC means every workload gets a firewall without hairpinning traffic to an appliance.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

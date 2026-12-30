@@ -1,0 +1,13 @@
+id: vdefend-q-0187
+type: mcq
+domain: operations
+competency: automation
+prompt: Which object path holds rules inside a security policy in the Policy API?
+choices:
+- /api/v1/firewall/rules/<rule>
+- /policy/api/v1/domains/<rule>
+- /policy/api/v1/infra/rules/<rule>
+- /policy/api/v1/infra/domains/default/security-policies/<policy>/rules/<rule>
+answer: 3
+explanation: Rules are children of security policies in a domain.
+docs: https://www.vmware.com/docs/beginners-guide-to-automation-with-vdefend-firewall

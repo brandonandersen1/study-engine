@@ -1,0 +1,13 @@
+id: vdefend-q-0154
+type: mcq
+domain: threat-prevention
+competency: malware
+prompt: Which deployment option keeps malware sandboxing on premises?
+choices:
+- Gateway NAT
+- The on premises Malware Prevention System on SSP
+- IDPS Turbo Mode
+- Cloud sandboxing only
+answer: 1
+explanation: Recent releases add on premises MPS for sites that cannot send files outside.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

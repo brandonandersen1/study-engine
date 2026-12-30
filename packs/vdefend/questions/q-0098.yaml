@@ -1,0 +1,13 @@
+id: vdefend-q-0098
+type: mcq
+domain: ssp-intelligence
+competency: intelligence
+prompt: Which object can Security Intelligence recommend along with rules?
+choices:
+- New vCenter roles
+- Groups that represent the application's tiers
+- New ESXi host profiles
+- New VLAN IDs
+answer: 1
+explanation: Recommendations can include new groups (with members) plus the rules that use them.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

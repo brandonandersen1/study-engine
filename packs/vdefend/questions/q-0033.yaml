@@ -1,0 +1,13 @@
+id: vdefend-q-0033
+type: mcq
+domain: architecture
+competency: licensing
+prompt: What core minimum applies when counting cores for distributed firewall licensing?
+choices:
+- No minimum; actual cores are counted
+- 16 cores per CPU
+- 32 cores per cluster
+- 8 cores per host
+answer: 1
+explanation: Like VCF, each processor counts as at least 16 cores. A 2 x 8 core host is licensed as 32 cores.
+docs: https://knowledge.broadcom.com/external/article/395111/counting-cores-for-vmware-vdefend-firewa.html

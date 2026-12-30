@@ -1,0 +1,13 @@
+id: vdefend-q-0088
+type: mcq
+domain: ssp-intelligence
+competency: ssp
+prompt: Which statement about SSP and NAPP is correct?
+choices:
+- SSP is the simpler successor to NAPP
+- NAPP is the newer platform that replaces SSP in vDefend 9
+- SSP only runs Security Intelligence; NAPP runs all ATP features
+- SSP and NAPP must run side by side for any feature to work
+answer: 0
+explanation: Broadcom recommends SSP for Security Intelligence and ATP features. Existing NAPP users can migrate.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

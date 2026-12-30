@@ -1,0 +1,9 @@
+id: vdefend-r-0012
+type: recite
+domain: operations
+competency: automation
+prompt: Write the request line that lists groups in the default domain with the Policy API.
+accept:
+- ^GET /policy/api/v1/infra/domains/default/groups$
+explanation: 'Accepted answer: GET /policy/api/v1/infra/domains/default/groups'
+docs: https://www.vmware.com/docs/beginners-guide-to-automation-with-vdefend-firewall

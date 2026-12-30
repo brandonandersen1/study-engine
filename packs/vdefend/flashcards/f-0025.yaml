@@ -1,0 +1,6 @@
+id: vdefend-f-0025
+domain: gateway-baremetal-containers
+competency: gateway-fw
+front: Tier-0 vs Tier-1 gateway firewall
+back: 'Tier-0: north-south edge of the data center (to physical network or internet). Tier-1: tenant or app zone boundary. Both run on Edges; DFW still handles east-west inside the zone.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

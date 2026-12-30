@@ -1,0 +1,13 @@
+id: vdefend-q-0018
+type: mcq
+domain: fundamentals
+competency: threat-dna
+prompt: What does a sandbox do in malware analysis?
+choices:
+- Deletes any file larger than a set size before delivery
+- Encrypts files so that attackers cannot read their contents
+- Runs a file in isolation to watch its behavior
+- Compares a file's hash to a list of known good software
+answer: 2
+explanation: Dynamic analysis watches what a file does (process, registry, network activity), which reveals new malware that static checks miss.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

@@ -1,0 +1,13 @@
+id: vdefend-q-0097
+type: mcq
+domain: ssp-intelligence
+competency: intelligence
+prompt: How does Security Intelligence help with compliance reviews?
+choices:
+- It shows real paths that prove segmentation works
+- It replaces the need for firewall rule reviews by auditors
+- It produces signed compliance certificates for each VM
+- It encrypts audit logs before they leave the data center
+answer: 0
+explanation: Flow evidence shows that, for example, a PCI zone only talks to what it should.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

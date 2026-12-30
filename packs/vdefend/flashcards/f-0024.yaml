@@ -1,0 +1,6 @@
+id: vdefend-f-0024
+domain: operations
+competency: federation
+front: Federation basics
+back: Global Manager (active plus standby in another site) defines global groups and policies. Local Managers run each location and enforce what is spanned to them. Span picks which locations get each global object.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

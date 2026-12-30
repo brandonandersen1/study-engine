@@ -1,0 +1,13 @@
+id: vdefend-q-0091
+type: mcq
+domain: ssp-intelligence
+competency: intelligence
+prompt: Recommended rules would allow traffic that you know should be blocked. What should you do?
+choices:
+- Publish as is, because recommendations are always correct
+- Turn off flow collection for that application permanently
+- Delete the application group and start the analysis over
+- Edit or remove them before publishing
+answer: 3
+explanation: Observed traffic can include bad traffic. Recommendations need a security review.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

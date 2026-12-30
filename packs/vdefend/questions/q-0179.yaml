@@ -1,0 +1,13 @@
+id: vdefend-q-0179
+type: mcq
+domain: operations
+competency: troubleshooting
+prompt: Traffic is dropped and you suspect the DFW. What is a fast first check?
+choices:
+- Disable the DFW cluster wide
+- Reinstall NSX on the host
+- Run Traceflow between the VMs
+- Reboot both VMs
+answer: 2
+explanation: Traceflow shows the exact rule ID; then check that rule's groups and Applied To.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

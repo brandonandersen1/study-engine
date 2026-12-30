@@ -1,0 +1,33 @@
+id: vdefend
+name: vDefend Lateral Security and ATP 9.x (6V0-23.26)
+order: 3
+version: 2026.12.1
+format: mcq
+durationMinutes: 90
+passingScore: 70
+# The exam guide (6V0-23.26) has 24 sections. They are grouped into 8 study domains; each weight is the sum of its sections.
+domains:
+  - id: fundamentals
+    name: Private Cloud Security and Threat Landscape
+    weight: 10
+  - id: architecture
+    name: Firewall Architecture and Licensing
+    weight: 8
+  - id: dfw
+    name: Distributed Firewall and Lateral Protection
+    weight: 20
+  - id: ssp-intelligence
+    name: Security Services Platform and Security Intelligence
+    weight: 15
+  - id: context-identity
+    name: Context Aware and Identity Firewall
+    weight: 7
+  - id: gateway-baremetal-containers
+    name: Gateway Firewall, Bare Metal and Containers
+    weight: 13
+  - id: threat-prevention
+    name: IDPS, Malware Prevention, NTA and NDR
+    weight: 17
+  - id: operations
+    name: Automation, Troubleshooting and Federation
+    weight: 10

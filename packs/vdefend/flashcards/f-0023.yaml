@@ -1,0 +1,6 @@
+id: vdefend-f-0023
+domain: operations
+competency: troubleshooting
+front: vDefend troubleshooting order
+back: '1. Traceflow between endpoints (which rule acted). 2. Check the rule''s groups (effective members) and Applied To. 3. On the host: summarize-dvfilter, vsipioctl getrules and getaddrsets. 4. Rule hit stats and /var/log/dfwpktlogs.log. 5. Remember the exclusion list.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

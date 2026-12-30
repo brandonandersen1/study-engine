@@ -1,0 +1,13 @@
+id: vdefend-q-0039
+type: mcq
+domain: dfw
+competency: dfw-categories
+prompt: In what order are distributed firewall categories evaluated?
+choices:
+- Emergency, Application, Environment, Infrastructure, Ethernet
+- Ethernet, Emergency, Infrastructure, Environment, Application
+- Infrastructure, Ethernet, Emergency, Application, Environment
+- Application, Environment, Infrastructure, Emergency, Ethernet
+answer: 1
+explanation: 'Ethernet (L2) is first, then the L3 categories top to bottom: Emergency, Infrastructure, Environment, Application. The default rule sits at the end of Application.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

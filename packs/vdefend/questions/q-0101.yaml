@@ -1,0 +1,13 @@
+id: vdefend-q-0101
+type: mcq
+domain: ssp-intelligence
+competency: ssp
+prompt: Which statement about SSP sizing is true?
+choices:
+- Leaner options need less hardware
+- SSP always needs dedicated physical servers
+- SSP runs inside NSX Manager's memory
+- SSP size is fixed regardless of flows
+answer: 0
+explanation: Recent releases add leaner deployment models; size by flow volume and features used.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

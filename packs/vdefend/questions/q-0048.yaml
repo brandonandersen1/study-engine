@@ -1,0 +1,13 @@
+id: vdefend-q-0048
+type: mcq
+domain: dfw
+competency: dfw-groups
+prompt: Which group membership criterion keeps policy working as new VMs are deployed?
+choices:
+- A single static VM member
+- Dynamic criteria such as a VM tag or name
+- A static list of IP addresses typed by hand
+- The VM's MAC address
+answer: 1
+explanation: Dynamic membership (tag, name, OS, segment) adds new workloads to groups automatically, so rules apply with no manual change.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

@@ -1,0 +1,13 @@
+id: vdefend-q-0060
+type: mcq
+domain: dfw
+competency: dfw-logging
+prompt: How do you see how often a rule is matched?
+choices:
+- The vCenter performance charts for each VM
+- Rule hit statistics in the firewall UI
+- Packet captures on every vNIC
+- The NSX Manager appliance syslog only
+answer: 1
+explanation: Rule stats show hit counts, packets, bytes and sessions, which helps find unused or overly broad rules.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

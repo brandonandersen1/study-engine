@@ -1,0 +1,13 @@
+id: vdefend-q-0185
+type: mcq
+domain: operations
+competency: federation
+prompt: What decides which locations a global security policy applies to?
+choices:
+- The span of the global objects
+- The IP address of each vCenter
+- The IDPS profile
+- The order of the Local Managers in the UI
+answer: 0
+explanation: Global objects have a span; they are pushed only to the chosen locations.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

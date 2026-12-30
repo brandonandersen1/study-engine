@@ -1,0 +1,13 @@
+id: vdefend-q-0129
+type: mcq
+domain: gateway-baremetal-containers
+competency: containers
+prompt: How does vDefend protect Kubernetes workloads using Antrea?
+choices:
+- Containers must run as VMs first
+- Each pod gets a bare metal agent
+- Antrea clusters register with NSX for central policy
+- The DFW inspects pod traffic by redirecting it to an Edge
+answer: 2
+explanation: With Antrea integration, NSX pushes policies to the cluster's Antrea CNI, giving central control over container traffic.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

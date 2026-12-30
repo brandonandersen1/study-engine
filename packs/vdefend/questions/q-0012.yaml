@@ -1,0 +1,13 @@
+id: vdefend-q-0012
+type: mcq
+domain: fundamentals
+competency: private-cloud-security
+prompt: Which benefit comes from enforcing policy in the hypervisor?
+choices:
+- Guest administrators can turn the firewall off inside the VM
+- Only VLAN backed VMs can be protected
+- Policy follows the VM and scales with hosts
+- Traffic must leave the host to be inspected
+answer: 2
+explanation: Policy follows the workload through vMotion, capacity grows with the cluster, and a compromised guest cannot disable it.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

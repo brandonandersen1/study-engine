@@ -1,0 +1,6 @@
+id: vdefend-f-0017
+domain: gateway-baremetal-containers
+competency: baremetal
+front: Bare metal agents
+back: Agent on Windows or Linux physical servers, registered as transport nodes, so DFW groups and rules cover them like VMs. Gives one policy model for mixed physical and virtual apps.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

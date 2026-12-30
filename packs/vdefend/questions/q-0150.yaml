@@ -1,0 +1,13 @@
+id: vdefend-q-0150
+type: mcq
+domain: threat-prevention
+competency: idps
+prompt: Where does gateway IDPS fit compared with distributed IDPS?
+choices:
+- Gateway IDPS replaces distributed IDPS for all traffic
+- Gateway IDPS inspects only DNS
+- Gateway covers north-south; distributed covers east-west
+- Distributed IDPS runs on Edges
+answer: 2
+explanation: Use both to cover traffic entering zones and traffic between workloads.
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

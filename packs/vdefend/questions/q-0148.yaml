@@ -1,0 +1,13 @@
+id: vdefend-q-0148
+type: mcq
+domain: threat-prevention
+competency: idps
+prompt: Which approach reduces IDPS false positives without losing coverage?
+choices:
+- Enable every signature in prevent mode on day one
+- Turn off IDPS for all production workloads permanently
+- Apply IDPS only to the NSX Manager VMs
+- Tune profiles to your apps and add exceptions
+answer: 3
+explanation: Match signatures to the apps you run, start in detect, and add exceptions for noisy, irrelevant signatures.
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

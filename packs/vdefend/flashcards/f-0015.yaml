@@ -1,0 +1,6 @@
+id: vdefend-f-0015
+domain: context-identity
+competency: idfw
+front: Identity firewall
+back: Rules on AD users and groups, source field only. NSX syncs the AD domain over LDAP. User to VM mapping from AD event log scraping or Guest Introspection. Best for VDI and RDSH.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

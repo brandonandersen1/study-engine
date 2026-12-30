@@ -1,0 +1,13 @@
+id: vdefend-q-0030
+type: mcq
+domain: architecture
+competency: fw-architecture
+prompt: Which layers can the distributed firewall inspect?
+choices:
+- Layer 2 through Layer 7
+- Layer 7 only
+- Layer 2 only
+- Layer 3 and Layer 4 only
+answer: 0
+explanation: DFW supports Ethernet (L2) rules, L3/L4 rules, and L7 context with App IDs and FQDNs.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

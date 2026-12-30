@@ -1,0 +1,13 @@
+id: vdefend-q-0123
+type: mcq
+domain: gateway-baremetal-containers
+competency: gateway-fw
+prompt: Why does URL filtering or IDPS at the gateway often need TLS inspection?
+choices:
+- Gateway IDPS cannot inspect HTTP traffic at all
+- TLS inspection is required to route any traffic through an Edge
+- Most web traffic is encrypted
+- URL filtering only works on UDP traffic
+answer: 2
+explanation: Decrypting lets the gateway see URLs and payloads; plan certificates and bypass lists for privacy sensitive sites.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

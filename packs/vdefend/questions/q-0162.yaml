@@ -1,0 +1,17 @@
+id: vdefend-q-0162
+type: multi
+domain: threat-prevention
+competency: threat-prevention
+prompt: Which are part of vDefend Advanced Threat Prevention? (Select all that apply.)
+choices:
+- Malware prevention
+- VM snapshot management
+- NTA and NDR
+- Identity firewall user sync
+- Distributed and gateway IDPS
+answer:
+- 0
+- 2
+- 4
+explanation: ATP combines IDS/IPS, malware prevention, NTA and NDR correlation.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

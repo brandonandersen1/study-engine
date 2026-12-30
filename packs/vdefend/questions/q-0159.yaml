@@ -1,0 +1,13 @@
+id: vdefend-q-0159
+type: mcq
+domain: threat-prevention
+competency: ndr
+prompt: What does Network Detection and Response (NDR) add on top of the detectors?
+choices:
+- Signature writing for new CVEs
+- Enforcement of DFW rules in the hypervisor kernel
+- Correlation of detections into campaigns
+- VM backup and restore
+answer: 2
+explanation: NDR stitches related detections across hosts and time into one campaign view, so analysts see the whole attack.
+docs: https://www.vmware.com/docs/vmware-nsx-ndr-so

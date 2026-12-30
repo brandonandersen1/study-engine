@@ -1,0 +1,13 @@
+id: vdefend-q-0177
+type: mcq
+domain: operations
+competency: automation
+prompt: What does VCF Automation add for vDefend in 9.1?
+choices:
+- A new hypervisor
+- Self service security profiles for tenants
+- A replacement for NSX Manager's policy engine
+- Automatic IDPS signature writing
+answer: 1
+explanation: Tenant admins can choose from system defined security profiles in VCF Automation without writing raw rules.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

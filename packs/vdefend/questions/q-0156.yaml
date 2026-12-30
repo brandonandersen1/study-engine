@@ -1,0 +1,13 @@
+id: vdefend-q-0156
+type: mcq
+domain: threat-prevention
+competency: malware
+prompt: How is malware prevention turned on for specific workloads?
+choices:
+- It applies automatically to every VM once licensed
+- Publish rules with a malware prevention profile
+- By rebooting the hosts
+- Through vCenter alarms
+answer: 1
+explanation: Rules attach the profile to chosen groups; publishing pushes them to hosts.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

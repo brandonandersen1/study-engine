@@ -1,0 +1,13 @@
+id: vdefend-q-0041
+type: mcq
+domain: dfw
+competency: dfw-categories
+prompt: Which category fits rules that allow shared services such as DNS, NTP and Active Directory?
+choices:
+- Infrastructure
+- Application
+- Emergency
+- Ethernet
+answer: 0
+explanation: Infrastructure holds broad rules for common services that many applications need.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

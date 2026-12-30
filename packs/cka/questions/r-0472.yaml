@@ -1,0 +1,9 @@
+id: cka-r-0472
+type: recite
+domain: storage
+competency: pv
+prompt: Save only two columns, NAME and CAPACITY, for all PVs sorted by capacity (smallest first) to /opt/outputs/pv-and-capacity-sorted.txt. Use custom-columns.
+accept:
+- ^(kubectl|k) get(?=[^>]*\s(pv|persistentvolumes?)(\s|$))(?=[^>]*\s--sort-by[= ]'?\{?\.?spec\.capacity\.storage\}?'?(\s|$))(?=[^>]*\s(-o|--output)[= ]?custom-columns=NAME:\.metadata\.name,CAPACITY:\.spec\.capacity\.storage(\s|$))[^>]*> ?/opt/outputs/pv-and-capacity-sorted\.txt$
+explanation: 'Accepted answer: kubectl get pv --sort-by=.spec.capacity.storage -o custom-columns=NAME:.metadata.name,CAPACITY:.spec.capacity.storage > /opt/outputs/pv-and-capacity-sorted.txt. Keep --sort-by when you switch to custom-columns, and list NAME before CAPACITY.'
+docs: https://kubernetes.io/docs/reference/kubectl/quick-reference/

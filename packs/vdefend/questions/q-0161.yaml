@@ -1,0 +1,13 @@
+id: vdefend-q-0161
+type: mcq
+domain: threat-prevention
+competency: ndr
+prompt: Where does NDR run?
+choices:
+- On NSX Edge nodes
+- On each ESXi host
+- In vCenter
+- On the Security Services Platform
+answer: 3
+explanation: NDR is an SSP service that consumes events from the enforcement points.
+docs: https://www.vmware.com/docs/vmware-nsx-ndr-so

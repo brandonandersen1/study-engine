@@ -1,0 +1,6 @@
+id: vdefend-f-0014
+domain: context-identity
+competency: context-profiles
+front: Context aware firewall
+back: 'Context profile = L7 attributes: App ID (DPI identifies SSH, SSL, DNS, thousands more), FQDN (needs a DNS rule with the DNS App ID first, so the DFW can snoop answers), TLS attributes. Attach to a rule alongside L4 services.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

@@ -1,0 +1,13 @@
+id: vdefend-q-0031
+type: mcq
+domain: architecture
+competency: licensing
+prompt: How is vDefend firewall licensed?
+choices:
+- Per gigabit of inspected throughput
+- Per core, separately from the VCF core license
+- Per VM, included at no cost with every VCF subscription
+- Per vCenter instance, with unlimited hosts
+answer: 1
+explanation: vDefend is an advanced service licensed per core on top of VCF.
+docs: https://knowledge.broadcom.com/external/article/395111/counting-cores-for-vmware-vdefend-firewa.html

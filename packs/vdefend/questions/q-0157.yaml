@@ -1,0 +1,13 @@
+id: vdefend-q-0157
+type: mcq
+domain: threat-prevention
+competency: nta
+prompt: What does Network Traffic Analysis (NTA) detect?
+choices:
+- Malware inside files on guest disks
+- Suspicious behavior in flows
+- Expired licenses on hosts
+- Misconfigured VLAN IDs
+answer: 1
+explanation: NTA uses behavior analytics on flow data to find anomalies that signatures miss.
+docs: https://www.vmware.com/docs/vmware-nsx-ndr-so

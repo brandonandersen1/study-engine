@@ -1,0 +1,13 @@
+id: vdefend-q-0200
+type: mcq
+domain: threat-prevention
+competency: malware
+prompt: What is a key prerequisite before deploying the Malware Prevention service?
+choices:
+- vCenter must be in maintenance mode
+- The DFW must be disabled
+- SSP must be deployed and the malware prevention feature activated
+- Every VM must be powered off
+answer: 2
+explanation: Malware prevention uses SSP services for analysis and management.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

@@ -1,0 +1,6 @@
+id: vdefend-f-0004
+domain: architecture
+competency: fw-architecture
+front: vDefend architecture map
+back: 'NSX Manager cluster: policy and control plane (UI, API). ESXi hosts: DFW enforced in the kernel at each vNIC, stateful L2 to L7. NSX Edges: gateway firewall on Tier-0 and Tier-1 for north-south. SSP: scale out data platform for Security Intelligence, NTA, NDR and malware analysis (successor to NAPP).'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

@@ -1,0 +1,6 @@
+id: vdefend-f-0011
+domain: ssp-intelligence
+competency: ssp
+front: Security Services Platform (SSP)
+back: 'Scale out data platform for vDefend (successor to NAPP). Deploy the SSP Installer OVA, then the SSP instance, then connect to NSX Manager and activate features: Security Intelligence, NTA, NDR, malware prevention. Connected mode pulls threat feeds from vTIS; disconnected (air gapped) mode uses uploaded bundles. Back up production SSP.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

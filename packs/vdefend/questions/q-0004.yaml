@@ -1,0 +1,13 @@
+id: vdefend-q-0004
+type: mcq
+domain: fundamentals
+competency: private-cloud-security
+prompt: Which principle should a mature segmentation policy end with?
+choices:
+- 'A denylist: block known bad flows and allow everything else by default'
+- A log only rule that records every flow without blocking any of them
+- A rule that allows traffic only between VMs on the same ESXi host
+- 'An allowlist: permit known flows, then drop everything else by default'
+answer: 3
+explanation: Zero trust segmentation allows only what each application needs and ends with a default drop.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

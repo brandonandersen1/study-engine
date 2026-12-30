@@ -1,0 +1,13 @@
+id: vdefend-q-0165
+type: mcq
+domain: threat-prevention
+competency: idps
+prompt: Which traffic should get the strictest IDPS profiles first?
+choices:
+- Backup traffic only
+- Traffic to NSX Manager
+- Traffic between two test VMs nobody uses
+- Traffic to critical or internet facing applications
+answer: 3
+explanation: Prioritize the most exposed and valuable workloads.
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

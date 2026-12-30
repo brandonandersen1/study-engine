@@ -1,0 +1,13 @@
+id: vdefend-q-0143
+type: mcq
+domain: threat-prevention
+competency: idps
+prompt: What is the difference between IDPS detect only and detect and prevent modes?
+choices:
+- There is no difference; both block traffic and raise alerts
+- Detect only alerts; prevent also drops
+- Detect only works for TCP; detect and prevent works for UDP
+- Detect only drops traffic; detect and prevent only logs it
+answer: 1
+explanation: Start in detect only to tune, then use prevent for signatures you trust.
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

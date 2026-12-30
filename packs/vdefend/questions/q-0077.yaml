@@ -1,0 +1,13 @@
+id: vdefend-q-0077
+type: mcq
+domain: ssp-intelligence
+competency: ssp
+prompt: Which vDefend capabilities run on the Security Services Platform?
+choices:
+- The distributed firewall datapath and its rule tables
+- vCenter's role based access control
+- The gateway firewall on Edge nodes
+- Security Intelligence, NDR, NTA, malware
+answer: 3
+explanation: SSP hosts the data and analytics services. Enforcement stays on hosts and Edges.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

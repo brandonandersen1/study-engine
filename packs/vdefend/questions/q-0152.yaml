@@ -1,0 +1,13 @@
+id: vdefend-q-0152
+type: mcq
+domain: threat-prevention
+competency: malware
+prompt: What guest component does distributed malware prevention on Windows VMs need?
+choices:
+- The default VMware Tools install with no extra components selected
+- A Linux thin agent installed from the NSX Manager download page
+- The NSX File Introspection driver in VMware Tools
+- An endpoint antivirus suite from a third party vendor
+answer: 2
+explanation: The driver is not in the default VMware Tools install; select it in a custom or complete install.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

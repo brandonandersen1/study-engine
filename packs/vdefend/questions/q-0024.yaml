@@ -1,0 +1,13 @@
+id: vdefend-q-0024
+type: mcq
+domain: architecture
+competency: fw-architecture
+prompt: What happens to a VM's firewall state when it is vMotioned?
+choices:
+- Its connections drop and the rules are rebuilt from scratch
+- Its rules and connection state move with it to the new host
+- It is placed in the exclusion list until re-published
+- It loses protection until the next host reboot
+answer: 1
+explanation: Policy is tied to the workload, and the filter state is carried during vMotion so sessions continue.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

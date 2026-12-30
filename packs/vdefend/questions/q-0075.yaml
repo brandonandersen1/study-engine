@@ -1,0 +1,13 @@
+id: vdefend-q-0075
+type: mcq
+domain: dfw
+competency: dfw-rules
+prompt: What does a policy (section) group in the DFW?
+choices:
+- A copy of all rules for backup
+- A license for a set of hosts
+- Related rules with shared settings
+- A list of excluded VMs
+answer: 2
+explanation: Policies organize rules by app or purpose inside a category, and can carry Applied To and statefulness settings.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

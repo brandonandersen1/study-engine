@@ -1,0 +1,13 @@
+id: vdefend-q-0017
+type: mcq
+domain: fundamentals
+competency: private-cloud-security
+prompt: Why should security policy be built from workload attributes such as tags rather than IP addresses?
+choices:
+- IP based rules are not supported by the distributed firewall at all
+- Tags encrypt traffic between workloads that share the same tag
+- Tags make the firewall faster by skipping stateful inspection
+- Policy follows workloads as they change automatically
+answer: 3
+explanation: Dynamic groups based on tags, names or OS update membership on their own, so rules stay correct without manual IP edits.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

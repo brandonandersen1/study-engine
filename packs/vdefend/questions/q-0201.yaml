@@ -1,0 +1,13 @@
+id: vdefend-q-0201
+type: mcq
+domain: threat-prevention
+competency: nta
+prompt: NTA flags a server uploading unusual amounts of data to an outside address. What could this indicate?
+choices:
+- A normal OS update download
+- A DFW rule publish
+- An IDPS signature update
+- Possible data exfiltration
+answer: 3
+explanation: Unusual outbound volume is a classic exfiltration signal.
+docs: https://www.vmware.com/docs/vmware-nsx-ndr-so

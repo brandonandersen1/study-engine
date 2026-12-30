@@ -1,0 +1,13 @@
+id: vdefend-q-0057
+type: mcq
+domain: dfw
+competency: dfw-rules
+prompt: Why might you choose Reject instead of Drop for internal rules?
+choices:
+- Reject logs the packet; Drop can never be logged
+- Reject is faster for the hypervisor to process than Drop
+- Reject hides the firewall from scanning attackers better
+- Clients fail fast instead of timing out
+answer: 3
+explanation: Reject returns an error right away. Both actions can be logged.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

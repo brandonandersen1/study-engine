@@ -1,0 +1,13 @@
+id: vdefend-q-0094
+type: mcq
+domain: ssp-intelligence
+competency: intelligence
+prompt: Which data does Security Intelligence mainly rely on?
+choices:
+- Physical switch configuration files
+- Network flows and workload context collected from hosts
+- Guest OS event logs from every VM
+- vCenter alarm history
+answer: 1
+explanation: Flows plus context (VM, group, App ID) feed the visualization and recommendations.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

@@ -1,0 +1,17 @@
+id: vdefend-q-0203
+type: multi
+domain: threat-prevention
+competency: idps
+prompt: Which help keep IDPS effective over time? (Select all that apply.)
+choices:
+- Apply IDPS only during business hours
+- Keep signatures updated
+- Review and tune noisy signatures
+- Use prevent mode for trusted signatures
+- Disable alerts to reduce load
+answer:
+- 1
+- 2
+- 3
+explanation: Updates, tuning and confident prevention keep IDPS useful and quiet.
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

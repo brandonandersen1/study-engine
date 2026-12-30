@@ -1,0 +1,13 @@
+id: vdefend-q-0080
+type: mcq
+domain: ssp-intelligence
+competency: ssp
+prompt: In an air gapped site, how do IDPS signatures and threat feeds get updated?
+choices:
+- ESXi hosts download them through vCenter's internet proxy
+- An admin uploads an offline threat bundle to SSP
+- They cannot be updated, so threat prevention is disabled offline
+- NSX Manager generates new signatures locally every night
+answer: 1
+explanation: Disconnected mode uses verified offline bundles, distributed by SSP to the enforcement points.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

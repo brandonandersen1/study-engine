@@ -1,0 +1,6 @@
+id: vdefend-f-0009
+domain: dfw
+competency: dfw-cli
+front: DFW host troubleshooting commands
+back: summarize-dvfilter (find the filter name for a vNIC). vsipioctl getfilters (list filters). vsipioctl getrules -f <filter> (rules on that vNIC). vsipioctl getaddrsets -f <filter> (group IPs as realized). /var/log/dfwpktlogs.log (rule hits with logging on).
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

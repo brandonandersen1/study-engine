@@ -1,0 +1,13 @@
+id: vdefend-q-0102
+type: mcq
+domain: ssp-intelligence
+competency: intelligence
+prompt: You want rules that allow only what an app uses today. What do you base them on?
+choices:
+- Gateway firewall logs only
+- Guesses from the VM names
+- Observed flows reviewed by the app owner
+- The default rule's allow any setting
+answer: 2
+explanation: Observed flows plus owner review give least privilege rules.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

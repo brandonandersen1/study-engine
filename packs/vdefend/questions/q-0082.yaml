@@ -1,0 +1,13 @@
+id: vdefend-q-0082
+type: mcq
+domain: ssp-intelligence
+competency: intelligence
+prompt: What does vDefend Security Intelligence do?
+choices:
+- Replaces NSX Manager as the firewall policy editor
+- Maps flows and recommends segmentation rules
+- Scans guest file systems for known malware signatures
+- Encrypts traffic between workloads in different clusters
+answer: 1
+explanation: Security Intelligence collects flow and context data, shows who talks to whom, and generates DFW rule recommendations.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

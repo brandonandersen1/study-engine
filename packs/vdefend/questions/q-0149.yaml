@@ -1,0 +1,13 @@
+id: vdefend-q-0149
+type: mcq
+domain: threat-prevention
+competency: idps
+prompt: Which IDPS use case protects an unpatched server until its fix is installed?
+choices:
+- Turning off logging
+- Adding the server to the DFW exclusion list
+- Virtual patching with prevent mode
+- Moving the server to a new VLAN
+answer: 2
+explanation: Signatures for the CVE block exploit attempts at the hypervisor.
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

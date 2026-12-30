@@ -1,0 +1,13 @@
+id: vdefend-q-0160
+type: mcq
+domain: threat-prevention
+competency: ndr
+prompt: Why are campaigns useful to a security analyst?
+choices:
+- They group many alerts into one attack story
+- They replace firewall rules
+- They hide low severity alerts permanently
+- They encrypt alert data
+answer: 0
+explanation: Campaigns cut alert fatigue and speed up response.
+docs: https://www.vmware.com/docs/vmware-nsx-ndr-so

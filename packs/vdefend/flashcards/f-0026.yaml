@@ -1,0 +1,6 @@
+id: vdefend-f-0026
+domain: threat-prevention
+competency: threat-prevention
+front: ATP building blocks
+back: 'IDPS (signatures, distributed and gateway), malware prevention (files: static, reputation, sandbox), NTA (flow behavior), NDR (campaign correlation). Signatures and models come from the threat intelligence service or offline bundles.'
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

@@ -1,0 +1,6 @@
+id: vdefend-f-0005
+domain: architecture
+competency: licensing
+front: vDefend licensing facts
+back: Per core, licensed separately from VCF. vDefend Firewall = distributed plus gateway firewall. ATP add-on = IDPS, malware prevention, NTA, NDR. DFW counts at least 16 cores per CPU. Gateway firewall needs multiple vDefend cores per Edge core (see current program documentation).
+docs: https://knowledge.broadcom.com/external/article/395111/counting-cores-for-vmware-vdefend-firewa.html

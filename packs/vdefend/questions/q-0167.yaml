@@ -1,0 +1,13 @@
+id: vdefend-q-0167
+type: mcq
+domain: threat-prevention
+competency: ndr
+prompt: An NDR campaign shows IDPS hits, a malicious file and scanning from the same VM. What is a good immediate response?
+choices:
+- Quarantine it with an Emergency rule
+- Reboot all hosts in the cluster
+- Delete the campaign so the alerts stop
+- Turn off IDPS for that VM
+answer: 0
+explanation: Containment with a tag based quarantine rule stops spread while you investigate.
+docs: https://www.vmware.com/docs/vmware-nsx-ndr-so

@@ -1,0 +1,13 @@
+id: vdefend-q-0130
+type: mcq
+domain: gateway-baremetal-containers
+competency: containers
+prompt: Which Antrea object enforces cluster wide policies pushed from NSX?
+choices:
+- Kubernetes Ingress
+- PersistentVolumeClaim
+- ConfigMap
+- Antrea ClusterNetworkPolicy
+answer: 3
+explanation: Antrea native policies (ClusterNetworkPolicy, with tiers) are how centrally managed rules land in the cluster.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

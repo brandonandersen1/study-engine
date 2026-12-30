@@ -1,0 +1,13 @@
+id: vdefend-q-0125
+type: mcq
+domain: gateway-baremetal-containers
+competency: gateway-fw
+prompt: Which statement about the gateway firewall and NAT is true?
+choices:
+- Both run on the Edge, so NAT order matters
+- NAT is done on ESXi hosts before the gateway firewall sees traffic
+- Gateway firewall cannot be used on a gateway that does NAT
+- NAT replaces the need for gateway firewall rules
+answer: 0
+explanation: Know whether rules see pre or post NAT addresses on your gateway when writing them.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

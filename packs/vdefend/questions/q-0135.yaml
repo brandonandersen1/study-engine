@@ -1,0 +1,13 @@
+id: vdefend-q-0135
+type: mcq
+domain: gateway-baremetal-containers
+competency: gateway-fw
+prompt: Which gateway firewall category is evaluated first?
+choices:
+- Emergency
+- Local Gateway
+- Default
+- Auto Service Rules
+answer: 0
+explanation: Gateway firewall categories include Emergency, System, Shared Pre Rules, Local Gateway, Auto Service Rules and Default, evaluated in that order.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

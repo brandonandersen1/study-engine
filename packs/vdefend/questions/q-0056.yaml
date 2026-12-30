@@ -1,0 +1,13 @@
+id: vdefend-q-0056
+type: mcq
+domain: dfw
+competency: dfw-rules
+prompt: Which rule action silently discards traffic without notifying the sender?
+choices:
+- Jump to Application
+- Drop
+- Reject
+- Allow
+answer: 1
+explanation: Drop discards quietly. Reject sends a TCP RST or ICMP unreachable, which helps troubleshooting but reveals the firewall.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

@@ -1,0 +1,13 @@
+id: vdefend-q-0069
+type: mcq
+domain: dfw
+competency: dfw-rules
+prompt: What does the Ethernet category let you filter on?
+choices:
+- Layer 2 attributes such as MAC addresses and EtherType
+- File hashes for malware
+- User identity from Active Directory
+- Application IDs and FQDNs
+answer: 0
+explanation: Ethernet rules act at L2 before any L3 category.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

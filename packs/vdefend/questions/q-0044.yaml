@@ -1,0 +1,13 @@
+id: vdefend-q-0044
+type: mcq
+domain: dfw
+competency: dfw-default
+prompt: What is the safest way to move a brownfield environment from a default allow rule to default drop?
+choices:
+- Allow observed flows, log default hits, then switch to drop
+- Delete the default rule so traffic with no matching rule is dropped silently
+- Put every VM in the exclusion list, then remove them one at a time over a month
+- Change the default rule to drop first and add allow rules as users report outages
+answer: 0
+explanation: Discover flows (for example with Security Intelligence), write allow rules, watch logging on the default rule until nothing legitimate hits it, then change it to drop.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

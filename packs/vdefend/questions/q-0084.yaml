@@ -1,0 +1,13 @@
+id: vdefend-q-0084
+type: mcq
+domain: ssp-intelligence
+competency: intelligence
+prompt: What input do you give Security Intelligence to recommend policy for one application?
+choices:
+- A packet capture file for each VM
+- The application's source code repository
+- A group of the application's workloads to analyze
+- The vCenter admin password
+answer: 2
+explanation: You pick the workloads (a group), and it analyzes their observed flows to propose groups and rules.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

@@ -1,0 +1,13 @@
+id: vdefend-q-0142
+type: mcq
+domain: threat-prevention
+competency: idps
+prompt: Where does distributed IDPS inspect traffic?
+choices:
+- Inside each guest OS with an agent
+- In each host's hypervisor
+- Only at the data center perimeter firewall
+- On a central SPAN port appliance
+answer: 1
+explanation: Distributed IDS/IPS runs on each host, so east-west traffic is inspected without hairpinning.
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

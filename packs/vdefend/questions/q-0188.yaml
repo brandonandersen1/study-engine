@@ -1,0 +1,13 @@
+id: vdefend-q-0188
+type: mcq
+domain: operations
+competency: troubleshooting
+prompt: A group should contain a VM by tag but the VM is missing. What is a likely cause?
+choices:
+- The tag scope or value does not exactly match the group criterion
+- The DFW is stateful
+- The VM has two vCPUs
+- The VM is powered on
+answer: 0
+explanation: Tag criteria are exact; check scope, value and case.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

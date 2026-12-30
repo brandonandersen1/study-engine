@@ -1,0 +1,13 @@
+id: vdefend-q-0059
+type: mcq
+domain: dfw
+competency: dfw-logging
+prompt: Where are DFW packet logs written on an ESXi host?
+choices:
+- /var/log/vmkernel-dfw.log
+- /var/log/nsx/firewall.log
+- /opt/vmware/dfw/packets.log
+- /var/log/dfwpktlogs.log
+answer: 3
+explanation: Enable logging on the rule; hits are written to dfwpktlogs.log on the host and can be forwarded with syslog.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

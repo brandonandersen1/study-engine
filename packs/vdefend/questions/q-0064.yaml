@@ -1,0 +1,13 @@
+id: vdefend-q-0064
+type: mcq
+domain: dfw
+competency: dfw-rules
+prompt: Which statement about rule order inside a category is true?
+choices:
+- Drop rules always win over allow rules
+- Rules are evaluated bottom up
+- Top down; the first match decides
+- The most specific rule wins no matter where it sits
+answer: 2
+explanation: Order matters. Put specific rules above broader ones.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

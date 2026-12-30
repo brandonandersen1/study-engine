@@ -1,0 +1,13 @@
+id: vdefend-q-0178
+type: mcq
+domain: operations
+competency: troubleshooting
+prompt: Which NSX tool injects a test packet to show which rule allowed or dropped it?
+choices:
+- Port mirroring
+- Live traffic export to CSV
+- Traceflow
+- Rule drafts
+answer: 2
+explanation: Traceflow follows a synthetic packet through the logical network and reports DFW and gateway firewall decisions.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

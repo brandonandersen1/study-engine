@@ -1,0 +1,13 @@
+id: vdefend-q-0001
+type: mcq
+domain: fundamentals
+competency: private-cloud-security
+prompt: What does lateral security protect against?
+choices:
+- Power and cooling failures that take down a whole availability zone
+- Users downloading malware from email attachments on their laptops
+- Attackers reaching the data center from the internet through the perimeter
+- Attackers moving between workloads inside the data center
+answer: 3
+explanation: Lateral (east-west) security controls traffic between workloads inside the private cloud, where most of an attack's spread happens after the first breach.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

@@ -1,0 +1,13 @@
+id: vdefend-q-0046
+type: mcq
+domain: dfw
+competency: dfw-rules
+prompt: What does the Applied To field of a DFW policy or rule control?
+choices:
+- Which sources and destinations the rule matches in packets
+- Which time window the rule is active in each day
+- Which workloads' vNICs receive and enforce the rule
+- Which admin users are allowed to edit the rule
+answer: 2
+explanation: Applied To limits where a rule is pushed. Scoping it to the relevant groups keeps each vNIC's rule table small and avoids unintended matches.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

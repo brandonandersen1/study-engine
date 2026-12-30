@@ -1,0 +1,6 @@
+id: vdefend-f-0021
+domain: threat-prevention
+competency: ndr
+front: NTA and NDR
+back: 'NTA: behavioral detection on flows (scans, unusual destinations, odd volumes). NDR: correlates IDPS, malware and NTA events into campaigns showing affected hosts and attack stages. Both run on SSP.'
+docs: https://www.vmware.com/docs/vmware-nsx-ndr-so

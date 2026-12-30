@@ -1,0 +1,9 @@
+id: vdefend-r-0013
+type: recite
+domain: operations
+competency: automation
+prompt: Write the method and path for the hierarchical Policy API call that creates a whole tree of objects.
+accept:
+- ^PATCH /policy/api/v1/infra$
+explanation: 'Accepted answer: PATCH /policy/api/v1/infra'
+docs: https://www.vmware.com/docs/beginners-guide-to-automation-with-vdefend-firewall

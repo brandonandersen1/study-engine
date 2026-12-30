@@ -1,0 +1,13 @@
+id: vdefend-q-0038
+type: mcq
+domain: architecture
+competency: fw-architecture
+prompt: Which statement about the DFW and NSX Manager availability is true?
+choices:
+- All traffic is blocked until NSX Manager comes back online
+- VMs are moved to the exclusion list until NSX Manager returns
+- All traffic is allowed until NSX Manager comes back online
+- Hosts keep enforcing the last realized rules
+answer: 3
+explanation: The data plane is independent of the management plane. You cannot change policy while the manager is down, but enforcement continues.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

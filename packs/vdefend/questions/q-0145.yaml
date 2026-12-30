@@ -1,0 +1,13 @@
+id: vdefend-q-0145
+type: mcq
+domain: threat-prevention
+competency: idps
+prompt: How are IDPS rules applied to workloads?
+choices:
+- With a guest agent per VM
+- With IDPS rules using groups and Applied To
+- Through vCenter host profiles
+- IDPS inspects every flow on every host with no rules
+answer: 1
+explanation: IDPS rules pick sources, destinations, services and an IDPS profile, scoped with Applied To.
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

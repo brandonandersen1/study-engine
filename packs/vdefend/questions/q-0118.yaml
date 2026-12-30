@@ -1,0 +1,13 @@
+id: vdefend-q-0118
+type: mcq
+domain: context-identity
+competency: idfw
+prompt: Two users log in to the same RDSH server. How does IDFW handle them?
+choices:
+- IDFW is not supported on multi user servers
+- Per user rules apply to each session
+- Both users get the server's IP rules only
+- Only the first user's rules apply to the whole server
+answer: 1
+explanation: With supported setups, IDFW distinguishes user sessions on multi user hosts.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

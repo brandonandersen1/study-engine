@@ -1,0 +1,13 @@
+id: vdefend-q-0172
+type: mcq
+domain: threat-prevention
+competency: idps
+prompt: Which IDPS setting decides whether a matched signature drops traffic?
+choices:
+- The DFW default rule
+- The Edge size
+- The SSP deployment type
+- The signature's action within a rule in detect and prevent mode
+answer: 3
+explanation: Prevent behavior comes from the mode plus the signature action (drop or reject) in the profile.
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

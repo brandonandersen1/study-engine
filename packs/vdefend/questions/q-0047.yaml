@@ -1,0 +1,13 @@
+id: vdefend-q-0047
+type: mcq
+domain: dfw
+competency: dfw-rules
+prompt: Why scope Applied To instead of leaving it as DFW (everywhere)?
+choices:
+- Rules with Applied To set to DFW are not enforced on any vNIC
+- Smaller per vNIC rule tables and fewer surprises
+- Applied To is required for a rule to be published at all
+- Applied To DFW makes every rule stateless by default
+answer: 1
+explanation: Applied To DFW pushes the rule to every vNIC in the environment. Scoping improves scale and reduces surprises.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

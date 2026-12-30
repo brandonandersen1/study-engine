@@ -1,0 +1,13 @@
+id: vdefend-q-0045
+type: mcq
+domain: dfw
+competency: dfw-default
+prompt: Where is the DFW default Layer 3 rule placed?
+choices:
+- In the Ethernet category
+- On each Edge node only
+- Last in the Application category
+- As the first rule in the Emergency category
+answer: 2
+explanation: It catches any traffic no earlier rule matched.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

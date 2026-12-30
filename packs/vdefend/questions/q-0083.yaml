@@ -1,0 +1,13 @@
+id: vdefend-q-0083
+type: mcq
+domain: ssp-intelligence
+competency: intelligence
+prompt: How do you use a Security Intelligence recommendation?
+choices:
+- It is enforced automatically the moment it is generated
+- Review it, then publish it to the DFW
+- Export it to a spreadsheet and type each rule by hand
+- Send it to vCenter, which converts it into port group ACLs
+answer: 1
+explanation: Recommendations are proposals. You review, adjust, and publish them as DFW policy.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

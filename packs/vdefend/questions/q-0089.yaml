@@ -1,0 +1,13 @@
+id: vdefend-q-0089
+type: mcq
+domain: ssp-intelligence
+competency: ssp
+prompt: Which statement about SSP backup is true?
+choices:
+- SSP cannot be backed up; you redeploy it from scratch
+- SSP backups are taken by vCenter snapshots only
+- It is supported except on Evaluation deployments
+- SSP is backed up together with NSX Manager automatically
+answer: 2
+explanation: Back up SSP for production. The Evaluation form factor does not support backup and restore.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

@@ -1,0 +1,13 @@
+id: vdefend-q-0019
+type: mcq
+domain: fundamentals
+competency: threat-landscape
+prompt: Which statement about ransomware trends is accurate?
+choices:
+- Many campaigns steal data before encrypting it
+- Ransomware only targets desktops and never targets servers
+- Ransomware no longer uses lateral movement since cloud adoption
+- Ransomware always spreads by email and never through networks
+answer: 0
+explanation: Double extortion (theft plus encryption) is common, which makes stopping lateral movement and exfiltration even more important.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

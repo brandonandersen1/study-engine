@@ -1,0 +1,13 @@
+id: vdefend-q-0137
+type: mcq
+domain: gateway-baremetal-containers
+competency: baremetal
+prompt: A bare metal database must accept traffic only from the app tier VMs. How do you enforce it?
+choices:
+- Add the server to the exclusion list
+- Group the bare metal server and write a DFW rule from the app group to it
+- Use a time based rule
+- Use a gateway rule on Tier-0 only
+answer: 1
+explanation: With the agent installed, the server is a normal DFW target.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

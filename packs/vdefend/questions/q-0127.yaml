@@ -1,0 +1,13 @@
+id: vdefend-q-0127
+type: mcq
+domain: gateway-baremetal-containers
+competency: baremetal
+prompt: Why use bare metal agents instead of only a perimeter firewall for physical servers?
+choices:
+- Perimeter firewalls cannot see physical servers
+- Bare metal agents make physical servers run as VMs
+- One policy model for physical and virtual
+- Agents remove the need for any network
+answer: 2
+explanation: Consistent policy lets a database on bare metal be segmented exactly like its VM based app tiers.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

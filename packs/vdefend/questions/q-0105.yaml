@@ -1,0 +1,13 @@
+id: vdefend-q-0105
+type: mcq
+domain: context-identity
+competency: context-profiles
+prompt: What is a context profile in vDefend?
+choices:
+- A template for deploying new VMs
+- A profile that sets VM CPU and memory
+- A list of users allowed to log in to NSX Manager
+- An object of L7 attributes used in rules
+answer: 3
+explanation: Context profiles add Layer 7 matching (application, domain name, TLS attributes) on top of L4 services.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

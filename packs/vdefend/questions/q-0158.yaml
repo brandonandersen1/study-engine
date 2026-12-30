@@ -1,0 +1,13 @@
+id: vdefend-q-0158
+type: mcq
+domain: threat-prevention
+competency: nta
+prompt: Which example is typical NTA output?
+choices:
+- A user failing to log in to vCenter
+- A workload suddenly scanning many internal hosts
+- A file hash matching a known ransomware sample
+- A rule hit count increasing
+answer: 1
+explanation: Behavioral changes in traffic patterns, like sudden scanning or unusual uploads, are NTA's focus.
+docs: https://www.vmware.com/docs/vmware-nsx-ndr-so

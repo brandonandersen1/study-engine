@@ -1,0 +1,13 @@
+id: vdefend-q-0035
+type: mcq
+domain: architecture
+competency: licensing
+prompt: How does gateway firewall licensing differ from distributed firewall licensing?
+choices:
+- Each gateway core needs several vDefend cores
+- Gateway firewall is free and included with every NSX Edge deployment
+- Gateway firewall is licensed per rule rather than per core
+- Gateway firewall uses the same one to one core ratio as DFW
+answer: 0
+explanation: DFW is licensed one vDefend core per host core. Gateway firewall uses a higher ratio of vDefend cores per Edge core; check the current program documentation for the number.
+docs: https://knowledge.broadcom.com/external/article/395111/counting-cores-for-vmware-vdefend-firewa.html

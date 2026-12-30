@@ -1,0 +1,13 @@
+id: vdefend-q-0171
+type: mcq
+domain: threat-prevention
+competency: malware
+prompt: How is the Malware Prevention SVM deployment scoped?
+choices:
+- Per host cluster that is prepared for NSX
+- Per Edge node
+- Per VM
+- Per vCenter
+answer: 0
+explanation: The service deployment targets a cluster and places one SVM on each of its hosts.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

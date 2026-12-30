@@ -1,0 +1,13 @@
+id: vdefend-q-0164
+type: mcq
+domain: threat-prevention
+competency: malware
+prompt: A Windows VM is not sending files for malware analysis. What is a likely cause?
+choices:
+- The VM's tag is missing a capital letter
+- The VM has too much memory
+- The File Introspection driver is missing
+- The gateway firewall is off
+answer: 2
+explanation: Without the driver, the SVM cannot see files from that guest.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

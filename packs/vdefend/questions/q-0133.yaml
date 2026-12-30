@@ -1,0 +1,13 @@
+id: vdefend-q-0133
+type: mcq
+domain: gateway-baremetal-containers
+competency: containers
+prompt: What can groups for container workloads be based on?
+choices:
+- ESXi host serial number
+- vCenter folder name only
+- VM hardware version
+- Kubernetes attributes such as namespace and pod labels
+answer: 3
+explanation: Context based groups use Kubernetes metadata so rules follow pods as they scale.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

@@ -1,0 +1,13 @@
+id: vdefend-q-0128
+type: mcq
+domain: gateway-baremetal-containers
+competency: baremetal
+prompt: How does a bare metal server join vDefend?
+choices:
+- The server gets a VMware Tools driver
+- The server is added to vCenter as a host
+- Install the agent and register it in NSX
+- The server is placed in the DFW exclusion list
+answer: 2
+explanation: Once registered, the server's interfaces can be grouped and protected by DFW rules.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

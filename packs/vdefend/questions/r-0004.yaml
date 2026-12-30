@@ -1,0 +1,9 @@
+id: vdefend-r-0004
+type: recite
+domain: dfw
+competency: dfw-cli
+prompt: On an ESXi host, show the rules on filter nic-1234-eth0-vmware-sfw.2.
+accept:
+- ^vsipioctl getrules -f nic-1234-eth0-vmware-sfw\.2$
+explanation: 'Accepted answer: vsipioctl getrules -f nic-1234-eth0-vmware-sfw.2'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

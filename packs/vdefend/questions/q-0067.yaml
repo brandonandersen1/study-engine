@@ -1,0 +1,13 @@
+id: vdefend-q-0067
+type: mcq
+domain: dfw
+competency: dfw-rules
+prompt: What does the Jump to Application action do in an Environment rule?
+choices:
+- Drops the traffic and logs it
+- Allows the traffic immediately and stops all evaluation
+- Skips to the Application category rules
+- Sends the traffic to the gateway firewall
+answer: 2
+explanation: Jump to Application lets zone rules hand matching traffic to the app specific rules.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

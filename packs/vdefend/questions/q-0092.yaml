@@ -1,0 +1,13 @@
+id: vdefend-q-0092
+type: mcq
+domain: ssp-intelligence
+competency: intelligence
+prompt: What is the risk of generating recommendations right after enabling flow collection?
+choices:
+- Rules may miss flows that had not happened yet
+- SSP will delete existing DFW rules
+- The license will be consumed twice
+- Recommendations will block all traffic by default
+answer: 0
+explanation: Short observation windows produce incomplete allow lists.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

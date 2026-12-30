@@ -1,0 +1,6 @@
+id: vdefend-f-0027
+domain: ssp-intelligence
+competency: ssp
+front: SSP deployment steps
+back: Deploy SSP Installer OVA, upload the SSP package, configure vCenter and network details, deploy the SSP instance, connect to NSX Manager, activate features, then back it up (not on Evaluation).
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

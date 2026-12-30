@@ -1,0 +1,13 @@
+id: vdefend-q-0096
+type: mcq
+domain: ssp-intelligence
+competency: ssp
+prompt: SSP sits on what kind of infrastructure?
+choices:
+- vSphere VMs deployed by the installer
+- Only public cloud instances
+- Physical appliances shipped by Broadcom
+- The NSX Edge nodes
+answer: 0
+explanation: The installer deploys the SSP instance onto vSphere using your vCenter, networks and datastores.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

@@ -1,0 +1,13 @@
+id: vdefend-q-0054
+type: mcq
+domain: dfw
+competency: dfw-exclusion
+prompt: Which VMs are on the DFW exclusion list by default?
+choices:
+- Every VM in the management domain
+- All Windows domain controllers
+- vCenter and every ESXi host
+- NSX Manager and Edge node VMs
+answer: 3
+explanation: System components are excluded so a rule mistake cannot cut off NSX itself.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

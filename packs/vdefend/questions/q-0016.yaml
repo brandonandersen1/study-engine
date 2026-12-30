@@ -1,0 +1,13 @@
+id: vdefend-q-0016
+type: mcq
+domain: fundamentals
+competency: threat-landscape
+prompt: Allowed traffic between two app tiers carries an exploit. Which vDefend control can stop it?
+choices:
+- A time based rule
+- The firewall exclusion list
+- Distributed IDPS in prevent mode
+- A firewall rule that already allows that port
+answer: 2
+explanation: Firewall rules decide which flows are allowed. IDPS inspects the content of allowed flows and can drop exploit traffic.
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

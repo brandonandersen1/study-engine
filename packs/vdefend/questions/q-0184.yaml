@@ -1,0 +1,13 @@
+id: vdefend-q-0184
+type: mcq
+domain: operations
+competency: federation
+prompt: How is the Global Manager made highly available across sites?
+choices:
+- Global Manager runs on SSP
+- One Global Manager VM per host
+- There is no high availability option
+- An active GM plus a standby GM in another site
+answer: 3
+explanation: Deploy an active GM and a standby GM in different locations.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

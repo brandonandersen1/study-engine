@@ -1,0 +1,13 @@
+id: vdefend-q-0103
+type: mcq
+domain: ssp-intelligence
+competency: ssp
+prompt: Which feature uses SSP to aggregate and correlate threat events into campaigns?
+choices:
+- Time based rules
+- Identity firewall
+- Network Detection and Response (NDR)
+- Gateway firewall URL filtering
+answer: 2
+explanation: NDR runs on SSP and correlates detections across IDPS, malware prevention and NTA.
+docs: https://www.vmware.com/docs/vmware-nsx-ndr-so

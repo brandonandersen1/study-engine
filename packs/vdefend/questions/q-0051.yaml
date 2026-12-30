@@ -1,0 +1,13 @@
+id: vdefend-q-0051
+type: mcq
+domain: dfw
+competency: dfw-rules
+prompt: What does publishing do in the DFW UI?
+choices:
+- Exports the rules to a CSV file for auditors
+- Sends the rules to the SSP for analysis only
+- Saves a draft that is never enforced until next week
+- Pushes saved changes to the hosts
+answer: 3
+explanation: Edits stay pending until you publish. Drafts can be saved and reverted.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

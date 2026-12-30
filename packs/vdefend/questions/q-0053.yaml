@@ -1,0 +1,13 @@
+id: vdefend-q-0053
+type: mcq
+domain: dfw
+competency: dfw-exclusion
+prompt: What is the DFW exclusion list?
+choices:
+- VMs the DFW does not filter at all
+- IP addresses removed from IDPS inspection only
+- VMs whose traffic is always dropped by the firewall
+- Groups excluded from Security Intelligence
+answer: 0
+explanation: Excluded VMs bypass DFW. NSX Manager and Edge VMs are excluded automatically; add other critical systems only with care.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

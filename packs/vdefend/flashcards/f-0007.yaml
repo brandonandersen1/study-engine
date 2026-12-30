@@ -1,0 +1,6 @@
+id: vdefend-f-0007
+domain: dfw
+competency: dfw-rules
+front: DFW rule anatomy
+back: Sources, destinations (groups), services (L4 ports), context profiles (L7 App ID, FQDN), Applied To (which vNICs enforce it), action (Allow, Drop, Reject, Jump to Application), logging, direction, optional time window. Publish to push; drafts let you roll back.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

@@ -1,0 +1,9 @@
+id: vdefend-r-0009
+type: recite
+domain: gateway-baremetal-containers
+competency: containers
+prompt: List Antrea ClusterNetworkPolicies in a Kubernetes cluster (short resource name).
+accept:
+- ^(kubectl|k) get (acnp|clusternetworkpolicies(\.crd\.antrea\.io)?)$
+explanation: 'Accepted answer: kubectl get acnp'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

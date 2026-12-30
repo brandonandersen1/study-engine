@@ -1,0 +1,13 @@
+id: vdefend-q-0209
+type: mcq
+domain: dfw
+competency: dfw-groups
+prompt: Which group criterion protects all VMs connected to a particular segment?
+choices:
+- VM folder color
+- Datastore free space
+- VM power state
+- Segment membership
+answer: 3
+explanation: Groups can include segments or segment ports so everything attached is covered.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

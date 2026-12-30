@@ -1,0 +1,13 @@
+id: vdefend-q-0205
+type: mcq
+domain: ssp-intelligence
+competency: intelligence
+prompt: Security Intelligence shows a dev VM talking to a prod database. What should you do?
+choices:
+- Turn off flow collection
+- Delete the database VM
+- Investigate, then add rules that block dev to prod
+- Ignore it; analytics are often wrong
+answer: 2
+explanation: Cross zone flows like this are what Environment rules are for.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

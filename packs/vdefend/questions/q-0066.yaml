@@ -1,0 +1,13 @@
+id: vdefend-q-0066
+type: mcq
+domain: dfw
+competency: dfw-groups
+prompt: Why nest groups (a group that contains other groups)?
+choices:
+- Nested groups are the only way to include IP addresses
+- Nested groups are needed for a rule to be stateful at all
+- Nested groups bypass the Applied To field of every rule
+- To build reusable building blocks
+answer: 3
+explanation: Nesting lets you compose policy (for example, Prod plus Web) without duplicating membership criteria.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

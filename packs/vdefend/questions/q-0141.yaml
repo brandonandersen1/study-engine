@@ -1,0 +1,13 @@
+id: vdefend-q-0141
+type: mcq
+domain: gateway-baremetal-containers
+competency: baremetal
+prompt: Which operating systems do bare metal agents typically support?
+choices:
+- Supported Linux distributions and Windows Server
+- Only macOS
+- Only network operating systems
+- Only ESXi
+answer: 0
+explanation: Check the compatibility guide for exact versions.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

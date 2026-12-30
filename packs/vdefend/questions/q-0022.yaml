@@ -1,0 +1,13 @@
+id: vdefend-q-0022
+type: mcq
+domain: architecture
+competency: fw-architecture
+prompt: Where are distributed firewall rules enforced on an ESXi host?
+choices:
+- In the vCenter appliance
+- In a firewall service VM that every packet is redirected to
+- On the host's management vmkernel port only
+- In the kernel module at each VM's vNIC (dvfilter slot)
+answer: 3
+explanation: The DFW datapath runs in the ESXi kernel and filters at each vNIC, so no traffic hairpins to an appliance.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

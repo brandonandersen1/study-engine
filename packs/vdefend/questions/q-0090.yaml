@@ -1,0 +1,13 @@
+id: vdefend-q-0090
+type: mcq
+domain: ssp-intelligence
+competency: ssp
+prompt: What must the SSP be connected to in order to work with vDefend?
+choices:
+- Only vCenter, with no NSX connection
+- The top of rack switches through SNMP
+- Each guest OS through an agent
+- NSX Manager
+answer: 3
+explanation: SSP integrates with NSX Manager; features are activated and consumed through the NSX UI and API.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

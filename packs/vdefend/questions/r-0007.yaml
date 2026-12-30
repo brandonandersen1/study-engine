@@ -1,0 +1,9 @@
+id: vdefend-r-0007
+type: recite
+domain: ssp-intelligence
+competency: intelligence
+prompt: Type the name of the platform that replaced NSX Application Platform (NAPP) for vDefend services.
+accept:
+- ^(Security Services Platform|SSP)$
+explanation: 'Accepted answer: Security Services Platform (SSP)'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

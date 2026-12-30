@@ -1,0 +1,13 @@
+id: vdefend-q-0198
+type: mcq
+domain: threat-prevention
+competency: idps
+prompt: Where do you review IDPS alerts?
+choices:
+- Only in vCenter alarms
+- Only in the guest OS event viewer
+- Only in the ESXi host client
+- In the IDPS events view in NSX, with details per signature and workload
+answer: 3
+explanation: IDPS events show the signature, source, destination, severity and action taken.
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

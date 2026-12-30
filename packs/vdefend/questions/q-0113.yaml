@@ -1,0 +1,13 @@
+id: vdefend-q-0113
+type: mcq
+domain: context-identity
+competency: idfw
+prompt: Which scenario suits identity firewall best?
+choices:
+- VDI where users need different access
+- Web servers that run the same service account all the time
+- Network switches
+- Storage arrays
+answer: 0
+explanation: IDFW shines in VDI and RDSH, where the same VM or many VMs serve users with different rights.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

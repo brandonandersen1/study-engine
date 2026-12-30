@@ -1,0 +1,13 @@
+id: vdefend-q-0070
+type: mcq
+domain: dfw
+competency: dfw-rules
+prompt: Which statement about DFW rules and the VM's own guest firewall is true?
+choices:
+- The guest firewall must allow a flow before DFW can see it
+- Turning off the guest firewall also turns off the DFW for that VM
+- DFW rules are written into the guest firewall by VMware Tools
+- They are independent of each other
+answer: 3
+explanation: DFW runs in the hypervisor outside the guest, so guest settings cannot bypass it.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

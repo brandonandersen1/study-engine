@@ -1,0 +1,13 @@
+id: vdefend-q-0065
+type: mcq
+domain: dfw
+competency: dfw-services
+prompt: What does a service object in a DFW rule describe?
+choices:
+- The VM's CPU and memory
+- The applications installed in a guest OS
+- Protocols and ports, such as TCP 443
+- The vCenter roles of the rule owner
+answer: 2
+explanation: Services define L4 protocol and ports. Context profiles add L7 App IDs and FQDNs.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

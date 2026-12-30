@@ -1,0 +1,9 @@
+id: vdefend-r-0001
+type: recite
+domain: fundamentals
+competency: private-cloud-security
+prompt: Type the name of the vDefend exam code you are studying for (format 6V0-xx.xx).
+accept:
+- ^6V0-23\.26$
+explanation: 'Accepted answer: 6V0-23.26'
+docs: https://docs.broadcom.com/doc/vmware-vdefend-lateral-security-and-advanced-threat-prevention-9-x-administrator

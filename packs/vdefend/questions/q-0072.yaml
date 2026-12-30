@@ -1,0 +1,13 @@
+id: vdefend-q-0072
+type: mcq
+domain: dfw
+competency: dfw-rules
+prompt: Which rule property helps auditors understand why a rule exists?
+choices:
+- The rule ID number only
+- The rule hit count
+- Rule name, description, comments and tags
+- The time window
+answer: 2
+explanation: Naming, descriptions and tags document intent and make reviews easier.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

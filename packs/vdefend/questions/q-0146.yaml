@@ -1,0 +1,13 @@
+id: vdefend-q-0146
+type: mcq
+domain: threat-prevention
+competency: idps
+prompt: What was IDPS Turbo Mode in vDefend 9.1 designed to improve?
+choices:
+- Distributed IDPS throughput per host
+- Gateway URL filtering accuracy
+- The number of signatures in the feed
+- SSP deployment time
+answer: 0
+explanation: Turbo Mode raised distributed threat prevention throughput per host by about three times.
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

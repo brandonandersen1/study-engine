@@ -1,0 +1,13 @@
+id: vdefend-q-0155
+type: mcq
+domain: threat-prevention
+competency: malware
+prompt: Where can malware prevention inspect files?
+choices:
+- Only on USB drives inserted in hosts
+- Only in email attachments on the mail server
+- Only inside backup images
+- East-west at the DFW and at the gateway
+answer: 3
+explanation: Distributed malware prevention covers workloads; gateway malware prevention covers files passing through the Edge.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

@@ -1,0 +1,13 @@
+id: vdefend-q-0153
+type: mcq
+domain: threat-prevention
+competency: malware
+prompt: Which file analysis happens before a file is sent for deeper analysis?
+choices:
+- Only a manual review by the security team
+- Encryption of the file
+- Local static analysis and hash lookups
+- Deletion of every executable
+answer: 2
+explanation: Known files are judged by reputation; unknown files go on to static and dynamic (sandbox) analysis.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

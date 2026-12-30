@@ -1,0 +1,13 @@
+id: vdefend-q-0062
+type: mcq
+domain: dfw
+competency: mgmt-domain
+prompt: Which approach helps build safe rules for management domain components?
+choices:
+- Block all management traffic and wait for alerts about broken services
+- Observe real flows and allow them before tightening
+- Disable logging so that rule changes publish faster
+- Put every management VM in Emergency category with an allow any rule
+answer: 1
+explanation: Flow discovery shows which ports management components really use, which prevents outages.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

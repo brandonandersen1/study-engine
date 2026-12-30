@@ -1,0 +1,13 @@
+id: vdefend-q-0003
+type: mcq
+domain: fundamentals
+competency: private-cloud-security
+prompt: What is micro-segmentation?
+choices:
+- Splitting a large VLAN into smaller VLANs with routers between them
+- Firewall policy applied to each workload, not just zones
+- Encrypting every packet between two hosts with a pre shared key
+- Running each application in its own physical rack of servers
+answer: 1
+explanation: Micro-segmentation enforces policy at each vNIC, so even workloads on the same segment can be isolated from each other.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

@@ -1,0 +1,13 @@
+id: vdefend-q-0190
+type: mcq
+domain: operations
+competency: troubleshooting
+prompt: Rule hit counts show a broad allow rule matching most traffic. What does that suggest?
+choices:
+- The license expired
+- SSP is offline
+- It is too permissive and should be split
+- The DFW is broken and should be reinstalled
+answer: 2
+explanation: Broad rules that swallow traffic hide what flows really need; tighten them.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

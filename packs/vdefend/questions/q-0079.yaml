@@ -1,0 +1,13 @@
+id: vdefend-q-0079
+type: mcq
+domain: ssp-intelligence
+competency: ssp
+prompt: What is the vDefend Threat Intelligence Service (vTIS)?
+choices:
+- A guest agent that scans files inside each VM
+- The on premises database where firewall rules are stored
+- VMware's cloud threat feed service for SSP
+- The NSX Manager API used to publish rules
+answer: 2
+explanation: vTIS aggregates and updates global threat indicators, IDPS signatures, malware models and NDR content.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

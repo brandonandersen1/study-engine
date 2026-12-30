@@ -1,0 +1,17 @@
+id: vdefend-q-0186
+type: multi
+domain: operations
+competency: troubleshooting
+prompt: Which tools help troubleshoot vDefend policy? (Select all that apply.)
+choices:
+- Rule hit statistics
+- Deleting the default rule
+- DFW packet logs
+- Traceflow
+- Rebooting NSX Manager every hour
+answer:
+- 0
+- 2
+- 3
+explanation: Combine Traceflow, rule stats and logs before changing rules.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

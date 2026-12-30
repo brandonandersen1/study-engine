@@ -1,0 +1,13 @@
+id: vdefend-q-0111
+type: mcq
+domain: context-identity
+competency: idfw
+prompt: How does vDefend learn which user is logged in to which VM for IDFW?
+choices:
+- From the vCenter session list of logged in admins
+- AD event log scraping or Guest Introspection
+- From DHCP lease files on each ESXi host
+- From the VM's MAC address table
+answer: 1
+explanation: Event log scraping reads AD logon events; Guest Introspection gets logon data from the guest through VMware Tools drivers.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

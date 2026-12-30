@@ -1,0 +1,13 @@
+id: vdefend-q-0147
+type: mcq
+domain: threat-prevention
+competency: idps
+prompt: How do IDPS signatures stay current in a connected environment?
+choices:
+- Automatically from the threat service
+- They come with each ESXi patch only
+- Admins write every signature by hand
+- They never change after installation
+answer: 0
+explanation: Signature updates are delivered through the cloud service (or offline bundles in disconnected mode).
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

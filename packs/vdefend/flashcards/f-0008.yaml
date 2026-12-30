@@ -1,0 +1,6 @@
+id: vdefend-f-0008
+domain: dfw
+competency: dfw-exclusion
+front: Exclusion list and safety
+back: Excluded VMs bypass DFW entirely. NSX Manager and Edge VMs are excluded by default. In the management domain, discover flows first, log the default rule, and test before switching to drop.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

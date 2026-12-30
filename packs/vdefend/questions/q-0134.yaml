@@ -1,0 +1,17 @@
+id: vdefend-q-0134
+type: multi
+domain: gateway-baremetal-containers
+competency: gateway-fw
+prompt: Which statements about gateway firewall are true? (Select all that apply.)
+choices:
+- It supports URL filtering
+- It runs on NSX Edge nodes
+- It protects north-south traffic
+- It enforces rules at each VM's vNIC
+- It replaces the need for host preparation
+answer:
+- 0
+- 1
+- 2
+explanation: Gateway firewall is Edge based and zone focused; DFW handles vNIC enforcement.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

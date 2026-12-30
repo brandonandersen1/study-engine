@@ -1,0 +1,13 @@
+id: vdefend-q-0013
+type: mcq
+domain: fundamentals
+competency: private-cloud-security
+prompt: What is the main goal of zero trust inside the data center?
+choices:
+- Require a VPN for every connection between two internal servers
+- Never trust traffic by location; allow only flows each workload needs
+- Block all traffic between VMs and allow only traffic to the internet
+- Trust everything on the internal network and inspect only internet traffic
+answer: 1
+explanation: 'Zero trust treats internal traffic like external traffic: least privilege flows enforced close to the workload.'
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

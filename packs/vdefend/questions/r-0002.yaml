@@ -1,0 +1,9 @@
+id: vdefend-r-0002
+type: recite
+domain: dfw
+competency: dfw-cli
+prompt: On an ESXi host, list the dvfilters (and their filter names) on the host.
+accept:
+- ^summarize-dvfilter$
+explanation: 'Accepted answer: summarize-dvfilter'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

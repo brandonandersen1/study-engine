@@ -1,0 +1,13 @@
+id: vdefend-q-0151
+type: mcq
+domain: threat-prevention
+competency: malware
+prompt: What must be deployed on each host cluster for distributed malware prevention?
+choices:
+- A Malware Prevention SVM on each host
+- An antivirus agent from a third party on each ESXi host
+- A malware Edge node per cluster
+- A malware scanner VIB inside the NSX Manager cluster
+answer: 0
+explanation: Deploying the Distributed Malware Prevention service places an SVM on each host of the cluster.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

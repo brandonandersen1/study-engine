@@ -1,0 +1,13 @@
+id: vdefend-q-0170
+type: mcq
+domain: threat-prevention
+competency: threat-prevention
+prompt: Why combine IDPS, malware prevention and NTA instead of using one?
+choices:
+- Only one can be licensed at a time
+- Combining them turns off the DFW
+- They are the same engine with different names
+- Each sees different evidence of an attack
+answer: 3
+explanation: Layered detection gives more coverage, and NDR ties the evidence together.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

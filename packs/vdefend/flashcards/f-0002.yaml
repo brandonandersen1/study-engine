@@ -1,0 +1,6 @@
+id: vdefend-f-0002
+domain: fundamentals
+competency: threat-landscape
+front: Ransomware kill chain to remember
+back: Initial access (phishing, exploit) then discovery and lateral movement (RDP, SMB, SSH with stolen creds) then privilege escalation then encryption or data theft. Segmentation breaks lateral movement; IDPS, malware prevention, NTA and NDR detect each stage.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

@@ -1,0 +1,13 @@
+id: vdefend-q-0196
+type: mcq
+domain: gateway-baremetal-containers
+competency: containers
+prompt: A VKS cluster runs Antrea. Which statement about policy is true?
+choices:
+- NSX can centrally manage policy for its pods
+- Policy must be written on each ESXi host
+- Pods cannot have any network policy at all
+- Only Ingress objects can restrict pods
+answer: 0
+explanation: Antrea integration gives central policy for VKS and other Antrea clusters.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

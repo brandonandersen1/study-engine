@@ -1,0 +1,13 @@
+id: vdefend-q-0085
+type: mcq
+domain: ssp-intelligence
+competency: intelligence
+prompt: Why should flow collection run long enough before generating recommendations?
+choices:
+- Infrequent flows such as monthly jobs must be observed to be included
+- Flow data is encrypted until a minimum period passes
+- Recommendations expire unless flows run for at least a year
+- Short collection periods generate rules for every VM in the data center
+answer: 0
+explanation: If a batch job runs once a month and was not observed, the recommended rules will not allow it.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

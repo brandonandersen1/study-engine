@@ -1,0 +1,13 @@
+id: vdefend-q-0071
+type: mcq
+domain: dfw
+competency: mgmt-domain
+prompt: Which practice protects VCF management components while limiting outage risk?
+choices:
+- Put every management VM on the exclusion list permanently
+- Allow any to any into the management domain and log nothing at all
+- Allow known flows and limit admin access to jump hosts
+- Block vCenter from NSX Manager to reduce the attack surface
+answer: 2
+explanation: Least privilege for management components still needs their required flows; discovery plus targeted rules is the safe path.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

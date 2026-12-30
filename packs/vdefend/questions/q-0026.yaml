@@ -1,0 +1,13 @@
+id: vdefend-q-0026
+type: mcq
+domain: architecture
+competency: fw-architecture
+prompt: What does the Security Services Platform add to the architecture?
+choices:
+- The datapath that enforces rules on each ESXi host in the cluster
+- The license server that counts cores for all VCF components
+- A data platform for analytics and advanced security services
+- A replacement for NSX Manager as the place where rules are written
+answer: 2
+explanation: SSP is the back end data lake and services platform. It succeeded the NSX Application Platform (NAPP).
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

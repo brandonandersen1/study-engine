@@ -1,0 +1,13 @@
+id: vdefend-q-0210
+type: mcq
+domain: fundamentals
+competency: private-cloud-security
+prompt: What problem does east-west visibility solve?
+choices:
+- It reduces license costs
+- You cannot protect flows you cannot see
+- It speeds up backups
+- It replaces DNS
+answer: 1
+explanation: Visibility (Security Intelligence, NTA) is the first step to segmentation and detection.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

@@ -1,0 +1,13 @@
+id: vdefend-q-0095
+type: mcq
+domain: ssp-intelligence
+competency: ssp
+prompt: Where do you activate SSP features such as Security Intelligence or NDR?
+choices:
+- From each ESXi host's local web client one host at a time
+- From the vCenter licensing page by entering a feature key
+- From the feature activation workflow
+- From inside each guest OS with a command line tool
+answer: 2
+explanation: Features are activated on the platform once SSP is deployed and registered.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

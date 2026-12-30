@@ -1,0 +1,13 @@
+id: vdefend-q-0081
+type: mcq
+domain: ssp-intelligence
+competency: ssp
+prompt: Why does SSP need a minimum amount of observed flow data before some assessments appear?
+choices:
+- The license only activates after a set number of flows
+- Analytics need enough traffic to build baselines
+- SSP must replay every flow through the IDPS engine first
+- Flows are stored on ESXi hosts until SSP pulls them weekly
+answer: 1
+explanation: Security assessments and recommendations depend on collected flows, so new deployments need traffic before results show.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

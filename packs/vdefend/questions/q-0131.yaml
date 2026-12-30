@@ -1,0 +1,13 @@
+id: vdefend-q-0131
+type: mcq
+domain: gateway-baremetal-containers
+competency: containers
+prompt: What extra protection did vDefend 9.1 add for vSphere Kubernetes Service workloads?
+choices:
+- Malware scanning of container images at build time
+- A separate firewall appliance per namespace
+- Bare metal agents inside pods
+- Distributed IDPS for VKS workloads
+answer: 3
+explanation: 9.1 extended hypervisor native IDS/IPS to VKS workloads via CNI integration.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

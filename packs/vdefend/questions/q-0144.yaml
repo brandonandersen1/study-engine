@@ -1,0 +1,13 @@
+id: vdefend-q-0144
+type: mcq
+domain: threat-prevention
+competency: idps
+prompt: What does an IDPS profile define?
+choices:
+- Which signatures apply
+- Which users can view IDPS events
+- Which ports the DFW allows
+- Which hosts get the IDPS license
+answer: 0
+explanation: Profiles select signature sets (for example by severity or attack type) and let you override actions for specific signatures.
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

@@ -1,0 +1,13 @@
+id: vdefend-q-0005
+type: mcq
+domain: fundamentals
+competency: threat-landscape
+prompt: What is the typical sequence of a modern ransomware attack inside a data center?
+choices:
+- Initial access, lateral movement, then encryption or data theft
+- A single exploit against the hypervisor that encrypts every VM at the same time
+- Data theft from backups only, with no movement between workloads at any stage
+- Encryption first, then lateral movement, then a ransom note on the perimeter firewall
+answer: 0
+explanation: Attackers usually land on one system, move laterally to reach valuable targets, and only then encrypt or steal. Blocking lateral movement breaks the chain.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

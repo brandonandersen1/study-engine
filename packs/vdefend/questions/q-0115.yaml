@@ -1,0 +1,17 @@
+id: vdefend-q-0115
+type: multi
+domain: context-identity
+competency: context-profiles
+prompt: Which attributes can a context profile include? (Select all that apply.)
+choices:
+- Domain name (FQDN)
+- TLS version or cipher
+- Datastore name
+- App ID
+- VM memory size
+answer:
+- 0
+- 1
+- 3
+explanation: Context profiles carry L7 attributes such as App IDs, FQDNs and TLS details.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

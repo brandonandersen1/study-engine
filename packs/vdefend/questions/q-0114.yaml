@@ -1,0 +1,13 @@
+id: vdefend-q-0114
+type: mcq
+domain: context-identity
+competency: context-profiles
+prompt: A rule allows TCP 443 but you want to block anything that is not real TLS on that port. What do you add?
+choices:
+- A larger Applied To scope
+- A context profile with the SSL App ID
+- An IP set
+- A time window
+answer: 1
+explanation: App ID matching ensures the traffic is actually TLS, not some other protocol on port 443.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

@@ -1,0 +1,13 @@
+id: vdefend-q-0049
+type: mcq
+domain: dfw
+competency: dfw-groups
+prompt: A VM gets the tag web. A group uses the criterion Tag equals web. What happens?
+choices:
+- The VM joins the group and the group's rules apply to it
+- Nothing until an admin republishes every policy that uses the group
+- The VM is moved to a new segment named after the tag
+- The VM is placed in the exclusion list until it is rebooted
+answer: 0
+explanation: Group membership is evaluated continuously; rules referencing the group update automatically.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

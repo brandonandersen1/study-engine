@@ -1,0 +1,13 @@
+id: vdefend-q-0174
+type: mcq
+domain: operations
+competency: automation
+prompt: Which Terraform provider manages vDefend firewall policy?
+choices:
+- vmware/vdefend
+- vmware/avi
+- vmware/nsxt
+- hashicorp/nsx
+answer: 2
+explanation: The NSX-T provider covers groups, policies and rules through the Policy API.
+docs: https://www.vmware.com/docs/beginners-guide-to-automation-with-vdefend-firewall

@@ -1,0 +1,13 @@
+id: vdefend-q-0008
+type: mcq
+domain: fundamentals
+competency: threat-dna
+prompt: What does common threat DNA refer to?
+choices:
+- The genetic algorithm that generates new firewall rules every night
+- Shared attack behaviors used to detect known and new threats
+- The digital signature that proves a file came from a trusted software vendor
+- A DNA sequence stored in the threat intelligence feed for each attacker
+answer: 1
+explanation: Even new malware reuses behaviors such as scanning, credential theft and command and control. Behavior based detection can catch threats that have no signature yet.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

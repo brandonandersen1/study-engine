@@ -1,0 +1,6 @@
+id: vdefend-f-0016
+domain: gateway-baremetal-containers
+competency: gateway-fw
+front: Gateway firewall
+back: 'Runs on Tier-0 and Tier-1 gateways (Edges). North-south and zone or tenant boundaries. Extras: URL filtering, TLS inspection, gateway IDPS. Works with NAT on the Edge. DFW covers east-west at each vNIC.'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

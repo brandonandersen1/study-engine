@@ -1,0 +1,13 @@
+id: vdefend-q-0007
+type: mcq
+domain: fundamentals
+competency: threat-landscape
+prompt: What is an advanced persistent threat (APT)?
+choices:
+- A worm that spreads within minutes and announces itself with a ransom note
+- A phishing email that is blocked at the mail gateway before delivery
+- A long running, hidden, targeted intrusion
+- A denial of service attack that floods a website for a few hours
+answer: 2
+explanation: APTs are patient and stealthy. Detecting them needs visibility into east-west behavior over time, which is what NTA and NDR provide.
+docs: https://www.vmware.com/docs/vmware-nsx-ndr-so

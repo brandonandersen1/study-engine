@@ -1,0 +1,13 @@
+id: vdefend-q-0014
+type: mcq
+domain: fundamentals
+competency: threat-landscape
+prompt: Which attack stage does network segmentation disrupt most directly?
+choices:
+- Physical theft of a laptop
+- Password reuse on personal websites
+- Lateral movement
+- Initial phishing email delivery
+answer: 2
+explanation: Segmentation limits where a compromised host can connect, which stops or slows spread inside the data center.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

@@ -1,0 +1,6 @@
+id: vdefend-f-0013
+domain: ssp-intelligence
+competency: intelligence
+front: Security Intelligence vs NTA vs NDR
+back: 'Security Intelligence: flow map plus segmentation recommendations. NTA: detects suspicious network behavior from flows (anomalies). NDR: correlates IDPS, malware prevention and NTA events into campaigns for response.'
+docs: https://www.vmware.com/docs/vmware-nsx-ndr-so

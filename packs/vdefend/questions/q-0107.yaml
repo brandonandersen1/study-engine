@@ -1,0 +1,13 @@
+id: vdefend-q-0107
+type: mcq
+domain: context-identity
+competency: fqdn
+prompt: What must be in place for FQDN based rules to work on the DFW?
+choices:
+- A static host file on each ESXi host listing every domain name
+- A DNS rule with the DNS context profile for snooping
+- A separate IDPS profile that learns domain names from signatures
+- A gateway firewall rule that rewrites DNS answers for every VM
+answer: 1
+explanation: The DFW learns FQDN to IP mappings by snooping DNS responses, which needs a DNS rule with the DNS App ID context profile.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

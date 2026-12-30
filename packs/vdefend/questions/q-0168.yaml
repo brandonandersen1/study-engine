@@ -1,0 +1,13 @@
+id: vdefend-q-0168
+type: mcq
+domain: threat-prevention
+competency: malware
+prompt: What do malware prevention verdicts drive?
+choices:
+- Blocking or allowing the file
+- Changing the VM's CPU shares
+- Moving the VM to another host
+- Renaming the file
+answer: 0
+explanation: Malicious verdicts can block file delivery (prevent mode) and create events for NDR.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

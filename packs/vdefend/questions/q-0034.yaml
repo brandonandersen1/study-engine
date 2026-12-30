@@ -1,0 +1,13 @@
+id: vdefend-q-0034
+type: mcq
+domain: architecture
+competency: licensing
+prompt: A host has 2 CPUs with 8 cores each. How many cores count for distributed firewall licensing?
+choices:
+- '32'
+- '16'
+- '64'
+- '8'
+answer: 0
+explanation: Each CPU counts as at least 16 cores, so 2 x 16 = 32.
+docs: https://knowledge.broadcom.com/external/article/395111/counting-cores-for-vmware-vdefend-firewa.html

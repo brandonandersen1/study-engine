@@ -1,0 +1,17 @@
+id: vdefend-q-0009
+type: multi
+domain: fundamentals
+competency: threat-dna
+prompt: Which tools help detect unknown (zero day) threats? (Select all that apply.)
+choices:
+- Malware sandboxing (dynamic analysis)
+- Port based firewall rules alone
+- A static list of allowed IP addresses
+- Correlation of signals across detectors
+- Network traffic analysis of behavior
+answer:
+- 0
+- 3
+- 4
+explanation: Signatures catch known threats. Sandboxing, behavioral NTA and NDR correlation catch threats that no signature describes yet.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

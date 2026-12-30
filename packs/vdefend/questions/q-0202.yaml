@@ -1,0 +1,13 @@
+id: vdefend-q-0202
+type: mcq
+domain: threat-prevention
+competency: ndr
+prompt: Which view helps an analyst see how an attack spread across hosts over time?
+choices:
+- The NDR campaign view
+- The DFW rule list
+- The Edge node table
+- The license page
+answer: 0
+explanation: Campaigns show related detections, affected workloads and a timeline.
+docs: https://www.vmware.com/docs/vmware-nsx-ndr-so

@@ -1,0 +1,13 @@
+id: vdefend-q-0023
+type: mcq
+domain: architecture
+competency: fw-architecture
+prompt: Which statement about the distributed firewall's state is true?
+choices:
+- It keeps state only for UDP flows
+- It is stateful and tracks connections per vNIC
+- It tracks state only on the Edge nodes
+- It is stateless and needs return rules for every flow
+answer: 1
+explanation: The DFW keeps a connection table per vNIC filter, so return traffic for an allowed flow is permitted automatically.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

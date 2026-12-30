@@ -1,0 +1,13 @@
+id: vdefend-q-0193
+type: mcq
+domain: gateway-baremetal-containers
+competency: gateway-fw
+prompt: A tenant needs its own perimeter rules without touching other tenants. Where do you add them?
+choices:
+- In the DFW Emergency category
+- In the SSP settings page
+- On that tenant's Tier-1 gateway firewall
+- On the shared Tier-0 default rule for everyone
+answer: 2
+explanation: Each Tier-1 can carry its own gateway firewall policy for its tenant.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

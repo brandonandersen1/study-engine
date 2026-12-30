@@ -1,0 +1,13 @@
+id: vdefend-q-0206
+type: mcq
+domain: ssp-intelligence
+competency: ssp
+prompt: Which components does the SSP Installer manage?
+choices:
+- vCenter backups
+- Deployment and lifecycle of the SSP instance
+- ESXi host upgrades
+- Guest OS patching
+answer: 1
+explanation: The installer deploys, upgrades and manages the SSP instance.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

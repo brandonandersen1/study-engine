@@ -1,0 +1,13 @@
+id: vdefend-q-0181
+type: mcq
+domain: operations
+competency: troubleshooting
+prompt: Which command on an ESXi host finds the DFW filter name for a VM's vNIC?
+choices:
+- esxcli network ip interface list
+- summarize-dvfilter
+- vmkping
+- esxtop
+answer: 1
+explanation: summarize-dvfilter lists each vNIC with its filter names, which you then pass to vsipioctl.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

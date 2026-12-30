@@ -1,0 +1,6 @@
+id: vdefend-f-0018
+domain: gateway-baremetal-containers
+competency: containers
+front: Container security
+back: Antrea clusters register with NSX; NSX pushes policy as Antrea ClusterNetworkPolicy. Groups use namespaces and labels. vDefend 9.1 adds distributed IDPS for VKS workloads. Flat pod networking is why lateral policy matters.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

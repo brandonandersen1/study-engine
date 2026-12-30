@@ -1,0 +1,13 @@
+id: vdefend-q-0093
+type: mcq
+domain: ssp-intelligence
+competency: ssp
+prompt: Which feature in recent SSP releases keeps malware sandboxing inside the data center?
+choices:
+- Gateway URL filtering
+- Antrea network policies
+- The on premises Malware Prevention System (MPS)
+- IDPS Turbo Mode
+answer: 2
+explanation: On premises MPS runs static and dynamic analysis locally, for data sovereignty needs.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

@@ -1,0 +1,6 @@
+id: vdefend-f-0003
+domain: fundamentals
+competency: threat-dna
+front: Known vs unknown threats
+back: 'Known: matched by signatures (IDPS, file hashes). Unknown or zero day: caught by behavior (NTA), sandboxing (malware prevention dynamic analysis) and correlation across detectors (NDR campaigns).'
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

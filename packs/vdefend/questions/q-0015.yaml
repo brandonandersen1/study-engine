@@ -1,0 +1,13 @@
+id: vdefend-q-0015
+type: mcq
+domain: fundamentals
+competency: private-cloud-security
+prompt: Which describes defense in depth with vDefend?
+choices:
+- Segmentation plus layered threat prevention
+- Only VLANs and router ACLs
+- One perimeter firewall with a very large rule base
+- Antivirus on every guest and no network controls
+answer: 0
+explanation: 'Layered controls catch what one layer misses: firewall rules stop unneeded flows, and threat prevention inspects the allowed ones.'
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

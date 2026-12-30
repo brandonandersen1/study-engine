@@ -1,0 +1,13 @@
+id: vdefend-q-0076
+type: mcq
+domain: ssp-intelligence
+competency: ssp
+prompt: How is the Security Services Platform deployed?
+choices:
+- Enable it with one checkbox in vCenter
+- SSP Installer first, then the SSP instance
+- Install it as a VIB on every ESXi host in the cluster
+- Deploy it as a container on NSX Manager
+answer: 1
+explanation: The SSP Installer OVA is deployed first; it then deploys and manages the SSP instance.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

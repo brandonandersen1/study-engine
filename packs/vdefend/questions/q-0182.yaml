@@ -1,0 +1,13 @@
+id: vdefend-q-0182
+type: mcq
+domain: operations
+competency: federation
+prompt: What does NSX Federation add for vDefend?
+choices:
+- Bare metal agent installation
+- One NSX Manager per ESXi host
+- Global policy from a Global Manager
+- IDPS signature authoring
+answer: 2
+explanation: Federation lets you define security once and span it to multiple sites' Local Managers.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

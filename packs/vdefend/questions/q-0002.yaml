@@ -1,0 +1,13 @@
+id: vdefend-q-0002
+type: mcq
+domain: fundamentals
+competency: private-cloud-security
+prompt: Why is a perimeter firewall alone not enough for a private cloud?
+choices:
+- Most traffic is east-west and never crosses the perimeter
+- Perimeter firewalls cannot inspect any traffic that uses TCP
+- Perimeter firewalls cannot be licensed in a VCF private cloud
+- Perimeter firewalls only work for workloads running in containers
+answer: 0
+explanation: Once an attacker is inside, east-west traffic between VMs stays inside the data center. A distributed firewall puts enforcement at every workload.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

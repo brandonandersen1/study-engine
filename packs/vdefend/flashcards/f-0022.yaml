@@ -1,0 +1,6 @@
+id: vdefend-f-0022
+domain: operations
+competency: automation
+front: vDefend automation
+back: 'Policy API under /policy/api/v1/infra/domains/default (groups, security-policies, rules). Hierarchical PATCH /policy/api/v1/infra for many objects at once. Terraform vmware/nsxt, Ansible vmware.ansible_for_nsxt, PowerCLI. VCF Automation 9.1: tenant self service security profiles.'
+docs: https://www.vmware.com/docs/beginners-guide-to-automation-with-vdefend-firewall

@@ -1,0 +1,13 @@
+id: vdefend-q-0032
+type: mcq
+domain: architecture
+competency: licensing
+prompt: Which edition adds IDPS, malware prevention, NTA and NDR to vDefend Firewall?
+choices:
+- The Security Intelligence edition
+- The VCF Operations add-on
+- The Advanced Threat Prevention (ATP) add-on
+- The Gateway Firewall edition
+answer: 2
+explanation: vDefend Firewall covers distributed and gateway firewalling. The ATP add-on brings IDPS, malware prevention, NTA and NDR.
+docs: https://knowledge.broadcom.com/external/article/395111/counting-cores-for-vmware-vdefend-firewa.html

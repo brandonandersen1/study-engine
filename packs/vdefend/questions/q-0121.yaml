@@ -1,0 +1,13 @@
+id: vdefend-q-0121
+type: mcq
+domain: gateway-baremetal-containers
+competency: gateway-fw
+prompt: When should you use the gateway firewall instead of only the DFW?
+choices:
+- For traffic entering or leaving a zone
+- To filter traffic inside a single VM's processes
+- To replace the DFW for all east-west traffic
+- To control traffic between two VMs on the same segment
+answer: 0
+explanation: Gateway firewall is the zone or perimeter control; DFW secures workload to workload.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

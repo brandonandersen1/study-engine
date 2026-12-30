@@ -1,0 +1,13 @@
+id: vdefend-q-0104
+type: mcq
+domain: ssp-intelligence
+competency: intelligence
+prompt: Which flows would Security Intelligence flag as worth attention?
+choices:
+- Flows inside a single VM
+- Flows not covered by any specific allow rule
+- Flows already blocked at the perimeter
+- Flows to the vCenter UI only
+answer: 1
+explanation: Unprotected flows hitting the default rule are where segmentation work is needed.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

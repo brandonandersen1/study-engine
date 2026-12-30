@@ -1,0 +1,13 @@
+id: vdefend-q-0027
+type: mcq
+domain: architecture
+competency: fw-architecture
+prompt: Which platform did the Security Services Platform replace?
+choices:
+- NSX Application Platform (NAPP)
+- NSX Intelligence appliance in NSX-V
+- vRealize Network Insight
+- vCenter Server Appliance
+answer: 0
+explanation: SSP is the evolution of NAPP with a faster, simpler deployment model for vDefend services.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

@@ -1,0 +1,13 @@
+id: vdefend-q-0175
+type: mcq
+domain: operations
+competency: automation
+prompt: Which Ansible collection automates NSX and vDefend objects?
+choices:
+- vmware.alb
+- community.vdefend
+- vmware.ansible_for_nsxt
+- ansible.netcommon
+answer: 2
+explanation: The NSX collection includes modules for groups, security policies and more.
+docs: https://www.vmware.com/docs/beginners-guide-to-automation-with-vdefend-firewall

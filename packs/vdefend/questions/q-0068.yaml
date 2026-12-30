@@ -1,0 +1,13 @@
+id: vdefend-q-0068
+type: mcq
+domain: dfw
+competency: dfw-rules
+prompt: A new app's VMs can reach each other but not the database. Rules look correct. What do you check first?
+choices:
+- The database VMs' group membership
+- Whether the VMs run the same OS version
+- Whether the gateway firewall is licensed
+- Whether the ESXi hosts have enough free memory
+answer: 0
+explanation: Most DFW issues come from group membership. Check the group's effective members and the realized address sets on the host.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

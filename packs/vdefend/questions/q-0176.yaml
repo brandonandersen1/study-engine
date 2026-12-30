@@ -1,0 +1,13 @@
+id: vdefend-q-0176
+type: mcq
+domain: operations
+competency: automation
+prompt: Why is policy as code useful for firewall rules?
+choices:
+- Changes are versioned, reviewed and repeatable
+- Code based rules are enforced faster in the kernel
+- It hides rules from auditors
+- It removes the need to test rules
+answer: 0
+explanation: Managing rules in Git with Terraform or Ansible gives review, history and consistency.
+docs: https://www.vmware.com/docs/beginners-guide-to-automation-with-vdefend-firewall

@@ -1,0 +1,6 @@
+id: vdefend-f-0010
+domain: dfw
+competency: dfw-default
+front: Brownfield to zero trust
+back: 1. Keep default allow with logging. 2. Discover flows (Security Intelligence). 3. Add Infrastructure and Environment rules, then Application allow rules. 4. Watch default rule hits fall to zero. 5. Change the default rule to drop.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

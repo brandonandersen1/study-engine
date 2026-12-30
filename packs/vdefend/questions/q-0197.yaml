@@ -1,0 +1,13 @@
+id: vdefend-q-0197
+type: mcq
+domain: threat-prevention
+competency: idps
+prompt: Which IDPS signature attribute helps you focus on the most dangerous threats first?
+choices:
+- Signature download date
+- Severity
+- Signature author name
+- Signature file size
+answer: 1
+explanation: Profiles can include signatures by severity (critical, high, medium, low) and other tags.
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

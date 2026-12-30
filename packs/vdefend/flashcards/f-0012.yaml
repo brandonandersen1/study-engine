@@ -1,0 +1,6 @@
+id: vdefend-f-0012
+domain: ssp-intelligence
+competency: intelligence
+front: Security Intelligence workflow
+back: Collect flows long enough to catch rare jobs, view the flow map, pick an app group, generate recommendations (groups plus DFW rules), review and edit, then publish. Recommendations are proposals, never auto enforced.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

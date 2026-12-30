@@ -1,0 +1,13 @@
+id: vdefend-q-0086
+type: mcq
+domain: ssp-intelligence
+competency: intelligence
+prompt: What does the flow visualization help you find before enforcing policy?
+choices:
+- Unused vCPU and memory on each ESXi host
+- Licensing gaps in VCF Operations
+- Unprotected flows between workloads
+- Expired TLS certificates on web servers
+answer: 2
+explanation: Seeing real communication patterns reveals risky paths and helps plan segmentation.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/security-services-platform/5-2/security-services-platformoverview.html

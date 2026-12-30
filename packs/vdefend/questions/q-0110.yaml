@@ -1,0 +1,13 @@
+id: vdefend-q-0110
+type: mcq
+domain: context-identity
+competency: idfw
+prompt: Where can AD based groups be used in an identity firewall rule?
+choices:
+- In the source field only
+- In the destination field only
+- In both source and destination
+- In the Applied To field only
+answer: 0
+explanation: IDFW identifies who is initiating traffic, so user based groups apply to sources.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

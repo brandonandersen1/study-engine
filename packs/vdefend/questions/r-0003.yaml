@@ -1,0 +1,9 @@
+id: vdefend-r-0003
+type: recite
+domain: dfw
+competency: dfw-cli
+prompt: On an ESXi host, list the DFW filters with the vsipioctl tool.
+accept:
+- ^vsipioctl getfilters$
+explanation: 'Accepted answer: vsipioctl getfilters'
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

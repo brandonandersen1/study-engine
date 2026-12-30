@@ -1,0 +1,13 @@
+id: vdefend-q-0192
+type: mcq
+domain: gateway-baremetal-containers
+competency: gateway-fw
+prompt: Which traffic does a Tier-0 gateway firewall usually filter?
+choices:
+- Traffic between the data center and external networks
+- Traffic between two VMs on one segment only
+- Traffic between a VM and its own disk
+- Traffic inside a single pod
+answer: 0
+explanation: Tier-0 connects to the physical network, so its firewall is the north-south boundary.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

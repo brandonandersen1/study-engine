@@ -1,0 +1,9 @@
+id: vdefend-r-0010
+type: recite
+domain: threat-prevention
+competency: idps
+prompt: Type the IDPS mode that alerts on matches without blocking traffic.
+accept:
+- ^(detect only|Detect Only|Detect only)$
+explanation: 'Accepted answer: detect only'
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

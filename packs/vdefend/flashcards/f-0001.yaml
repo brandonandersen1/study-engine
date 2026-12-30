@@ -1,0 +1,6 @@
+id: vdefend-f-0001
+domain: fundamentals
+competency: private-cloud-security
+front: Why lateral security matters
+back: Most data center traffic is east-west. Attackers land on one workload and move sideways to reach valuables. vDefend puts a stateful L2 to L7 firewall at every vNIC in the hypervisor, so policy follows the VM, scales with hosts, and cannot be disabled from inside the guest.
+docs: https://www.vmware.com/docs/vmware-advanced-threat-prevention-with-nsx-distributed-firewall

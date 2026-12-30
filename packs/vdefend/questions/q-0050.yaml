@@ -1,0 +1,13 @@
+id: vdefend-q-0050
+type: mcq
+domain: dfw
+competency: dfw-groups
+prompt: Which object type can you add as a group member for non vSphere endpoints such as a physical server's address?
+choices:
+- Datastores
+- IP addresses or IP ranges
+- Resource pools
+- vCenter folders
+answer: 1
+explanation: Groups can hold IP sets for endpoints NSX does not manage, alongside VMs, segments and other groups.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

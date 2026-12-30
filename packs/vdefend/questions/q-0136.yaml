@@ -1,0 +1,13 @@
+id: vdefend-q-0136
+type: mcq
+domain: gateway-baremetal-containers
+competency: gateway-fw
+prompt: Which gateway firewall category is evaluated last?
+choices:
+- Emergency
+- Local Gateway
+- Default
+- Shared Pre Rules
+answer: 2
+explanation: The Default category holds the catch all rule for the gateway.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html

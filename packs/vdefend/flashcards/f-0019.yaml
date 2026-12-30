@@ -1,0 +1,6 @@
+id: vdefend-f-0019
+domain: threat-prevention
+competency: idps
+front: Distributed IDPS
+back: 'Runs in each host. IDPS profiles pick signatures by severity and tags with exceptions. IDPS rules use groups and Applied To. Modes: detect only, detect and prevent. Signatures update from the threat intelligence service (or offline bundles). 9.1 Turbo Mode boosts per host throughput. Use for virtual patching.'
+docs: https://www.vmware.com/docs/vmware-nsx-distributed-ids-ips-solution-overview

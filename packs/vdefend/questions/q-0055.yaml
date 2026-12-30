@@ -1,0 +1,13 @@
+id: vdefend-q-0055
+type: mcq
+domain: dfw
+competency: dfw-rules
+prompt: What happens to existing connections when you publish a rule that now blocks them?
+choices:
+- Nothing until the VM is rebooted
+- Existing sessions are always kept until they end naturally
+- All connections on the host reset
+- Existing sessions can be dropped by the new rule
+answer: 3
+explanation: Publishing updates the rule table; established flows that no longer match an allow rule can be cut off. Plan changes carefully.
+docs: https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/vdefend/vdefend-firewall/9-1.html
