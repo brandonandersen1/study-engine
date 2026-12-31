@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers static assets config for COE Forge (no server code).
+  "name": "coe-forge",
+  "compatibility_date": "2026-12-28",
+  "assets": {
+    "directory": "./apps/web/dist/",
+    // Serve index.html for app routes like /study so deep links and refreshes work.
+    "not_found_handling": "single-page-application"
+  }
+}

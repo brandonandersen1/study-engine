@@ -1,1 +1,2 @@
-/* /index.html 200
+# No rules. COE Forge is hosted on Cloudflare Workers, which handles app routes through
+# not_found_handling = "single-page-application" in wrangler.jsonc.
